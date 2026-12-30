@@ -17,7 +17,7 @@ EXAMPLES = {
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--version', choices=('v1', 'v2'), default='v1')
+    parser.add_argument('--version', choices=('v1', 'v2', 'v2.1'), default='v1')
     model, cut = load_model(parser.parse_args().version)
     for category, texts in EXAMPLES.items():
         for prefix in ('', '[국제발신] '):

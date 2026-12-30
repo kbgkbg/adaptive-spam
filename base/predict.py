@@ -12,7 +12,8 @@ from .model import BaseModel, compact, encode, normalize, pack
 
 
 def load_model(version='v1'):
-    filename, fmt = {'v1': ('base.pt', 1), 'v2': ('cnn.pt', 2)}[version]
+    filename, fmt = {'v1': ('base.pt', 1), 'v2': ('cnn.pt', 2),
+                     'v2.1': ('cnn_v21.pt', 21)}[version]
     checkpoint = torch.load(ROOT / 'artifacts' / filename, map_location='cpu', weights_only=True)
     if checkpoint['format'] != fmt:
         raise ValueError('Unexpected checkpoint version')
@@ -40,7 +41,7 @@ def classify(model, cut, raw):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--version', choices=('v1', 'v2'), default='v1')
+    parser.add_argument('--version', choices=('v1', 'v2', 'v2.1'), default='v1')
     model, cut = load_model(parser.parse_args().version)
     raw = getpass('문자 입력 > ') if sys.stdin.isatty() else sys.stdin.read()
     print(json.dumps(classify(model, cut, raw), ensure_ascii=False))
