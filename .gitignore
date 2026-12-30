@@ -1,0 +1,14 @@
+*
+!*/
+!.gitignore
+!README.md
+!requirements*.txt
+!base/*.py
+!tests/*.py
+!metrics.json
+.venv/
+private/
+artifacts/
+data/
+__pycache__/
+!MODEL_CARD.md
