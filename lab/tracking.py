@@ -43,7 +43,11 @@ def main():
                 mlflow.log_metric("elapsed_s", r["seconds"])
                 for row in r.get("epochs", []):
                     mlflow.log_metrics(
-                        {"epoch_" + k: row[k] for k in ["loss", "lr", "recall", "ap"]},
+                        {
+                            "epoch_" + k: row[k]
+                            for k in ["loss", "lr", "recall", "ap"]
+                            if k in row
+                        },
                         step=row["epoch"],
                     )
         if not (OUT / "events" / key).exists():
