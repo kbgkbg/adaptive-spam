@@ -13,3 +13,4 @@ data/
 __pycache__/
 !MODEL_CARD.md
 !metrics_v2.json
+!metrics_tfidf.json
