@@ -66,3 +66,10 @@ RTX 5090에서 처음부터 학습했다. 첫 배치의 손실과 모든 파라�
 ## 개인화 경계
 
 베이스는 지정된 공개 파일 네 개와 학습용 변형만 읽는다. 개인 미탐 사례 87건은 학습·검증·공개 시험 분할에 포함하지 않았다. V1 모델과 임계값을 고정한 뒤 별도 추론에서 36건을 탐지하고 10건을 추가 검토로 분류했으며 41건은 통과했다. 수신 시각이 없어 2주간 수집했다는 가정은 향후 개인화 시뮬레이션에만 적용한다. [평가 범위와 한계](README.md#첫-실험에서-발견한-차이)를 참고한다. 이후 정상 피드백을 함께 확보하고, 고정 인코더의 분류기 갱신과 저랭크 어댑터를 별도 실험으로 비교한다. 개인화 입력으로 쓴 문자를 성능 평가에 다시 쓰지 않는다.
+
+## 외부 정상 알림 진단
+
+- [jmjmjm3 / kor-smishing-message](https://huggingface.co/datasets/jmjmjm3/kor-smishing-message/tree/895a168a3b57fef86dae0fd3140e76873afd1946) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). 비상업적 실험에서 정상 라벨을 선별하고, 문구를 정규화해 중복을 줄이고 유형별 집계를 계산했다. 설명 필드와 유형 필드는 모델에 전달하지 않았다.
+- [Kakao / credit-card-sms-parser](https://github.com/kakao/credit-card-sms-parser/tree/b510a7eebcfaafbeddb78644962b116014628f67) · [BSD 3-Clause](https://github.com/kakao/credit-card-sms-parser/blob/b510a7eebcfaafbeddb78644962b116014628f67/LICENSE). Ruby 테스트의 문자열만 읽어 별도 예시로 사용했다. 외부 코드를 실행하지 않는다.
+- 원문은 재배포하지 않는다. [집계 결과](metrics_normal.json)의 `international_auth`는 `auth`의 부분집합이다. `review`는 스팸 판정에 포함하지 않는다. `reserved_unscored`에는 예측 없이 선별한 표본의 유형별 건수만 있다. 그룹 구성과 분할은 고정 파일 및 시드 2718로 재현한다.
+- [외부 평가 결과](README.md#외부-한국어-알림-평가)에서 두 모델 모두 일상 서비스 알림을 스팸으로 판정하는 문제가 확인됐다. 두 모델 모두 자동 차단용으로 권장하지 않는다.

@@ -1,0 +1,175 @@
+{
+  "sampling": {
+    "source_normal": 12258,
+    "candidate": 488,
+    "repeated": 117,
+    "excluded_overlap": 13
+  },
+  "reserved_unscored": {
+    "auth": 34,
+    "booking": 9,
+    "delivery": 58,
+    "bank": 5,
+    "payment": 12
+  },
+  "external_development": {
+    "all": {
+      "n": 240,
+      "v1": {
+        "spam": 194,
+        "review": 2,
+        "allow": 44,
+        "spam_rate": 0.80833
+      },
+      "v2": {
+        "spam": 207,
+        "review": 2,
+        "allow": 31,
+        "spam_rate": 0.8625
+      }
+    },
+    "auth": {
+      "n": 55,
+      "v1": {
+        "spam": 19,
+        "review": 2,
+        "allow": 34,
+        "spam_rate": 0.34545
+      },
+      "v2": {
+        "spam": 28,
+        "review": 1,
+        "allow": 26,
+        "spam_rate": 0.50909
+      }
+    },
+    "bank": {
+      "n": 10,
+      "v1": {
+        "spam": 10,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      },
+      "v2": {
+        "spam": 10,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      }
+    },
+    "booking": {
+      "n": 23,
+      "v1": {
+        "spam": 20,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.86957
+      },
+      "v2": {
+        "spam": 21,
+        "review": 1,
+        "allow": 1,
+        "spam_rate": 0.91304
+      }
+    },
+    "delivery": {
+      "n": 134,
+      "v1": {
+        "spam": 127,
+        "review": 0,
+        "allow": 7,
+        "spam_rate": 0.94776
+      },
+      "v2": {
+        "spam": 130,
+        "review": 0,
+        "allow": 4,
+        "spam_rate": 0.97015
+      }
+    },
+    "international_auth": {
+      "n": 14,
+      "v1": {
+        "spam": 1,
+        "review": 2,
+        "allow": 11,
+        "spam_rate": 0.07143
+      },
+      "v2": {
+        "spam": 1,
+        "review": 1,
+        "allow": 12,
+        "spam_rate": 0.07143
+      }
+    },
+    "payment": {
+      "n": 18,
+      "v1": {
+        "spam": 18,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      },
+      "v2": {
+        "spam": 18,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      }
+    }
+  },
+  "web_diagnostic": {
+    "tagged_development": 185,
+    "normal": {
+      "train": 37393,
+      "tagged": 0
+    },
+    "positive": {
+      "train": 5959,
+      "tagged": 132
+    },
+    "v1": {
+      "spam_to_spam": 141,
+      "allow_to_allow": 27,
+      "spam_to_allow": 17
+    },
+    "v2": {
+      "spam_to_spam": 158,
+      "allow_to_allow": 15,
+      "spam_to_allow": 12
+    }
+  },
+  "card_parser_fixtures": {
+    "all": {
+      "n": 20,
+      "v1": {
+        "spam": 16,
+        "review": 0,
+        "allow": 4,
+        "spam_rate": 0.8
+      },
+      "v2": {
+        "spam": 20,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      }
+    },
+    "payment": {
+      "n": 20,
+      "v1": {
+        "spam": 16,
+        "review": 0,
+        "allow": 4,
+        "spam_rate": 0.8
+      },
+      "v2": {
+        "spam": 20,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      }
+    }
+  }
+}
