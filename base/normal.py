@@ -102,7 +102,7 @@ def select(rows):
     return list(selected.values()), counts
 
 
-def partition(candidates, previous):
+def grouped_partition(candidates, previous):
     # Build connected components jointly so no detected cluster overlaps old sources.
     external = [Sample('external', normalize(body)[0], 0) for _, body in candidates]
     ids = clusters(previous + external)
@@ -116,17 +116,23 @@ def partition(candidates, previous):
     for group in groups.values():
         kind, body = group[0]
         strata[kind, normalize(body)[1]].append(group)
-    development = []
-    reserved = Counter()
+    development, heldout = [], []
     rng = Random(SEED)
     for bucket in strata.values():
         rng.shuffle(bucket)
         n = len(bucket) // 3
-        for group in bucket[:n]:
-            reserved.update(kind for kind, _ in group)
-        for group in bucket[n:]:
-            development.extend(group)
-    return development, reserved
+        heldout.extend(bucket[:n])
+        development.extend(bucket[n:])
+    return development, heldout
+
+
+def flatten(groups):
+    return [pair for group in groups for pair in group]
+
+
+def partition(candidates, previous):
+    development, heldout = grouped_partition(candidates, previous)
+    return flatten(development), Counter(kind for kind, _ in flatten(heldout))
 
 
 @torch.inference_mode()
@@ -177,6 +183,20 @@ def confirmed(path):
     return [(r['category'], r['body']) for r in rows]
 
 
+def sources(fetch=False):
+    reader = csv.reader(io.StringIO(read('kor.csv', fetch), newline=''))
+    if next(reader)[:2] != ['content', 'label']:
+        raise ValueError('Unexpected schema')
+    candidates, counts = select([(row[0], row[1]) for row in reader])
+    parts, _ = split()
+    previous = sum(parts.values(), []) + augment(parts['train'])
+    # Extract test literals as plain strings. Do not execute or import the Ruby file.
+    cards = re.findall(r'<<-eos\n(.*?)\n\s*eos', read('card.rb', fetch), re.S)
+    fixtures = {template(body): ('payment', body) for body in cards}
+    previous += [Sample('fixture', normalize(body)[0], 0) for _, body in fixtures.values()]
+    return candidates, counts, parts, previous, fixtures
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     group = cli.add_mutually_exclusive_group()
@@ -188,16 +208,7 @@ def main():
     if args.confirmed:
         print(json.dumps(evaluate(confirmed(args.confirmed), models), indent=2))
         return
-    reader = csv.reader(io.StringIO(read('kor.csv', args.fetch), newline=''))
-    if next(reader)[:2] != ['content', 'label']:
-        raise ValueError('Unexpected schema')
-    candidates, counts = select([(row[0], row[1]) for row in reader])
-    parts, _ = split()
-    previous = sum(parts.values(), []) + augment(parts['train'])
-    # Extract test literals as plain strings. Do not execute or import the Ruby file.
-    cards = re.findall(r'<<-eos\n(.*?)\n\s*eos', read('card.rb', args.fetch), re.S)
-    fixtures = {template(body): ('payment', body) for body in cards}
-    previous += [Sample('fixture', normalize(body)[0], 0) for _, body in fixtures.values()]
+    candidates, counts, parts, previous, fixtures = sources(args.fetch)
     dev, reserved = partition(candidates, previous)
     counts['excluded_overlap'] = len(candidates) - len(dev) - sum(reserved.values())
     result = dict(sampling=counts, reserved_unscored=reserved,
