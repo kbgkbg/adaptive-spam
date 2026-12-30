@@ -12,3 +12,4 @@ artifacts/
 data/
 __pycache__/
 !MODEL_CARD.md
+!metrics_v2.json

@@ -1,19 +1,22 @@
 """Run a single local inference. No text is printed or saved."""
+import argparse
 from getpass import getpass
 import json
 import sys
 
 import torch
 
+from .cnn import CharacterCNN
 from .fetch import ROOT
 from .model import BaseModel, compact, encode, normalize, pack
 
 
-def load_model():
-    checkpoint = torch.load(ROOT / 'artifacts/base.pt', map_location='cpu', weights_only=True)
-    if checkpoint['format'] != 1:
+def load_model(version='v1'):
+    filename, fmt = {'v1': ('base.pt', 1), 'v2': ('cnn.pt', 2)}[version]
+    checkpoint = torch.load(ROOT / 'artifacts' / filename, map_location='cpu', weights_only=True)
+    if checkpoint['format'] != fmt:
         raise ValueError('Unexpected checkpoint version')
-    model = BaseModel()
+    model = BaseModel() if fmt == 1 else CharacterCNN(checkpoint['alphabet'])
     model.load_state_dict(checkpoint['state'])
     return model.eval(), checkpoint['threshold']
 
@@ -26,7 +29,8 @@ def classify(model, cut, raw):
         return dict(action='allow', international=international, logit=None)
     # Extra inference may trigger review, never promote the tag alone to spam.
     views = [text, folded] if international else [text]
-    scores = model(*pack([encode(view) for view in views])).tolist()
+    tokenize, collate = (model.encode, model.pack) if isinstance(model, CharacterCNN) else (encode, pack)
+    scores = model(*collate([tokenize(view) for view in views])).tolist()
     action = 'spam' if scores[0] > cut else 'allow'
     if international and action == 'allow' and scores[1] > cut:
         action = 'review'
@@ -35,6 +39,8 @@ def classify(model, cut, raw):
 
 
 if __name__ == '__main__':
-    model, cut = load_model()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--version', choices=('v1', 'v2'), default='v1')
+    model, cut = load_model(parser.parse_args().version)
     raw = getpass('문자 입력 > ') if sys.stdin.isatty() else sys.stdin.read()
     print(json.dumps(classify(model, cut, raw), ensure_ascii=False))

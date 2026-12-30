@@ -1,0 +1,129 @@
+{
+  "runtime": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "peak_allocated_bytes": 484035072,
+    "fit_seconds": 7.76
+  },
+  "train_augmentation": 84,
+  "seed": 2718,
+  "epochs": 8,
+  "selected": 5,
+  "threshold_logit": 0.0,
+  "parameters": 198849,
+  "cleaning": {
+    "duplicates": 10900,
+    "undocumented_label": 2700,
+    "conflicting_rows": 2,
+    "empty": 2,
+    "otp_ambiguous_negative_removed": 900,
+    "otp_repetitions_removed": 9090,
+    "groups": 52114
+  },
+  "sizes": {
+    "train": 43352,
+    "validation": 5443,
+    "test": 5403
+  },
+  "counts": {
+    "train": {
+      "korean.csv:1": 5479,
+      "korean.csv:0": 4621,
+      "phishing.zip:0": 29170,
+      "sms.zip:0": 3599,
+      "sms.zip:1": 477,
+      "otp.csv:0": 3,
+      "otp.csv:1": 3
+    },
+    "validation": {
+      "korean.csv:1": 711,
+      "korean.csv:0": 577,
+      "phishing.zip:0": 3646,
+      "sms.zip:0": 449,
+      "sms.zip:1": 58,
+      "otp.csv:0": 1,
+      "otp.csv:1": 1
+    },
+    "test": {
+      "korean.csv:1": 667,
+      "phishing.zip:1": 1,
+      "korean.csv:0": 577,
+      "phishing.zip:0": 3645,
+      "sms.zip:0": 451,
+      "sms.zip:1": 60,
+      "otp.csv:0": 1,
+      "otp.csv:1": 1
+    }
+  },
+  "validation": {
+    "normal": 4673,
+    "positive": 770,
+    "tp": 763,
+    "fp": 13,
+    "precision": 0.98325,
+    "recall": 0.99091,
+    "fpr": 0.00278,
+    "f1": 0.98706,
+    "ap": 0.99926
+  },
+  "test": {
+    "normal": 4674,
+    "positive": 729,
+    "tp": 720,
+    "fp": 7,
+    "precision": 0.99037,
+    "recall": 0.98765,
+    "fpr": 0.0015,
+    "f1": 0.98901,
+    "ap": 0.9992
+  },
+  "test_by_source": {
+    "korean.csv": {
+      "normal": 577,
+      "positive": 667,
+      "tp": 662,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9925,
+      "fpr": 0.0,
+      "f1": 0.99624,
+      "ap": 0.99999
+    },
+    "otp.csv": {
+      "normal": 1,
+      "positive": 1,
+      "tp": 0,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "fpr": 0.0,
+      "f1": 0.0,
+      "ap": 0.5
+    },
+    "phishing.zip": {
+      "normal": 3645,
+      "positive": 1,
+      "tp": 0,
+      "fp": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.00027,
+      "f1": 0.0,
+      "ap": 0.5
+    },
+    "sms.zip": {
+      "normal": 451,
+      "positive": 60,
+      "tp": 58,
+      "fp": 6,
+      "precision": 0.90625,
+      "recall": 0.96667,
+      "fpr": 0.0133,
+      "f1": 0.93548,
+      "ap": 0.98821
+    }
+  },
+  "architecture": "CharacterCNN",
+  "alphabet_size": 2140
+}

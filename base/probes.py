@@ -1,4 +1,5 @@
 """Small hand-written diagnostics, not an independent benchmark."""
+import argparse
 from collections import Counter
 
 from .predict import classify, load_model
@@ -15,7 +16,9 @@ EXAMPLES = {
 }
 
 if __name__ == '__main__':
-    model, cut = load_model()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--version', choices=('v1', 'v2'), default='v1')
+    model, cut = load_model(parser.parse_args().version)
     for category, texts in EXAMPLES.items():
         for prefix in ('', '[국제발신] '):
             counts = Counter(classify(model, cut, prefix+t)['action'] for t in texts)

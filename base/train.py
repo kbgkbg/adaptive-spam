@@ -1,4 +1,5 @@
 """Train on public corpora, select on validation, evaluate test only at the end."""
+import argparse
 from collections import Counter
 from copy import deepcopy
 import json
@@ -10,6 +11,7 @@ from torch import nn
 from sklearn.metrics import average_precision_score
 
 from .augment import augment
+from .cnn import CharacterCNN, vocabulary
 from .data import SEED, split
 from .fetch import ROOT
 from .model import BaseModel, compact, encode, pack
@@ -40,25 +42,34 @@ def metrics(rows, scores, cut):
                 ap=round(float(average_precision_score(y, scores)), 5) if pos and neg else None)
 
 
-def gpu_batch(samples):
-    return tuple(t.to('cuda') for t in pack(samples))
+def gpu_batch(model, samples):
+    collate = model.pack if isinstance(model, CharacterCNN) else pack
+    return tuple(t.to('cuda') for t in collate(samples))
 
 
 @torch.inference_mode()
 def predict(model, inputs):
     model.eval()
-    return torch.cat([model(*gpu_batch(inputs[i:i+BATCH])) for i in range(0, len(inputs), BATCH)]).tolist()
+    batches = (inputs[i:i+BATCH] for i in range(0, len(inputs), BATCH))
+    return torch.cat([model(*gpu_batch(model, batch)) for batch in batches]).tolist()
 
 
-def fit(train, val):
-    model = BaseModel().to('cuda')
-    # Dense GPU updates avoid sparse indexing overhead for this small table.
-    model.embedding.sparse = False
-    emb = torch.optim.Adagrad(model.embedding.parameters(), lr=0.18)
-    dense = torch.optim.AdamW([*model.encoder.parameters(), *model.head.parameters()], lr=0.003)
+def fit(train, val, version='v1'):
+    if version == 'v2':
+        model = CharacterCNN(vocabulary(train)).to('cuda')
+        optimizers = [torch.optim.AdamW(model.parameters(), lr=0.002)]
+        tokenize = model.encode
+    else:
+        model = BaseModel().to('cuda')
+        model.embedding.sparse = False
+        optimizers = [
+            torch.optim.Adagrad(model.embedding.parameters(), lr=0.18),
+            torch.optim.AdamW([*model.encoder.parameters(), *model.head.parameters()], lr=0.003),
+        ]
+        tokenize = encode
     rng = Random(SEED)
-    inputs = [(encode(r.text), encode(compact(r.text))) for r in train]
-    validation = [encode(r.text) for r in val]
+    inputs = [(tokenize(r.text), tokenize(compact(r.text))) for r in train]
+    validation = [tokenize(r.text) for r in val]
     labels = torch.tensor([r.label for r in train], dtype=torch.float, device='cuda')
     loss_fn = nn.BCEWithLogitsLoss(pos_weight=((len(train)-labels.sum())/labels.sum()).sqrt())
     indices = list(range(len(train)))
@@ -69,16 +80,16 @@ def fit(train, val):
         for i in range(0, len(indices), BATCH):
             ids = indices[i:i+BATCH]
             batch = [inputs[j][int(rng.random() < 0.3)] for j in ids]
-            emb.zero_grad()
-            dense.zero_grad()
-            loss = loss_fn(model(*gpu_batch(batch)), labels[ids])
+            for optimizer in optimizers:
+                optimizer.zero_grad()
+            loss = loss_fn(model(*gpu_batch(model, batch)), labels[ids])
             loss.backward()
             if epoch == 1 and i == 0:
                 if not loss.is_cuda or not all(p.grad is not None and p.grad.is_cuda for p in model.parameters()):
                     raise RuntimeError('GPU backward pass required')
                 print('Forward, loss and gradients on', loss.device, flush=True)
-            emb.step()
-            dense.step()
+            for optimizer in optimizers:
+                optimizer.step()
         scores = predict(model, validation)
         cut = threshold(val, scores)
         report = metrics(val, scores, cut)
@@ -92,6 +103,9 @@ def fit(train, val):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--version', choices=('v1', 'v2'), default='v1')
+    version = parser.parse_args().version
     torch.manual_seed(SEED)
     torch.set_num_threads(4)
     if not torch.cuda.is_available():
@@ -102,13 +116,14 @@ def main():
     extra = augment(parts['train'])
     torch.cuda.reset_peak_memory_stats()
     start = perf_counter()
-    model, epoch, cut, val = fit(parts['train'] + extra, parts['validation'])
+    model, epoch, cut, val = fit(parts['train'] + extra, parts['validation'], version)
     torch.cuda.synchronize()
     runtime = dict(gpu=torch.cuda.get_device_name(), torch=str(torch.__version__),
                    cuda=torch.version.cuda, peak_allocated_bytes=torch.cuda.max_memory_allocated(),
                    fit_seconds=round(perf_counter()-start, 2))
     test = parts['test']
-    scores = predict(model, [encode(r.text) for r in test])
+    tokenize = model.encode if version == 'v2' else encode
+    scores = predict(model, [tokenize(r.text) for r in test])
     by_source = {}
     for source in sorted(set(r.source for r in test)):
         rows, values = zip(*[(r, s) for r, s in zip(test, scores) if r.source == source])
@@ -119,8 +134,13 @@ def main():
                   sizes={k: len(v) for k, v in parts.items()}, counts=counts,
                   validation=val, test=metrics(test, scores, cut), test_by_source=by_source)
     OUTPUT.mkdir(exist_ok=True)
-    torch.save(dict(state=model.cpu().state_dict(), threshold=cut, format=1), OUTPUT / 'base.pt')
-    (OUTPUT / 'metrics.json').write_text(json.dumps(report, indent=2)+'\n')
+    checkpoint = dict(state=model.cpu().state_dict(), threshold=cut, format=1)
+    if version == 'v2':
+        checkpoint.update(format=2, alphabet=model.alphabet)
+        report.update(architecture='CharacterCNN', alphabet_size=len(model.alphabet))
+    stem, filename = ('cnn', 'metrics_v2') if version == 'v2' else ('base', 'metrics')
+    torch.save(checkpoint, OUTPUT / f'{stem}.pt')
+    (OUTPUT / f'{filename}.json').write_text(json.dumps(report, indent=2)+'\n')
     print('Test', report['test'])
 
 
