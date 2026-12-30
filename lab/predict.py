@@ -1,0 +1,72 @@
+"""Use a local study checkpoint or a simulated feedback adapter. No input logging."""
+
+import argparse
+from getpass import getpass
+import json
+import sys
+
+import torch
+
+from base.model import compact, normalize
+from .common import OUT, SEEDS
+from .personal import attach, load, tokens
+
+
+def restore(which, seed, method, n):
+    if which == "tuned":
+        trial = json.loads((OUT / "optuna.json").read_text())["best"]
+        which = f"search{trial}"
+    stem = f"{which}_{seed}"
+    model, ck = load(stem)
+    if method != "frozen":
+        if which != "tiny":
+            raise ValueError("The simulated adapter requires its own Tiny base")
+        adapter = torch.load(
+            OUT / f"{stem}_{method}_{n}.pt", map_location="cpu", weights_only=True
+        )
+        if adapter["base"] != stem:
+            raise ValueError("Mismatched adapter")
+        attach(model, adapter["rank"])
+        if set(adapter["weights"]) != {
+            k for k, p in model.named_parameters() if p.requires_grad
+        }:
+            raise ValueError("Missing or unexpected weights")
+        model.load_state_dict(adapter["weights"], strict=False)
+    return model.eval(), ck
+
+
+@torch.inference_mode()
+def classify(model, ck, body):
+    text, international = normalize(body)
+    if not compact(text):
+        return {"action": "allow"}
+    x = tokens(
+        [text, compact(text)] if international else [text], ck["alphabet"], "cpu"
+    )
+    scores = model(x).tolist()
+    cut = ck["threshold"]
+    decision = (
+        "spam"
+        if scores[0] > cut
+        else ("review" if international and scores[1] > cut else "allow")
+    )
+    return dict(action=decision, logit=round(scores[0], 4), cut=round(cut, 4))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--model", choices=["reference", "tiny", "tuned"], default="tuned"
+    )
+    parser.add_argument("--seed", type=int, choices=SEEDS, default=SEEDS[0])
+    parser.add_argument(
+        "--method", choices=["frozen", "head", "lora4", "lora8"], default="frozen"
+    )
+    parser.add_argument(
+        "--feedback", type=int, choices=[5, 10, 30, 50, 100], default=100
+    )
+    args = parser.parse_args()
+    torch.set_num_threads(1)
+    model, ck = restore(args.model, args.seed, args.method, args.feedback)
+    body = getpass("문자 > ") if sys.stdin.isatty() else sys.stdin.read()
+    print(json.dumps(classify(model, ck, body)))

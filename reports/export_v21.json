@@ -1,0 +1,8 @@
+{
+  "checkpoint": "v2.1",
+  "onnx_bytes": 800027,
+  "coreml_bytes": 410526,
+  "cases": 15,
+  "onnx_max_absolute_error": 2.86102294921875e-06,
+  "coreml_runtime_verified": false
+}

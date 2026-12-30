@@ -1,0 +1,82 @@
+{
+  "reference": {
+    "public": {
+      "normal": 4674,
+      "positive": 729,
+      "tp": 623,
+      "fp": 1,
+      "precision": 0.9984,
+      "recall": 0.8546,
+      "fpr": 0.00021,
+      "f1": 0.92092,
+      "ap": 0.9962
+    },
+    "notification_fp": 3,
+    "auth_fp": 1,
+    "smishing_tp": 520,
+    "cut": 4.343133449554443,
+    "cpu_forward_ms_p50_p95": [
+      0.5392915,
+      0.54760725
+    ]
+  },
+  "search11": {
+    "public": {
+      "normal": 4674,
+      "positive": 729,
+      "tp": 698,
+      "fp": 3,
+      "precision": 0.99572,
+      "recall": 0.95748,
+      "fpr": 0.00064,
+      "f1": 0.97622,
+      "ap": 0.99627
+    },
+    "notification_fp": 2,
+    "auth_fp": 1,
+    "smishing_tp": 774,
+    "cut": 0.08242667466402054,
+    "cpu_forward_ms_p50_p95": [
+      1.1482195000000002,
+      1.1652258500000001
+    ]
+  },
+  "tiny": {
+    "public": {
+      "normal": 4674,
+      "positive": 729,
+      "tp": 662,
+      "fp": 1,
+      "precision": 0.99849,
+      "recall": 0.90809,
+      "fpr": 0.00021,
+      "f1": 0.95115,
+      "ap": 0.99678
+    },
+    "notification_fp": 6,
+    "auth_fp": 3,
+    "smishing_tp": 550,
+    "cut": 2.3387978076934814,
+    "cpu_forward_ms_p50_p95": [
+      3.9334555,
+      4.00667215
+    ]
+  },
+  "xgb_hybrid": {
+    "public": {
+      "normal": 4674,
+      "positive": 729,
+      "tp": 702,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.96296,
+      "fpr": 0.0,
+      "f1": 0.98113,
+      "ap": 0.99895
+    },
+    "notification_fp": 4,
+    "auth_fp": 2,
+    "smishing_tp": 853,
+    "cut": 1.1700199842453003
+  }
+}
