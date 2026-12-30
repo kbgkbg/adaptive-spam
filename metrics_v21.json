@@ -1,0 +1,356 @@
+{
+  "runtime": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "peak_allocated_bytes": 484144128,
+    "fit_seconds": 7.95
+  },
+  "seed": 2718,
+  "selected_epoch": 5,
+  "n_train": 44096,
+  "parameters": 198993,
+  "replay_rows": 660,
+  "train_counts": {
+    "auth": 37,
+    "booking": 16,
+    "delivery": 99,
+    "bank": 7,
+    "payment": 11
+  },
+  "calibration_counts": {
+    "auth": 18,
+    "booking": 7,
+    "delivery": 35,
+    "bank": 3,
+    "payment": 7
+  },
+  "validation": {
+    "v2": {
+      "original": {
+        "cut": 0.0,
+        "public": {
+          "normal": 4673,
+          "positive": 770,
+          "tp": 763,
+          "fp": 13,
+          "precision": 0.98325,
+          "recall": 0.99091,
+          "fpr": 0.00278,
+          "f1": 0.98706,
+          "ap": 0.99926
+        },
+        "notification_fp": 61,
+        "auth_fp": 10
+      },
+      "calibrated": {
+        "cut": 8.896651268005371,
+        "public": {
+          "normal": 4673,
+          "positive": 770,
+          "tp": 413,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.53636,
+          "fpr": 0.0,
+          "f1": 0.69822,
+          "ap": 0.99926
+        },
+        "notification_fp": 3,
+        "auth_fp": 0
+      }
+    },
+    "v2.1": {
+      "original": {
+        "cut": 0.0,
+        "public": {
+          "normal": 4673,
+          "positive": 770,
+          "tp": 762,
+          "fp": 16,
+          "precision": 0.97943,
+          "recall": 0.98961,
+          "fpr": 0.00342,
+          "f1": 0.9845,
+          "ap": 0.99861
+        },
+        "notification_fp": 9,
+        "auth_fp": 5
+      },
+      "calibrated": {
+        "cut": 2.4471917152404785,
+        "public": {
+          "normal": 4673,
+          "positive": 770,
+          "tp": 752,
+          "fp": 9,
+          "precision": 0.98817,
+          "recall": 0.97662,
+          "fpr": 0.00193,
+          "f1": 0.98236,
+          "ap": 0.99861
+        },
+        "notification_fp": 1,
+        "auth_fp": 0
+      }
+    }
+  },
+  "test": {
+    "v2": {
+      "original": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 720,
+          "fp": 7,
+          "precision": 0.99037,
+          "recall": 0.98765,
+          "fpr": 0.0015,
+          "f1": 0.98901,
+          "ap": 0.9992
+        },
+        "heldout": {
+          "all": {
+            "n": 118,
+            "spam": 105
+          },
+          "auth": {
+            "n": 34,
+            "spam": 23
+          },
+          "international_auth": {
+            "n": 6,
+            "spam": 2
+          },
+          "booking": {
+            "n": 9,
+            "spam": 9
+          },
+          "delivery": {
+            "n": 58,
+            "spam": 57
+          },
+          "bank": {
+            "n": 5,
+            "spam": 4
+          },
+          "payment": {
+            "n": 12,
+            "spam": 12
+          }
+        },
+        "fixtures": {
+          "all": {
+            "n": 20,
+            "spam": 20
+          },
+          "payment": {
+            "n": 20,
+            "spam": 20
+          }
+        },
+        "external_smishing": {
+          "all": {
+            "n": 1007,
+            "spam": 988
+          },
+          "smishing": {
+            "n": 1007,
+            "spam": 988
+          }
+        }
+      },
+      "calibrated": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 395,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.54184,
+          "fpr": 0.0,
+          "f1": 0.70285,
+          "ap": 0.9992
+        },
+        "heldout": {
+          "all": {
+            "n": 118,
+            "spam": 4
+          },
+          "auth": {
+            "n": 34,
+            "spam": 1
+          },
+          "international_auth": {
+            "n": 6,
+            "spam": 0
+          },
+          "booking": {
+            "n": 9,
+            "spam": 0
+          },
+          "delivery": {
+            "n": 58,
+            "spam": 0
+          },
+          "bank": {
+            "n": 5,
+            "spam": 1
+          },
+          "payment": {
+            "n": 12,
+            "spam": 2
+          }
+        },
+        "fixtures": {
+          "all": {
+            "n": 20,
+            "spam": 1
+          },
+          "payment": {
+            "n": 20,
+            "spam": 1
+          }
+        },
+        "external_smishing": {
+          "all": {
+            "n": 1007,
+            "spam": 46
+          },
+          "smishing": {
+            "n": 1007,
+            "spam": 46
+          }
+        }
+      }
+    },
+    "v2.1": {
+      "original": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 722,
+          "fp": 10,
+          "precision": 0.98634,
+          "recall": 0.9904,
+          "fpr": 0.00214,
+          "f1": 0.98836,
+          "ap": 0.9988
+        },
+        "heldout": {
+          "all": {
+            "n": 118,
+            "spam": 16
+          },
+          "auth": {
+            "n": 34,
+            "spam": 7
+          },
+          "international_auth": {
+            "n": 6,
+            "spam": 0
+          },
+          "booking": {
+            "n": 9,
+            "spam": 2
+          },
+          "delivery": {
+            "n": 58,
+            "spam": 5
+          },
+          "bank": {
+            "n": 5,
+            "spam": 0
+          },
+          "payment": {
+            "n": 12,
+            "spam": 2
+          }
+        },
+        "fixtures": {
+          "all": {
+            "n": 20,
+            "spam": 18
+          },
+          "payment": {
+            "n": 20,
+            "spam": 18
+          }
+        },
+        "external_smishing": {
+          "all": {
+            "n": 1007,
+            "spam": 979
+          },
+          "smishing": {
+            "n": 1007,
+            "spam": 979
+          }
+        }
+      },
+      "calibrated": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 715,
+          "fp": 5,
+          "precision": 0.99306,
+          "recall": 0.9808,
+          "fpr": 0.00107,
+          "f1": 0.98689,
+          "ap": 0.9988
+        },
+        "heldout": {
+          "all": {
+            "n": 118,
+            "spam": 2
+          },
+          "auth": {
+            "n": 34,
+            "spam": 0
+          },
+          "international_auth": {
+            "n": 6,
+            "spam": 0
+          },
+          "booking": {
+            "n": 9,
+            "spam": 0
+          },
+          "delivery": {
+            "n": 58,
+            "spam": 2
+          },
+          "bank": {
+            "n": 5,
+            "spam": 0
+          },
+          "payment": {
+            "n": 12,
+            "spam": 0
+          }
+        },
+        "fixtures": {
+          "all": {
+            "n": 20,
+            "spam": 2
+          },
+          "payment": {
+            "n": 20,
+            "spam": 2
+          }
+        },
+        "external_smishing": {
+          "all": {
+            "n": 1007,
+            "spam": 879
+          },
+          "smishing": {
+            "n": 1007,
+            "spam": 879
+          }
+        }
+      }
+    }
+  }
+}

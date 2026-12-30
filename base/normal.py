@@ -202,10 +202,15 @@ def main():
     group = cli.add_mutually_exclusive_group()
     group.add_argument('--fetch', action='store_true')
     group.add_argument('--confirmed', type=Path)
+    cli.add_argument('--include-v21', action='store_true', help='Compare V2.1 on confirmed samples')
     args = cli.parse_args()
+    if args.include_v21 and not args.confirmed:
+        cli.error('--include-v21 requires --confirmed to avoid evaluating on training rows')
     torch.set_num_threads(1)
     models = {version: load_model(version) for version in ('v1', 'v2')}
     if args.confirmed:
+        if args.include_v21:
+            models["v2.1"] = load_model("v2.1")
         print(json.dumps(evaluate(confirmed(args.confirmed), models), indent=2))
         return
     candidates, counts, parts, previous, fixtures = sources(args.fetch)
