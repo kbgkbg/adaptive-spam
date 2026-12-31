@@ -1,0 +1,571 @@
+{
+  "counts": {
+    "spam": 807,
+    "normal": 68,
+    "auth": 13,
+    "payment": 10,
+    "bank": 3,
+    "delivery": 40,
+    "booking": 2,
+    "other": 0,
+    "international_spam": 38,
+    "international_normal": 5,
+    "international_auth": 5
+  },
+  "metrics": {
+    "v21": {
+      "spam": {
+        "n": 807,
+        "spam": 708,
+        "review": 0,
+        "allow": 99,
+        "spam_rate": 0.8773234200743495
+      },
+      "normal": {
+        "n": 68,
+        "spam": 1,
+        "review": 1,
+        "allow": 66,
+        "spam_rate": 0.014705882352941176
+      },
+      "auth": {
+        "n": 13,
+        "spam": 0,
+        "review": 1,
+        "allow": 12,
+        "spam_rate": 0.0
+      },
+      "payment": {
+        "n": 10,
+        "spam": 0,
+        "review": 0,
+        "allow": 10,
+        "spam_rate": 0.0
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 1,
+        "review": 0,
+        "allow": 39,
+        "spam_rate": 0.025
+      },
+      "booking": {
+        "n": 2,
+        "spam": 0,
+        "review": 0,
+        "allow": 2,
+        "spam_rate": 0.0
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 38,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 1,
+        "allow": 4,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 1,
+        "allow": 4,
+        "spam_rate": 0.0
+      }
+    },
+    "base_2718": {
+      "spam": {
+        "n": 807,
+        "spam": 685,
+        "review": 0,
+        "allow": 122,
+        "spam_rate": 0.8488228004956629
+      },
+      "normal": {
+        "n": 68,
+        "spam": 0,
+        "review": 0,
+        "allow": 68,
+        "spam_rate": 0.0
+      },
+      "auth": {
+        "n": 13,
+        "spam": 0,
+        "review": 0,
+        "allow": 13,
+        "spam_rate": 0.0
+      },
+      "payment": {
+        "n": 10,
+        "spam": 0,
+        "review": 0,
+        "allow": 10,
+        "spam_rate": 0.0
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 0,
+        "review": 0,
+        "allow": 40,
+        "spam_rate": 0.0
+      },
+      "booking": {
+        "n": 2,
+        "spam": 0,
+        "review": 0,
+        "allow": 2,
+        "spam_rate": 0.0
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 38,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      }
+    },
+    "public_lora_2718": {
+      "spam": {
+        "n": 807,
+        "spam": 702,
+        "review": 0,
+        "allow": 105,
+        "spam_rate": 0.8698884758364313
+      },
+      "normal": {
+        "n": 68,
+        "spam": 1,
+        "review": 0,
+        "allow": 67,
+        "spam_rate": 0.014705882352941176
+      },
+      "auth": {
+        "n": 13,
+        "spam": 0,
+        "review": 0,
+        "allow": 13,
+        "spam_rate": 0.0
+      },
+      "payment": {
+        "n": 10,
+        "spam": 0,
+        "review": 0,
+        "allow": 10,
+        "spam_rate": 0.0
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 0,
+        "review": 0,
+        "allow": 40,
+        "spam_rate": 0.0
+      },
+      "booking": {
+        "n": 2,
+        "spam": 1,
+        "review": 0,
+        "allow": 1,
+        "spam_rate": 0.5
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 38,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": 1.0
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      }
+    },
+    "base_3141": {
+      "spam": {
+        "n": 807,
+        "spam": 670,
+        "review": 1,
+        "allow": 136,
+        "spam_rate": 0.8302354399008675
+      },
+      "normal": {
+        "n": 68,
+        "spam": 2,
+        "review": 0,
+        "allow": 66,
+        "spam_rate": 0.029411764705882353
+      },
+      "auth": {
+        "n": 13,
+        "spam": 0,
+        "review": 0,
+        "allow": 13,
+        "spam_rate": 0.0
+      },
+      "payment": {
+        "n": 10,
+        "spam": 1,
+        "review": 0,
+        "allow": 9,
+        "spam_rate": 0.1
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 1,
+        "review": 0,
+        "allow": 39,
+        "spam_rate": 0.025
+      },
+      "booking": {
+        "n": 2,
+        "spam": 0,
+        "review": 0,
+        "allow": 2,
+        "spam_rate": 0.0
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 36,
+        "review": 1,
+        "allow": 1,
+        "spam_rate": 0.9473684210526315
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      }
+    },
+    "public_lora_3141": {
+      "spam": {
+        "n": 807,
+        "spam": 683,
+        "review": 0,
+        "allow": 124,
+        "spam_rate": 0.8463444857496902
+      },
+      "normal": {
+        "n": 68,
+        "spam": 3,
+        "review": 0,
+        "allow": 65,
+        "spam_rate": 0.04411764705882353
+      },
+      "auth": {
+        "n": 13,
+        "spam": 0,
+        "review": 0,
+        "allow": 13,
+        "spam_rate": 0.0
+      },
+      "payment": {
+        "n": 10,
+        "spam": 1,
+        "review": 0,
+        "allow": 9,
+        "spam_rate": 0.1
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 2,
+        "review": 0,
+        "allow": 38,
+        "spam_rate": 0.05
+      },
+      "booking": {
+        "n": 2,
+        "spam": 0,
+        "review": 0,
+        "allow": 2,
+        "spam_rate": 0.0
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 37,
+        "review": 0,
+        "allow": 1,
+        "spam_rate": 0.9736842105263158
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      }
+    },
+    "base_5772": {
+      "spam": {
+        "n": 807,
+        "spam": 671,
+        "review": 1,
+        "allow": 135,
+        "spam_rate": 0.8314745972738538
+      },
+      "normal": {
+        "n": 68,
+        "spam": 4,
+        "review": 0,
+        "allow": 64,
+        "spam_rate": 0.058823529411764705
+      },
+      "auth": {
+        "n": 13,
+        "spam": 1,
+        "review": 0,
+        "allow": 12,
+        "spam_rate": 0.07692307692307693
+      },
+      "payment": {
+        "n": 10,
+        "spam": 1,
+        "review": 0,
+        "allow": 9,
+        "spam_rate": 0.1
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 2,
+        "review": 0,
+        "allow": 38,
+        "spam_rate": 0.05
+      },
+      "booking": {
+        "n": 2,
+        "spam": 0,
+        "review": 0,
+        "allow": 2,
+        "spam_rate": 0.0
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 36,
+        "review": 1,
+        "allow": 1,
+        "spam_rate": 0.9473684210526315
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      }
+    },
+    "public_lora_5772": {
+      "spam": {
+        "n": 807,
+        "spam": 673,
+        "review": 1,
+        "allow": 133,
+        "spam_rate": 0.8339529120198265
+      },
+      "normal": {
+        "n": 68,
+        "spam": 4,
+        "review": 0,
+        "allow": 64,
+        "spam_rate": 0.058823529411764705
+      },
+      "auth": {
+        "n": 13,
+        "spam": 1,
+        "review": 0,
+        "allow": 12,
+        "spam_rate": 0.07692307692307693
+      },
+      "payment": {
+        "n": 10,
+        "spam": 1,
+        "review": 0,
+        "allow": 9,
+        "spam_rate": 0.1
+      },
+      "bank": {
+        "n": 3,
+        "spam": 0,
+        "review": 0,
+        "allow": 3,
+        "spam_rate": 0.0
+      },
+      "delivery": {
+        "n": 40,
+        "spam": 2,
+        "review": 0,
+        "allow": 38,
+        "spam_rate": 0.05
+      },
+      "booking": {
+        "n": 2,
+        "spam": 0,
+        "review": 0,
+        "allow": 2,
+        "spam_rate": 0.0
+      },
+      "other": {
+        "n": 0,
+        "spam": 0,
+        "review": 0,
+        "allow": 0,
+        "spam_rate": null
+      },
+      "international_spam": {
+        "n": 38,
+        "spam": 36,
+        "review": 1,
+        "allow": 1,
+        "spam_rate": 0.9473684210526315
+      },
+      "international_normal": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      },
+      "international_auth": {
+        "n": 5,
+        "spam": 0,
+        "review": 0,
+        "allow": 5,
+        "spam_rate": 0.0
+      }
+    }
+  },
+  "personal_lora_vs": {}
+}
