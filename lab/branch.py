@@ -157,11 +157,14 @@ def quantize(model):
     return result
 
 
-def session(model):
+def session(model, *, profile_prefix=None):
     import onnxruntime as ort
 
     ort.disable_telemetry_events()
     options = ort.SessionOptions()
+    if profile_prefix is not None:
+        options.enable_profiling = True
+        options.profile_file_prefix = str(profile_prefix)
     options.intra_op_num_threads = 1
     options.inter_op_num_threads = 1
     return ort.InferenceSession(

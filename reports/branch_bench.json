@@ -1,0 +1,66 @@
+{
+  "seed": 2718,
+  "warmup": 100,
+  "samples": 300,
+  "threads": 1,
+  "batch": 1,
+  "runs": {
+    "serial": {
+      "p50_p95_ms": [
+        11.697918000000001,
+        39.0718486
+      ],
+      "flips": 0,
+      "max_margin_error": 0.0
+    },
+    "shared": {
+      "p50_p95_ms": [
+        7.456073,
+        25.67004985
+      ],
+      "flips": 0,
+      "max_margin_error": 0.0
+    },
+    "ort_fp32": {
+      "p50_p95_ms": [
+        5.2562465,
+        22.355202950000002
+      ],
+      "flips": 0,
+      "max_margin_error": 2.9325485229492188e-05
+    },
+    "ort_int8_fixed": {
+      "p50_p95_ms": [
+        3.0533815,
+        11.921275050000004
+      ],
+      "flips": 0,
+      "max_margin_error": 0.976983904838562
+    }
+  },
+  "cpu_int8_operators": {
+    "Shape": 16,
+    "Gather": 22,
+    "Unsqueeze": 19,
+    "Slice": 2,
+    "Concat": 17,
+    "Reshape": 64,
+    "Equal": 2,
+    "Where": 1,
+    "Expand": 1,
+    "Add": 61,
+    "LayerNormalization": 33,
+    "DynamicQuantizeMatMul": 37,
+    "DynamicQuantizeLinear": 15,
+    "MatMulIntegerToFloat": 44,
+    "Transpose": 63,
+    "FusedMatMul": 16,
+    "Cast": 2,
+    "Mul": 1,
+    "Softmax": 16,
+    "MatMul": 31,
+    "Gelu": 12,
+    "BiasGelu": 4,
+    "Gemm": 2
+  }
+}
