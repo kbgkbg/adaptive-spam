@@ -15,7 +15,7 @@ from base.predict import load_model
 from .common import ROOT, SEEDS, dump, measure
 from .distill import load_student
 from .lora import Recipe, Scorer, configure, split_public, updates
-from .missed import LOCAL, cohort, count
+from .missed import LOCAL, cohort, count, public_counts
 from .models import Projection
 from .plm import PATH, Matrix, restore, tokenizer, verify
 
@@ -213,9 +213,10 @@ def experiment(part, tok, scale, private_path=None):
         if private_path:
             metrics = count(z, cut, prior, near, flags, normal, test, external)
         else:
-            metrics = count([0.0] * N + z, cut, [], [], [], normal, test, external)
-            for k in ("train_tp", "tp", "review", "new", "lost", "similar_tp"):
-                del metrics[k]
+            metrics = {
+                "cut": cut,
+                **public_counts([v > cut for v in z], normal, test, external),
+            }
         results.append({"seed": seed, "name": name, **metrics})
 
     for seed in SEEDS:
@@ -225,16 +226,17 @@ def experiment(part, tok, scale, private_path=None):
         original = guard.score(model)
         prior = (logs[N : N + 10] > initial).tolist() if private_path else []
         record(seed, "base", logs, initial, prior)
-        emb = representations(model, query)
-        valid_emb = representations(model, guard)
+        if scale:
+            emb = representations(model, query)
+            valid_emb = representations(model, guard)
         extra = support(model, tok, training, alerts, replay, initial)
         sources = [("public", public)]
         if private_path:
             sources.append(("personal", train))
         for source, examples in sources:
             pairs = Matrix(examples + negatives, tok)
-            center, axis = direction(representations(model, pairs))
             if scale:
+                center, axis = direction(representations(model, pairs))
                 calibration = original + scale * margin(valid_emb, center, axis)
                 threshold = measure(val, cal, calibration.tolist())["cut"]
                 record(

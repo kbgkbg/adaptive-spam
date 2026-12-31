@@ -189,11 +189,6 @@ def count(scores, cut, prior, near, flags, normal, public, external):
     val = pred[31 : 31 + n]
     folds = pred[31 + n : 31 + 2 * n]
     i = 31 + 2 * n
-    alerts = pred[i : i + len(normal)]
-    i += len(normal)
-    test = pred[i : i + len(public)]
-    tail = pred[i + len(public) :]
-    assert len(tail) == len(external)
     return {
         "cut": cut,
         "train_tp": sum(tr),
@@ -204,6 +199,19 @@ def count(scores, cut, prior, near, flags, normal, public, external):
         "new": sum(a and not b for a, b in zip(val, prior, strict=True)),
         "lost": sum(b and not a for a, b in zip(val, prior, strict=True)),
         "similar_tp": sum(a and r >= 0.45 for a, r in zip(val, near, strict=True)),
+        **public_counts(pred[i:], normal, public, external),
+    }
+
+
+def public_counts(pred, normal, public, external):
+    """Shared tail of the public and opt-in personal evaluation sets."""
+    i = len(normal)
+    alerts = pred[:i]
+    test = pred[i : i + len(public)]
+    tail = pred[i + len(public) :]
+    if len(tail) != len(external):
+        raise ValueError("Wrong external sample count")
+    return {
         "alert_fp": sum(alerts),
         "auth_fp": sum(
             a and row[0] == "auth" for a, row in zip(alerts, normal, strict=True)
