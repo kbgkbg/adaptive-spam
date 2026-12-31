@@ -1,6 +1,7 @@
 """Preserve existing detections while learning from public or locked local feedback."""
 
 import argparse
+import copy
 import json
 import os
 from hashlib import sha256
@@ -84,13 +85,17 @@ def save_adapter(model, name, seed, rank, cut, extra_cut):
     )
 
 
-def load_adapter(name, seed, rank=8):
+def load_adapter(name, seed, rank=8, *, base=None):
     state = torch.load(
         PRIVATE / f"{name}_{seed}_r{rank}.pt", map_location="cpu", weights_only=True
     )
     if state["sha"] != fingerprint(name, seed) or state["rank"] != rank:
         raise ValueError("Mismatched personal adapter")
-    model = projections(base_model(name, seed, "cpu")[0])
+    if base is None:
+        model = projections(base_model(name, seed, "cpu")[0])
+    else:
+        # Share the frozen parameters, but keep distinct Q/V modules and heads.
+        model = copy.deepcopy(base, {id(p): p for p in base.encoder.parameters()})
     configure(model, Recipe(rank, LR, True, WEIGHT, True))
     if {k for k, v in model.named_parameters() if v.requires_grad} != set(
         state["weights"]
@@ -100,7 +105,42 @@ def load_adapter(name, seed, rank=8):
     return model.eval(), state["cut"], state["extra_cut"]
 
 
-def experiment(part, tok, policy, path=None):
+class Retained(torch.nn.Module):
+    """Compare signed margins. The head-only method needs one encoder pass."""
+
+    def __init__(self, base, old, adapter, extra, rank):
+        super().__init__()
+        self.base, self.adapter = base, adapter
+        self.old, self.extra, self.rank = old, extra, rank
+
+    def forward(self, x):
+        if self.rank:
+            return combine(self.base(x), self.old, self.adapter(x), self.extra)
+        z = self.base.features(x)
+        return combine(
+            self.base.head(z).flatten(),
+            self.old,
+            self.adapter.head(z).flatten(),
+            self.extra,
+        )
+
+
+def inference(name, seed, method):
+    if method == "base":
+        return base_model(name, seed, "cpu")
+    if method not in ("head", "lora", "head_retain", "lora_retain"):
+        raise ValueError("Unknown adaptation method")
+    rank = 8 if method.startswith("lora") else 0
+    if not method.endswith("_retain"):
+        model, cut, _ = load_adapter(name, seed, rank)
+        return model, cut
+    base, old = base_model(name, seed, "cpu")
+    base = projections(base)
+    adapter, _, extra = load_adapter(name, seed, rank, base=base)
+    return Retained(base, old, adapter, extra, rank).eval(), 0.0
+
+
+def experiment(part, tok, policy, path=None, public_control=False):
     feedback, replay, val, cal, _, ext, test, training, alerts = part
     positives = [normalize(t)[0] for k, t in feedback if k == "smishing"][:N]
     negatives = [normalize(t)[0] for k, t in feedback if k != "smishing"][:N]
@@ -108,12 +148,14 @@ def experiment(part, tok, policy, path=None):
     external = [normalize(t)[0] for k, t in ext if k == "smishing"]
     targets = [normalize(t)[0] for _, t in normal] + [r.text for r in test] + external
     if path:
-        plan, positives, held, near = cohort(path)
+        plan, train, held, near = cohort(path)
         if plan != json.loads((LOCAL / "split.json").read_text()):
             raise ValueError("V4.2 split mismatch")
         validation = [t for t, _ in held]
         flags = [f for _, f in held]
-        targets = positives + validation + [compact(t) for t in validation] + targets
+        targets = train + validation + [compact(t) for t in validation] + targets
+        if not public_control:
+            positives = train
         PRIVATE.mkdir(exist_ok=True, mode=0o700)
     guard = Matrix([r.text for r in val] + [normalize(t)[0] for _, t in cal], tok)
     mask = torch.tensor([r.label == 0 for r in val] + [True] * len(cal), device="cuda")
@@ -168,7 +210,7 @@ def experiment(part, tok, policy, path=None):
                 record(
                     label + "_retain", combine(baseline, old, scores, extra_cut), 0.0
                 )
-                if path:
+                if path and not public_control:
                     save_adapter(model, name, seed, rank, cut, extra_cut)
                     loaded, c, d = load_adapter(name, seed, rank)
                     check = Matrix(positives + validation, tok, "cpu").score(loaded)
@@ -193,10 +235,19 @@ def run():
     parser.add_argument(
         "--packed", action="store_true", help="Use the 12-layer INT8 storage variant"
     )
+    parser.add_argument(
+        "--public-control",
+        action="store_true",
+        help="Evaluate matched public-only updates on the locked local split",
+    )
     args = parser.parse_args()
+    if args.public_control and not args.confirmed_spam:
+        parser.error("--public-control requires the local evaluation file")
     policy = {**POLICY, "models": ["q12"]} if args.packed else POLICY
     report = REPORT.with_name("retain_packed.json") if args.packed else REPORT
     local = PRIVATE / ("packed.json" if args.packed else "aggregate.json")
+    if args.public_control:
+        local = local.with_name("control_" + local.name)
     if args.confirmed_spam:
         os.umask(0o077)
         if json.loads(report.read_text())["policy"] != policy:
@@ -204,7 +255,17 @@ def run():
     verify()
     torch.set_num_threads(2)
     print(torch.cuda.get_device_name(), flush=True)
-    results = experiment(split_public(), tokenizer(), policy, args.confirmed_spam)
+    results = experiment(
+        split_public(), tokenizer(), policy, args.confirmed_spam, args.public_control
+    )
+    if args.public_control:
+        public_rows = json.loads(report.read_text())["runs"]
+        for row, expected in zip(results["runs"], public_rows, strict=True):
+            if any(row[k] != v for k, v in expected.items()):
+                raise ValueError(
+                    "Public control does not reproduce the saved public counts"
+                )
+        results["training_source"] = "public"
     dump(local if args.confirmed_spam else report, results)
 
 
