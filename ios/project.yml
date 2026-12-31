@@ -1,0 +1,59 @@
+name: AdaptiveSpam
+options:
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.6.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: YES
+    COREML_CODEGEN_LANGUAGE: Swift
+    ADAPTIVE_BUNDLE: org.example.AdaptiveSpam
+targets:
+  AdaptiveSpam:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared
+      - path: Generated/AdaptiveCNN.mlpackage
+        buildPhase: sources
+      - path: Generated/Metadata.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(ADAPTIVE_BUNDLE)
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    dependencies:
+      - target: MessageFilter
+        embed: true
+  MessageFilter:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Filter
+      - Shared
+      - path: Generated/AdaptiveCNN.mlpackage
+        buildPhase: sources
+      - path: Generated/Metadata.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(ADAPTIVE_BUNDLE).MessageFilter
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+    info:
+      path: Filter/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.identitylookup.message-filter
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).MessageFilterExtension
+schemes:
+  AdaptiveSpam:
+    build:
+      targets:
+        AdaptiveSpam: all
+    run:
+      config: Debug

@@ -13,3 +13,5 @@ SQLAlchemy==2.1.10
 tensorboard==2.22.0
 tensorboard-data-server==0.7.2
 xgboost==3.5.0
+tree-sitter==0.27.0
+tree-sitter-swift==0.7.6
