@@ -63,7 +63,13 @@ python -m lab.prospective prepare --history private/missed.json
 python -m lab.prospective check
 ```
 
-실제 수신 문자는 분류를 확인한 뒤 아래 명령 중 하나를 실행하고 가린 본문을 숨김 프롬프트에 입력한다. 본문을 명령 인자에 붙이지 않는다. 기본 수신일은 PC의 오늘 날짜이며 `--received-on YYYY-MM-DD`로 실제 수신일을 지정할 수 있다.
+PC에서 Tkinter를 사용할 수 있다면 아래 명령으로 **로컬 입력 창**을 연다. 창을 여는 것만으로 수집 기간이 시작되지는 않는다. 수신일과 유형을 선택하고 개인 정보를 가린 본문을 붙여넣은 다음 직접 확인한 경우에만 체크하고 저장한다. 저장이 성공하면 입력란이 비워지고 등록 건수와 평가 가능일이 표시된다. 터미널과 입력 창은 같은 관찰 파일을 사용하므로 한 건은 한 번만 등록한다.
+
+```bash
+python -m lab.collect
+```
+
+터미널로 등록하려면 분류를 확인한 뒤 아래 명령 중 하나를 실행하고 가린 본문을 숨김 프롬프트에 입력한다. 본문을 명령 인자에 붙이지 않는다. 기본 수신일은 PC의 오늘 날짜이며 `--received-on YYYY-MM-DD`로 실제 수신일을 지정할 수 있다.
 
 ```bash
 python -m lab.prospective add spam --confirmed

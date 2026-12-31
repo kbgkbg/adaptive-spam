@@ -127,7 +127,7 @@ def window(rows, earliest, today, start=None, *, final=False):
     return first.isoformat(), clean_rows
 
 
-def check(today, additions=(), final=False, *, batch=False):
+def collect(today, additions=(), final=False, *, batch=False):
     state = read(DATA)
     lock = read(LOCK)
     if state["freeze"] != sha256(LOCK.read_bytes()).hexdigest():
@@ -150,21 +150,19 @@ def check(today, additions=(), final=False, *, batch=False):
             ):
                 raise ValueError("Batch overlaps a previous receipt date and template")
         dump(DATA, {**state, "start": start, "messages": rows})
-    print(
-        json.dumps(
-            {
-                "start": start,
-                "evaluate_from": (
-                    date.fromisoformat(start) + timedelta(days=DAYS)
-                ).isoformat()
-                if start
-                else None,
-                "categories": dict(Counter(r["category"] for r in rows)),
-                "finalized": RESULT.exists(),
-            },
-            ensure_ascii=False,
-        )
-    )
+    return rows, {
+        "start": start,
+        "evaluate_from": (date.fromisoformat(start) + timedelta(days=DAYS)).isoformat()
+        if start
+        else None,
+        "categories": dict(Counter(r["category"] for r in rows)),
+        "finalized": RESULT.exists(),
+    }
+
+
+def check(today, additions=(), final=False, *, batch=False):
+    rows, info = collect(today, additions, final, batch=batch)
+    print(json.dumps(info, ensure_ascii=False))
     return rows
 
 
