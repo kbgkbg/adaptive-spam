@@ -1,0 +1,6904 @@
+{
+  "winners": {
+    "head": {
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "dev_recall": 0.37333333333333335,
+      "eligible": 20
+    },
+    "lora": {
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "dev_recall": 0.3911111111111111,
+      "eligible": 34
+    }
+  },
+  "runs": [
+    {
+      "family": "base",
+      "seed": 2718,
+      "cut": 2.3387978076934814,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.225661516189575,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.0048863887786865,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.5549211502075195,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.3096567392349243,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 77,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.22243595123291,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.9933406114578247,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.487667202949524,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 693,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.0751581192016602,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.8918910026550293,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.198747158050537,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.4449905157089233,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 680,
+      "positive": 770,
+      "dev_tp": 73,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.5520535707473755,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 667,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.8765203952789307,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.0741721391677856,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.0436720848083496,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 82,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.1385623216629028,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 680,
+      "positive": 770,
+      "dev_tp": 76,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.1272231340408325,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.3968067169189453,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 681,
+      "positive": 770,
+      "dev_tp": 73,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.7151892185211182,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 659,
+      "positive": 770,
+      "dev_tp": 61,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 2.0631484985351562,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 649,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.022692084312439,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 82,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 0.8181155920028687,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 689,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.0718510150909424,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 673,
+      "positive": 770,
+      "dev_tp": 76,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.5791950225830078,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 655,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.330909490585327,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.2912275791168213,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.0182952880859375,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 681,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.8558064699172974,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 659,
+      "positive": 770,
+      "dev_tp": 62,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.325904130935669,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.2681891918182373,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.8528227806091309,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.302835464477539,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 679,
+      "positive": 770,
+      "dev_tp": 76,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.2187819480895996,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.9684566259384155,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 77,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.514978289604187,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 680,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 2.002289056777954,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 638,
+      "positive": 770,
+      "dev_tp": 57,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.2100164890289307,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.9308170080184937,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.2641558647155762,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.5388295650482178,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 653,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.2789082527160645,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.832708716392517,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 680,
+      "positive": 770,
+      "dev_tp": 76,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.8202154636383057,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 587,
+      "positive": 770,
+      "dev_tp": 43,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 2.9545421600341797,
+      "fp": 14,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 633,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.2525594234466553,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.5920867919921875,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 689,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.1861374378204346,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 627,
+      "positive": 770,
+      "dev_tp": 66,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 3.198608160018921,
+      "fp": 15,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 589,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.8519517183303833,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 77,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.2776718139648438,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 665,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 3.0661442279815674,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 544,
+      "positive": 770,
+      "dev_tp": 35,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 4.590113162994385,
+      "fp": 15,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 585,
+      "positive": 770,
+      "dev_tp": 57,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.8002873659133911,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 0.9073328971862793,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 681,
+      "positive": 770,
+      "dev_tp": 77,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.6362433433532715,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 575,
+      "positive": 770,
+      "dev_tp": 49,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 3.95587158203125,
+      "fp": 18,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 587,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.9541964530944824,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 681,
+      "positive": 770,
+      "dev_tp": 76,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.589301824569702,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 591,
+      "positive": 770,
+      "dev_tp": 47,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 3.8198161125183105,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 587,
+      "positive": 770,
+      "dev_tp": 57,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 6.2778472900390625,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 202,
+      "positive": 770,
+      "dev_tp": 8,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.8123611211776733,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 686,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.9729902744293213,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 636,
+      "positive": 770,
+      "dev_tp": 66,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 3.2934157848358154,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 593,
+      "positive": 770,
+      "dev_tp": 86,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 6.280242919921875,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 277,
+      "positive": 770,
+      "dev_tp": 11,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.150335669517517,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 677,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 3.099233388900757,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 543,
+      "positive": 770,
+      "dev_tp": 32,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 6.530189037322998,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 482,
+      "positive": 770,
+      "dev_tp": 18,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 10.674267768859863,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 322,
+      "positive": 770,
+      "dev_tp": 3,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 0.8434621095657349,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 687,
+      "positive": 770,
+      "dev_tp": 79,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.7267115116119385,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 582,
+      "positive": 770,
+      "dev_tp": 53,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 4.564658164978027,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 553,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 9.443559646606445,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 155,
+      "positive": 770,
+      "dev_tp": 0,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.2783873081207275,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.1063311100006104,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 82,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.5488077402114868,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 2.2112488746643066,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 617,
+      "positive": 770,
+      "dev_tp": 64,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.2729671001434326,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.079659938812256,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 84,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.2766342163085938,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 84,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.4695014953613281,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 649,
+      "positive": 770,
+      "dev_tp": 89,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.16652512550354,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 81,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.8047819137573242,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 82,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.3777142763137817,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 682,
+      "positive": 770,
+      "dev_tp": 75,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 2.308530807495117,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 598,
+      "positive": 770,
+      "dev_tp": 59,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.1575889587402344,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 685,
+      "positive": 770,
+      "dev_tp": 82,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.7524182796478271,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 1.0023940801620483,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 683,
+      "positive": 770,
+      "dev_tp": 87,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 1.758599877357483,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 627,
+      "positive": 770,
+      "dev_tp": 75,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 2.0351147651672363,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.2565079927444458,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 676,
+      "positive": 770,
+      "dev_tp": 82,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.8422234058380127,
+      "fp": 5,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 568,
+      "positive": 770,
+      "dev_tp": 57,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 4.762094497680664,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 546,
+      "positive": 770,
+      "dev_tp": 45,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.9980928897857666,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 0.7506035566329956,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 683,
+      "positive": 770,
+      "dev_tp": 91,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.5875957012176514,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 515,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 4.457019805908203,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 525,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.6375945806503296,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 1.3218282461166382,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 666,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 3.2415976524353027,
+      "fp": 6,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 574,
+      "positive": 770,
+      "dev_tp": 53,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 7.493912696838379,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 430,
+      "positive": 770,
+      "dev_tp": 16,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.5628587007522583,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 0.7489748597145081,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 672,
+      "positive": 770,
+      "dev_tp": 86,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 2.8265326023101807,
+      "fp": 5,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 488,
+      "positive": 770,
+      "dev_tp": 58,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 6.158389091491699,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 459,
+      "positive": 770,
+      "dev_tp": 37,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.2037055492401123,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 683,
+      "positive": 770,
+      "dev_tp": 85,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 3.243776559829712,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 539,
+      "positive": 770,
+      "dev_tp": 47,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 6.218114376068115,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 354,
+      "positive": 770,
+      "dev_tp": 10,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 6.310716152191162,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 233,
+      "positive": 770,
+      "dev_tp": 15,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 0.8635091781616211,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 91,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.9566407203674316,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 461,
+      "positive": 770,
+      "dev_tp": 65,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 5.838649272918701,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 310,
+      "positive": 770,
+      "dev_tp": 23,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 6.307726860046387,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 172,
+      "positive": 770,
+      "dev_tp": 16,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 1.0523107051849365,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 677,
+      "positive": 770,
+      "dev_tp": 73,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.9799137115478516,
+      "fp": 6,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 541,
+      "positive": 770,
+      "dev_tp": 50,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 8.92916488647461,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 250,
+      "positive": 770,
+      "dev_tp": 3,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 10.999516487121582,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 185,
+      "positive": 770,
+      "dev_tp": 5,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 2718,
+      "cut": 0.5117138624191284,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 680,
+      "positive": 770,
+      "dev_tp": 87,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 2718,
+      "cut": 2.9757418632507324,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 366,
+      "positive": 770,
+      "dev_tp": 45,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 2718,
+      "cut": 7.582918167114258,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 181,
+      "positive": 770,
+      "dev_tp": 4,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 2718,
+      "cut": 10.002198219299316,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 227,
+      "positive": 770,
+      "dev_tp": 5,
+      "dev_n": 150
+    },
+    {
+      "family": "base",
+      "seed": 3141,
+      "cut": 2.214024305343628,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.0984253883361816,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.8728065490722656,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.4506531953811646,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.3576215505599976,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 693,
+      "positive": 770,
+      "dev_tp": 73,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.1003150939941406,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.8773624897003174,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.4150516986846924,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.2025530338287354,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.7575100660324097,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.1549739837646484,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.4605828523635864,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 695,
+      "positive": 770,
+      "dev_tp": 74,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.3118284940719604,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 699,
+      "positive": 770,
+      "dev_tp": 80,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.7632890939712524,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.0627962350845337,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.3390169143676758,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.3623932600021362,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 76,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.0617436170578003,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.4807602167129517,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 695,
+      "positive": 770,
+      "dev_tp": 74,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.2914499044418335,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 701,
+      "positive": 770,
+      "dev_tp": 83,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.293001651763916,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 702,
+      "positive": 770,
+      "dev_tp": 89,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 0.9900281429290771,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.2090210914611816,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.329479694366455,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 693,
+      "positive": 770,
+      "dev_tp": 78,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.288199782371521,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 696,
+      "positive": 770,
+      "dev_tp": 87,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.1994941234588623,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.1513688564300537,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 689,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.8948884010314941,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 681,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.847171664237976,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 657,
+      "positive": 770,
+      "dev_tp": 56,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.20009708404541,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.152029275894165,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.867583155632019,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 680,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.6991333961486816,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 649,
+      "positive": 770,
+      "dev_tp": 56,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.0842697620391846,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.8198387622833252,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.419264554977417,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 683,
+      "positive": 770,
+      "dev_tp": 68,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.9452388286590576,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 661,
+      "positive": 770,
+      "dev_tp": 61,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.0867934226989746,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.823560118675232,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.316862940788269,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 681,
+      "positive": 770,
+      "dev_tp": 68,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.8315004110336304,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 654,
+      "positive": 770,
+      "dev_tp": 63,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.132460355758667,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 689,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.7116755247116089,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 672,
+      "positive": 770,
+      "dev_tp": 64,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.38077974319458,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 621,
+      "positive": 770,
+      "dev_tp": 45,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 3.037534236907959,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 626,
+      "positive": 770,
+      "dev_tp": 48,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.1320674419403076,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 688,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.6522079706192017,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 671,
+      "positive": 770,
+      "dev_tp": 63,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.2702512741088867,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 596,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 2.883103847503662,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 602,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.6903586387634277,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.2666616439819336,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 678,
+      "positive": 770,
+      "dev_tp": 66,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.660309314727783,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 606,
+      "positive": 770,
+      "dev_tp": 46,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 4.259378910064697,
+      "fp": 10,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 643,
+      "positive": 770,
+      "dev_tp": 58,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.6923538446426392,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 689,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.055733323097229,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 672,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.647503137588501,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 573,
+      "positive": 770,
+      "dev_tp": 56,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 3.4961674213409424,
+      "fp": 7,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 629,
+      "positive": 770,
+      "dev_tp": 57,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.797810435295105,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 679,
+      "positive": 770,
+      "dev_tp": 66,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.4009861946105957,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 620,
+      "positive": 770,
+      "dev_tp": 46,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 3.3575828075408936,
+      "fp": 6,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 616,
+      "positive": 770,
+      "dev_tp": 50,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 6.232349872589111,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 456,
+      "positive": 770,
+      "dev_tp": 47,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.7632588148117065,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 678,
+      "positive": 770,
+      "dev_tp": 65,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.210210084915161,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 587,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 3.0149457454681396,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 607,
+      "positive": 770,
+      "dev_tp": 48,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 6.182955741882324,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 464,
+      "positive": 770,
+      "dev_tp": 50,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.0913506746292114,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 679,
+      "positive": 770,
+      "dev_tp": 68,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.8746769428253174,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 581,
+      "positive": 770,
+      "dev_tp": 49,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 5.392068862915039,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 615,
+      "positive": 770,
+      "dev_tp": 51,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 14.28125286102295,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 478,
+      "positive": 770,
+      "dev_tp": 25,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 0.9013203382492065,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 674,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.9838764667510986,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 568,
+      "positive": 770,
+      "dev_tp": 56,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 3.925703525543213,
+      "fp": 19,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 628,
+      "positive": 770,
+      "dev_tp": 51,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 12.801680564880371,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 395,
+      "positive": 770,
+      "dev_tp": 28,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.174642324447632,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.059119701385498,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.6538711786270142,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 679,
+      "positive": 770,
+      "dev_tp": 68,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 2.05295991897583,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 645,
+      "positive": 770,
+      "dev_tp": 54,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.1744155883789062,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.0508406162261963,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 692,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.5457850694656372,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 675,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 1.9145047664642334,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 626,
+      "positive": 770,
+      "dev_tp": 61,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.060009479522705,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.7399497032165527,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 690,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.4206496477127075,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 683,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 2.122232437133789,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 649,
+      "positive": 770,
+      "dev_tp": 58,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.061497211456299,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.7309916019439697,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 72,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 1.2531181573867798,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 677,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 2.024158477783203,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 629,
+      "positive": 770,
+      "dev_tp": 65,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.0144054889678955,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 68,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.4933761358261108,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 667,
+      "positive": 770,
+      "dev_tp": 64,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.453810691833496,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 594,
+      "positive": 770,
+      "dev_tp": 42,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 4.201681613922119,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 618,
+      "positive": 770,
+      "dev_tp": 47,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 2.004638910293579,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 69,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.306261420249939,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 660,
+      "positive": 770,
+      "dev_tp": 64,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.423757553100586,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 555,
+      "positive": 770,
+      "dev_tp": 59,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 3.4394538402557373,
+      "fp": 13,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 623,
+      "positive": 770,
+      "dev_tp": 52,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.591043472290039,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 70,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.411099910736084,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 673,
+      "positive": 770,
+      "dev_tp": 67,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.830281972885132,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 616,
+      "positive": 770,
+      "dev_tp": 45,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 7.492244720458984,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 579,
+      "positive": 770,
+      "dev_tp": 38,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.5785350799560547,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 3,
+      "tp": 691,
+      "positive": 770,
+      "dev_tp": 71,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 1.1622412204742432,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 661,
+      "positive": 770,
+      "dev_tp": 73,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 2.58799409866333,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 593,
+      "positive": 770,
+      "dev_tp": 61,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 5.369710922241211,
+      "fp": 18,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 610,
+      "positive": 770,
+      "dev_tp": 41,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.4611225128173828,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 674,
+      "positive": 770,
+      "dev_tp": 65,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.657294273376465,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 590,
+      "positive": 770,
+      "dev_tp": 45,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 4.839991092681885,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 599,
+      "positive": 770,
+      "dev_tp": 44,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 6.351006031036377,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 241,
+      "positive": 770,
+      "dev_tp": 32,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.3236526250839233,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 668,
+      "positive": 770,
+      "dev_tp": 64,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.706603765487671,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 531,
+      "positive": 770,
+      "dev_tp": 60,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 4.950856685638428,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 560,
+      "positive": 770,
+      "dev_tp": 27,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 6.345095634460449,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 261,
+      "positive": 770,
+      "dev_tp": 44,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 1.1464836597442627,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 676,
+      "positive": 770,
+      "dev_tp": 69,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.7031891345977783,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 577,
+      "positive": 770,
+      "dev_tp": 46,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 8.609657287597656,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 566,
+      "positive": 770,
+      "dev_tp": 44,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 14.077737808227539,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 392,
+      "positive": 770,
+      "dev_tp": 27,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 3141,
+      "cut": 0.9035061001777649,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 2,
+      "tp": 666,
+      "positive": 770,
+      "dev_tp": 74,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 3141,
+      "cut": 2.7215356826782227,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 543,
+      "positive": 770,
+      "dev_tp": 59,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 3141,
+      "cut": 6.972711086273193,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 562,
+      "positive": 770,
+      "dev_tp": 31,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 3141,
+      "cut": 12.922658920288086,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 376,
+      "positive": 770,
+      "dev_tp": 19,
+      "dev_n": 150
+    },
+    {
+      "family": "base",
+      "seed": 5772,
+      "cut": 4.721850395202637,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.559937477111816,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.238333702087402,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.492324113845825,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.770829200744629,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.5605974197387695,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.240048408508301,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.4851784706115723,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.6448378562927246,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.075523853302002,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.8860268592834473,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.6984047889709473,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.774603843688965,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 537,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.078049182891846,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.866755247116089,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.2009055614471436,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.628929376602173,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 2.834975004196167,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.4391372203826904,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.6787843704223633,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 537,
+      "positive": 770,
+      "dev_tp": 14,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 3.042079448699951,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 550,
+      "positive": 770,
+      "dev_tp": 17,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 2.8265557289123535,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 1.7852610349655151,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 532,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.6844353675842285,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 535,
+      "positive": 770,
+      "dev_tp": 14,
+      "dev_n": 150
+    },
+    {
+      "family": "head",
+      "config": {
+        "rank": 0,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.5967252254486084,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 547,
+      "positive": 770,
+      "dev_tp": 23,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.70378303527832,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.646286964416504,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 532,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 4.315869331359863,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 528,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 3.2294347286224365,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 479,
+      "positive": 770,
+      "dev_tp": 19,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.702757835388184,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.6375532150268555,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 4.209752082824707,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 532,
+      "positive": 770,
+      "dev_tp": 14,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.6729018688201904,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 527,
+      "positive": 770,
+      "dev_tp": 30,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.542268753051758,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.1698737144470215,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.234593152999878,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 529,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.8966152667999268,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 482,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.5419182777404785,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.162314414978027,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.1284451484680176,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.470796585083008,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 511,
+      "positive": 770,
+      "dev_tp": 17,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.622386932373047,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.024814605712891,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 525,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.245964765548706,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 423,
+      "positive": 770,
+      "dev_tp": 17,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 3.0195891857147217,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 574,
+      "positive": 770,
+      "dev_tp": 41,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.614813804626465,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 3.8769118785858154,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 15,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.4280073642730713,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 437,
+      "positive": 770,
+      "dev_tp": 31,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.6664061546325684,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 498,
+      "positive": 770,
+      "dev_tp": 46,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 3.985403299331665,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 531,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.5384955406188965,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 517,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.3887643814086914,
+      "fp": 0,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 365,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 3.522082567214966,
+      "fp": 5,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 607,
+      "positive": 770,
+      "dev_tp": 48,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 3.980056047439575,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.3582284450531006,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 529,
+      "positive": 770,
+      "dev_tp": 14,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.926224946975708,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 379,
+      "positive": 770,
+      "dev_tp": 14,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.984618663787842,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 546,
+      "positive": 770,
+      "dev_tp": 54,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.1806535720825195,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 528,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.838212490081787,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 419,
+      "positive": 770,
+      "dev_tp": 21,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.820835828781128,
+      "fp": 5,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 599,
+      "positive": 770,
+      "dev_tp": 47,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 5.873449325561523,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 549,
+      "positive": 770,
+      "dev_tp": 31,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.119992256164551,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 532,
+      "positive": 770,
+      "dev_tp": 14,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 1.9105632305145264,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 401,
+      "positive": 770,
+      "dev_tp": 42,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.7073888778686523,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 515,
+      "positive": 770,
+      "dev_tp": 45,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 5.668469429016113,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 427,
+      "positive": 770,
+      "dev_tp": 18,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 2.499964952468872,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 522,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 3.4053890705108643,
+      "fp": 0,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 367,
+      "positive": 770,
+      "dev_tp": 11,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.666023015975952,
+      "fp": 6,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 611,
+      "positive": 770,
+      "dev_tp": 52,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 10.185643196105957,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 437,
+      "positive": 770,
+      "dev_tp": 23,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 2.4132182598114014,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 526,
+      "positive": 770,
+      "dev_tp": 13,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.7753655910491943,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 359,
+      "positive": 770,
+      "dev_tp": 10,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.0383448600769043,
+      "fp": 3,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 578,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 4,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 8.618925094604492,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 456,
+      "positive": 770,
+      "dev_tp": 25,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.683072090148926,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.55789041519165,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.7829790115356445,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 532,
+      "positive": 770,
+      "dev_tp": 19,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.6814491748809814,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 475,
+      "positive": 770,
+      "dev_tp": 34,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.683010578155518,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.555468559265137,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.760528802871704,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 19,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.174718141555786,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 467,
+      "positive": 770,
+      "dev_tp": 37,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.521790027618408,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.08469820022583,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.8706703186035156,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 526,
+      "positive": 770,
+      "dev_tp": 17,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.7544960975646973,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 477,
+      "positive": 770,
+      "dev_tp": 22,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.522434711456299,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 533,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 4.08446741104126,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.7982211112976074,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 529,
+      "positive": 770,
+      "dev_tp": 19,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.0005,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.3555405139923096,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 465,
+      "positive": 770,
+      "dev_tp": 30,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.510221481323242,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 3.170910596847534,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 521,
+      "positive": 770,
+      "dev_tp": 24,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.8524975776672363,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 517,
+      "positive": 770,
+      "dev_tp": 36,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.9489634037017822,
+      "fp": 4,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 611,
+      "positive": 770,
+      "dev_tp": 53,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 4.507424354553223,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 3.1115362644195557,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 524,
+      "positive": 770,
+      "dev_tp": 24,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.536126136779785,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 447,
+      "positive": 770,
+      "dev_tp": 53,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 2.817450761795044,
+      "fp": 8,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 537,
+      "positive": 770,
+      "dev_tp": 52,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 3.878497838973999,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.1428236961364746,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 512,
+      "positive": 770,
+      "dev_tp": 22,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.7820794582366943,
+      "fp": 2,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 462,
+      "positive": 770,
+      "dev_tp": 41,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 3.5011866092681885,
+      "fp": 19,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 633,
+      "positive": 770,
+      "dev_tp": 56,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 3.8787496089935303,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 534,
+      "positive": 770,
+      "dev_tp": 12,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 1.9037516117095947,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 515,
+      "positive": 770,
+      "dev_tp": 24,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.507807731628418,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 318,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.002,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 3.2916300296783447,
+      "fp": 13,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 567,
+      "positive": 770,
+      "dev_tp": 53,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 3.5515944957733154,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 526,
+      "positive": 770,
+      "dev_tp": 21,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.9420526027679443,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 511,
+      "positive": 770,
+      "dev_tp": 34,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 2.989027500152588,
+      "fp": 8,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 613,
+      "positive": 770,
+      "dev_tp": 54,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 6.162115097045898,
+      "fp": 11,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 450,
+      "positive": 770,
+      "dev_tp": 50,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 3.519639253616333,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 531,
+      "positive": 770,
+      "dev_tp": 22,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.3672494888305664,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 416,
+      "positive": 770,
+      "dev_tp": 54,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.141103982925415,
+      "fp": 9,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 563,
+      "positive": 770,
+      "dev_tp": 55,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": false,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 6.192351818084717,
+      "fp": 10,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 295,
+      "positive": 770,
+      "dev_tp": 53,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 2.1012845039367676,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 519,
+      "positive": 770,
+      "dev_tp": 19,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 3.092128038406372,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 466,
+      "positive": 770,
+      "dev_tp": 32,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 4.663607120513916,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 607,
+      "positive": 770,
+      "dev_tp": 42,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.5
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 10.051419258117676,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 340,
+      "positive": 770,
+      "dev_tp": 31,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 4,
+      "seed": 5772,
+      "cut": 1.9555907249450684,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 522,
+      "positive": 770,
+      "dev_tp": 22,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 12,
+      "seed": 5772,
+      "cut": 2.727339744567871,
+      "fp": 1,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 342,
+      "positive": 770,
+      "dev_tp": 34,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 32,
+      "seed": 5772,
+      "cut": 3.4460947513580322,
+      "fp": 14,
+      "auth_fp": 0,
+      "alert_fp": 0,
+      "tp": 578,
+      "positive": 770,
+      "dev_tp": 62,
+      "dev_n": 150
+    },
+    {
+      "family": "lora",
+      "config": {
+        "rank": 8,
+        "lr": 0.006,
+        "head": true,
+        "feedback": 0.85
+      },
+      "steps": 64,
+      "seed": 5772,
+      "cut": 8.691319465637207,
+      "fp": 23,
+      "auth_fp": 0,
+      "alert_fp": 1,
+      "tp": 339,
+      "positive": 770,
+      "dev_tp": 48,
+      "dev_n": 150
+    }
+  ]
+}
