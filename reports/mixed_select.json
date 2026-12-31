@@ -1,0 +1,410 @@
+{
+  "policy": "q12-branch-mixed-v1",
+  "validation": 5513,
+  "dev": 150,
+  "runs": [
+    {
+      "name": "fp32",
+      "seed": 2718,
+      "keep": [],
+      "integer_ops": 0,
+      "cuts": [
+        1.8136534690856934,
+        0.0
+      ],
+      "validation": {
+        "tp": 743,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 0,
+      "dev_tp": 132,
+      "dev_flips": 0
+    },
+    {
+      "name": "int8",
+      "seed": 2718,
+      "keep": [],
+      "integer_ops": 81,
+      "cuts": [
+        1.9433435201644897,
+        0.9197735786437988
+      ],
+      "validation": {
+        "tp": 738,
+        "fp": 5,
+        "alert_fp": 1,
+        "auth_fp": 0
+      },
+      "flips": 10,
+      "dev_tp": 131,
+      "dev_flips": 3
+    },
+    {
+      "name": "top2",
+      "seed": 2718,
+      "keep": [
+        1,
+        12
+      ],
+      "integer_ops": 67,
+      "cuts": [
+        2.224442958831787,
+        0.6856091022491455
+      ],
+      "validation": {
+        "tp": 736,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 13,
+      "dev_tp": 126,
+      "dev_flips": 6
+    },
+    {
+      "name": "top4",
+      "seed": 2718,
+      "keep": [
+        1,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 51,
+      "cuts": [
+        2.258314371109009,
+        0.3153606057167053
+      ],
+      "validation": {
+        "tp": 740,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 7,
+      "dev_tp": 128,
+      "dev_flips": 4
+    },
+    {
+      "name": "top6",
+      "seed": 2718,
+      "keep": [
+        1,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 39,
+      "cuts": [
+        2.297668695449829,
+        0.30888375639915466
+      ],
+      "validation": {
+        "tp": 740,
+        "fp": 5,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 7,
+      "dev_tp": 129,
+      "dev_flips": 3
+    },
+    {
+      "name": "last4",
+      "seed": 2718,
+      "keep": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 49,
+      "cuts": [
+        2.3058950901031494,
+        0.31725743412971497
+      ],
+      "validation": {
+        "tp": 741,
+        "fp": 5,
+        "alert_fp": 1,
+        "auth_fp": 0
+      },
+      "flips": 8,
+      "dev_tp": 130,
+      "dev_flips": 4
+    },
+    {
+      "name": "fp32",
+      "seed": 3141,
+      "keep": [],
+      "integer_ops": 0,
+      "cuts": [
+        2.0230712890625,
+        0.0034416113048791885
+      ],
+      "validation": {
+        "tp": 733,
+        "fp": 2,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 0,
+      "dev_tp": 127,
+      "dev_flips": 0
+    },
+    {
+      "name": "int8",
+      "seed": 3141,
+      "keep": [],
+      "integer_ops": 81,
+      "cuts": [
+        1.7439186573028564,
+        0.4765380024909973
+      ],
+      "validation": {
+        "tp": 730,
+        "fp": 3,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 14,
+      "dev_tp": 127,
+      "dev_flips": 4
+    },
+    {
+      "name": "top2",
+      "seed": 3141,
+      "keep": [
+        1,
+        12
+      ],
+      "integer_ops": 67,
+      "cuts": [
+        1.9803340435028076,
+        0.2008039951324463
+      ],
+      "validation": {
+        "tp": 733,
+        "fp": 2,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 5,
+      "dev_tp": 128,
+      "dev_flips": 3
+    },
+    {
+      "name": "top4",
+      "seed": 3141,
+      "keep": [
+        1,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 51,
+      "cuts": [
+        1.9689393043518066,
+        0.0
+      ],
+      "validation": {
+        "tp": 734,
+        "fp": 2,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 6,
+      "dev_tp": 130,
+      "dev_flips": 3
+    },
+    {
+      "name": "top6",
+      "seed": 3141,
+      "keep": [
+        1,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 39,
+      "cuts": [
+        2.0169763565063477,
+        0.08084119856357574
+      ],
+      "validation": {
+        "tp": 733,
+        "fp": 3,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 5,
+      "dev_tp": 129,
+      "dev_flips": 2
+    },
+    {
+      "name": "last4",
+      "seed": 3141,
+      "keep": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 49,
+      "cuts": [
+        2.0540342330932617,
+        0.04131327569484711
+      ],
+      "validation": {
+        "tp": 730,
+        "fp": 2,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 6,
+      "dev_tp": 128,
+      "dev_flips": 1
+    },
+    {
+      "name": "fp32",
+      "seed": 5772,
+      "keep": [],
+      "integer_ops": 0,
+      "cuts": [
+        2.3958537578582764,
+        0.06993133574724197
+      ],
+      "validation": {
+        "tp": 723,
+        "fp": 5,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 0,
+      "dev_tp": 127,
+      "dev_flips": 0
+    },
+    {
+      "name": "int8",
+      "seed": 5772,
+      "keep": [],
+      "integer_ops": 81,
+      "cuts": [
+        2.864609479904175,
+        0.9371129274368286
+      ],
+      "validation": {
+        "tp": 715,
+        "fp": 4,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 10,
+      "dev_tp": 126,
+      "dev_flips": 1
+    },
+    {
+      "name": "top2",
+      "seed": 5772,
+      "keep": [
+        1,
+        12
+      ],
+      "integer_ops": 67,
+      "cuts": [
+        2.345257043838501,
+        0.29561570286750793
+      ],
+      "validation": {
+        "tp": 724,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 2,
+      "dev_tp": 127,
+      "dev_flips": 0
+    },
+    {
+      "name": "top4",
+      "seed": 5772,
+      "keep": [
+        1,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 51,
+      "cuts": [
+        2.3978078365325928,
+        0.04820805788040161
+      ],
+      "validation": {
+        "tp": 724,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 2,
+      "dev_tp": 127,
+      "dev_flips": 0
+    },
+    {
+      "name": "top6",
+      "seed": 5772,
+      "keep": [
+        1,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 39,
+      "cuts": [
+        2.3876378536224365,
+        0.040231287479400635
+      ],
+      "validation": {
+        "tp": 724,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 2,
+      "dev_tp": 127,
+      "dev_flips": 0
+    },
+    {
+      "name": "last4",
+      "seed": 5772,
+      "keep": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "integer_ops": 49,
+      "cuts": [
+        2.896291971206665,
+        0.4827192723751068
+      ],
+      "validation": {
+        "tp": 717,
+        "fp": 4,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "flips": 8,
+      "dev_tp": 126,
+      "dev_flips": 1
+    }
+  ],
+  "winner": "top4"
+}
