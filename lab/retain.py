@@ -68,7 +68,7 @@ def fingerprint(name, seed):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def save_adapter(model, name, seed, rank, cut, extra_cut):
+def save_adapter(model, name, seed, rank, cut, extra_cut, *, folder=PRIVATE):
     torch.save(
         {
             "weights": {
@@ -81,13 +81,13 @@ def save_adapter(model, name, seed, rank, cut, extra_cut):
             "cut": cut,
             "extra_cut": extra_cut,
         },
-        PRIVATE / f"{name}_{seed}_r{rank}.pt",
+        folder / f"{name}_{seed}_r{rank}.pt",
     )
 
 
-def load_adapter(name, seed, rank=8, *, base=None):
+def load_adapter(name, seed, rank=8, *, base=None, folder=PRIVATE):
     state = torch.load(
-        PRIVATE / f"{name}_{seed}_r{rank}.pt", map_location="cpu", weights_only=True
+        folder / f"{name}_{seed}_r{rank}.pt", map_location="cpu", weights_only=True
     )
     if state["sha"] != fingerprint(name, seed) or state["rank"] != rank:
         raise ValueError("Mismatched personal adapter")
