@@ -7,7 +7,8 @@
 | 확인한 질문 | 결과 |
 |---|---|
 | [정상 알림 오탐을 얼마나 줄였나?](#v21-정상-알림-보강과-임계값-조정) | V2에서 V2.1로 바꾸자 정상 알림 오탐이 **105/118건에서 2/118건**으로 줄었습니다. 외부 스미싱 탐지는 988/1,007건에서 879/1,007건으로 줄었습니다. |
-| [신고한 스팸 31건으로 개인화하면?](#한국어-사전학습-모델과-지식-증류) | 고정 검증 10건에서 KoELECTRA는 평균 **8.67건**, 분류기 갱신 후 **9.33건**, 개인 LoRA와 분류기 갱신 후 **9.67건**을 잡았습니다. 같은 10건을 세 번 평가했습니다. |
+| [신고한 스팸 31건으로 개인화하면?](#koelectra-경량화와-기존-탐지-유지) | 12층 KoELECTRA의 INT8 저장본에서 개인 LoRA와 기본 판정을 결합하자 검증 10건 중 평균 탐지가 **8.67건에서 9.67건**으로 늘었습니다. 외부 스미싱 807건의 재현율은 **83.02%**를 유지했습니다. |
+| [모델을 얼마나 줄였나?](reports/compression.md) | 12층 가중치의 저장 방식을 바꿔 체크포인트를 **56.29 MB에서 14.52 MB**로 줄였습니다. 4층 증류 모델은 CPU에서 약 3.2배 빨랐지만 외부 스미싱 재현율이 8.80%p 낮았습니다. |
 | [경량 CNN에 지식을 증류하면?](reports/plm.md) | 파라미터 198,993개를 유지하면서 외부 스미싱 재현율이 **90.24%에서 91.00%**로 올랐습니다. 정상 알림 오탐은 세 시드에서 모두 늘었습니다. |
 | [공개 시험 성적이 내 수신함에서도 유지될까?](#첫-실험에서-발견한-차이) | V1은 공개 시험 양성 729건 중 716건을 찾았지만, 기존 필터가 놓친 스팸 87건에서는 36건만 찾았습니다. |
 
@@ -365,6 +366,28 @@ flowchart LR
 
 [시드별 결과와 난독화·CPU 비교](reports/plm.md) · [교사 학습](lab/plm.py) · [증류](lab/distill.py) · [개인화](lab/plm_adapt.py) · [임계값 분리 검증](lab/plm_audit.py)
 
+### KoELECTRA 경량화와 기존 탐지 유지
+
+개인 LoRA를 적용한 뒤 외부 스미싱을 더 놓치는 문제가 있었습니다. 그래서 기본 모델이 찾은 스팸 후보를 유지하고, 개인화 모델은 누락된 후보를 추가하도록 구성했습니다. 기본 모델이 정상으로 판정한 **공개 검증 음성에서 추가 오탐이 없도록** 개인화 모델의 임계값을 정했습니다. 기본 모델의 오탐도 그대로 남습니다.
+
+먼저 두 가지 경량화 방법을 비교했습니다. 4층 증류 모델은 외부 스미싱 1,007건에서 재현율 74.78%를 기록했습니다. 12층을 유지하고 행별 INT8로 저장한 모델은 임계값을 재보정한 뒤 82.89%였습니다. 원래 12층 FP32 모델은 83.58%였습니다. INT8 저장본을 다음 검증 후보로 남겼습니다.
+
+**12층 INT8 저장본의 개인화 실험**에서는 위와 같은 고정 검증 10건을 사용했습니다. 스미싱 1,007건 중 피드백 후보와 설정 선택용 자료를 제외한 807건으로 기존 성능도 점검했습니다.
+
+| 학습 자료와 판정 방식 | 개인 검증 평균 탐지 /10 | 외부 재현율 /807 | 정상 알림 오탐 | 그중 인증 오탐 |
+|---|---:|---:|---:|---:|
+| 기본 모델 | 8.67건 | 83.02% | 5/204 | 1/39 |
+| 공개 스미싱 31건 · 기본 + LoRA | 8.67건 | 84.88% | 8/204 | 1/39 |
+| 개인 미탐 31건 · 기본 + 분류기 | 8.67건 | 83.02% | 5/204 | 1/39 |
+| 개인 미탐 31건 · LoRA 단독 | 9.67건 | 80.67% | 4/204 | 1/39 |
+| 개인 미탐 31건 · 기본 + LoRA | **9.67건** | **83.02%** | **5/204** | **1/39** |
+
+시드 세 개에서 같은 문자로 평가했습니다. 오탐은 정상 알림 68건과 그중 인증 13건을 세 번 판정한 합계입니다. LoRA는 마지막 네 층의 Q/V 어댑터와 분류기를 함께 갱신합니다. 기존 검증 10건을 반복 사용했고 개인 정상 문자가 없어 실제 수신함에서의 개선 폭은 아직 알 수 없습니다.
+
+**추론 비용** · 12층 가중치를 INT8로 저장해 파일을 74.2% 줄였고, 실행 시 FP32로 복원합니다. 개인 LoRA 파일은 약 139 KB입니다. 두 모델이 고정 가중치를 공유해도 인코더 연산이 두 번 필요해 PC CPU 순전파 중앙값이 5.34ms에서 10.66ms로 늘었습니다. 토큰화와 로딩은 제외했습니다.
+
+[경량화 비교표와 공개 대조군](reports/compression.md) · [4층 학습](lab/shallow.py) · [INT8 저장](lab/packed.py) · [결합 판정](lab/retain.py) · [CPU 재검증](lab/retain_audit.py)
+
 ### V5와 V6 · Core ML 변환과 아이폰 앱
 
 V2.1과 튜닝한 CNN을 ONNX와 Core ML로 변환했습니다. [V2.1](reports/export_v21.json)의 FP16 Core ML 패키지 내용물은 410,526바이트, [튜닝한 CNN](reports/export_optuna.json)은 857,573바이트입니다. 합성 입력 15건에서 PyTorch와 ONNX Runtime의 로짓 및 특징 벡터 최대 절대 오차는 두 모델 모두 0.000003 미만이었습니다. Linux에서는 Core ML 패키지의 구조만 확인했습니다. 변환 도구가 PyTorch 2.8 조합에 대해 미검증 경고를 냈습니다.
@@ -447,6 +470,24 @@ python -m lab.plm_predict --model teacher
 </details>
 
 <details>
+<summary>4층 학습, 12층 INT8 저장 및 공개 피드백 결합 실험</summary>
+
+위 KoELECTRA 교사 모델 세 개와 공개 자료가 필요합니다. 두 4층 모델은 새로 학습합니다. 12층 INT8 저장본은 기존 교사 체크포인트를 압축하고 검증 자료로 임계값을 다시 정합니다.
+
+```bash
+python -m lab.shallow
+python -m lab.shallow_eval
+python -m lab.packed
+python -m lab.retain
+python -m lab.retain --packed
+python -m lab.plm_predict --model q12
+```
+
+단건 추론에서 `hard4`는 정답만 학습한 4층 모델, `kd4`는 4층 증류 모델, `q12`는 12층 INT8 저장본입니다. 기본 설정에서는 개인 어댑터를 읽지 않습니다.
+
+</details>
+
+<details>
 <summary>V1·V2 기준 모델과 임계값, CPU 지연 시간 확인</summary>
 
 ```bash
@@ -520,6 +561,18 @@ python -m lab.plm_adapt --confirmed-spam private/missed.json
 python -m lab.plm_audit --confirmed-spam private/missed.json
 python -m lab.plm_predict --model personal
 ```
+
+경량화 공개 실험까지 마쳤다면 아래 명령으로 개인화 결합 실험을 재현할 수 있습니다. `--public-control`은 공개 자료만 학습하고 같은 개인 검증군으로 평가합니다. 이 명령은 개인 어댑터를 덮어쓰지 않습니다.
+
+```bash
+python -m lab.retain --confirmed-spam private/missed.json
+python -m lab.retain --packed --confirmed-spam private/missed.json
+python -m lab.retain --packed --public-control --confirmed-spam private/missed.json
+python -m lab.retain_audit --confirmed-spam private/missed.json
+python -m lab.plm_predict --model q12 --method lora_retain
+```
+
+`--method`의 `head`와 `lora`는 갱신 모델 단독, `head_retain`과 `lora_retain`은 기본 모델과 결합한 판정입니다. 결합할 때는 각 점수에서 자기 임계값을 뺀 값 중 큰 값을 `margin`으로 출력합니다. 기준은 0 초과입니다.
 
 원문을 복제하지 않고 행 번호, 지표, 어댑터를 Git 제외 경로 `private/missed-lora/`에만 저장합니다. 원문 파일은 외부로 전송하지 않습니다. 어댑터도 개인 데이터로 취급합니다.
 
