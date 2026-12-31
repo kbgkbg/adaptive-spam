@@ -1,0 +1,217 @@
+{
+  "external": 1007,
+  "alerts": 118,
+  "auth": 34,
+  "runs": [
+    {
+      "name": "teacher",
+      "seed": 2718,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 702,
+        "fp": 5,
+        "precision": 0.99293,
+        "recall": 0.96296,
+        "fpr": 0.00107,
+        "f1": 0.97772,
+        "ap": 0.99822
+      },
+      "english_tp": 51,
+      "notification_fp": 1,
+      "auth_fp": 0,
+      "smishing_tp": 855,
+      "dotted_tp": 894,
+      "dotted_lost": 13,
+      "dotted_new": 52,
+      "forward_ms_p50_p95": [
+        5.144772,
+        18.6084397
+      ]
+    },
+    {
+      "name": "teacher",
+      "seed": 3141,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 687,
+        "fp": 3,
+        "precision": 0.99565,
+        "recall": 0.94239,
+        "fpr": 0.00064,
+        "f1": 0.96829,
+        "ap": 0.99811
+      },
+      "english_tp": 48,
+      "notification_fp": 3,
+      "auth_fp": 0,
+      "smishing_tp": 833,
+      "dotted_tp": 839,
+      "dotted_lost": 29,
+      "dotted_new": 35
+    },
+    {
+      "name": "teacher",
+      "seed": 5772,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 693,
+        "fp": 3,
+        "precision": 0.99569,
+        "recall": 0.95062,
+        "fpr": 0.00064,
+        "f1": 0.97263,
+        "ap": 0.99777
+      },
+      "english_tp": 48,
+      "notification_fp": 6,
+      "auth_fp": 2,
+      "smishing_tp": 837,
+      "dotted_tp": 777,
+      "dotted_lost": 60,
+      "dotted_new": 0
+    },
+    {
+      "name": "hard4",
+      "seed": 2718,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 635,
+        "fp": 4,
+        "precision": 0.99374,
+        "recall": 0.87106,
+        "fpr": 0.00086,
+        "f1": 0.92836,
+        "ap": 0.99324
+      },
+      "english_tp": 23,
+      "notification_fp": 9,
+      "auth_fp": 2,
+      "smishing_tp": 683,
+      "dotted_tp": 586,
+      "dotted_lost": 102,
+      "dotted_new": 5,
+      "forward_ms_p50_p95": [
+        1.598686,
+        6.22643685
+      ]
+    },
+    {
+      "name": "hard4",
+      "seed": 3141,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 663,
+        "fp": 6,
+        "precision": 0.99103,
+        "recall": 0.90947,
+        "fpr": 0.00128,
+        "f1": 0.9485,
+        "ap": 0.99535
+      },
+      "english_tp": 42,
+      "notification_fp": 15,
+      "auth_fp": 2,
+      "smishing_tp": 759,
+      "dotted_tp": 665,
+      "dotted_lost": 94,
+      "dotted_new": 0
+    },
+    {
+      "name": "hard4",
+      "seed": 5772,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 666,
+        "fp": 8,
+        "precision": 0.98813,
+        "recall": 0.91358,
+        "fpr": 0.00171,
+        "f1": 0.94939,
+        "ap": 0.99364
+      },
+      "english_tp": 43,
+      "notification_fp": 10,
+      "auth_fp": 2,
+      "smishing_tp": 753,
+      "dotted_tp": 660,
+      "dotted_lost": 98,
+      "dotted_new": 5
+    },
+    {
+      "name": "kd4",
+      "seed": 2718,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 649,
+        "fp": 6,
+        "precision": 0.99084,
+        "recall": 0.89026,
+        "fpr": 0.00128,
+        "f1": 0.93786,
+        "ap": 0.9943
+      },
+      "english_tp": 33,
+      "notification_fp": 11,
+      "auth_fp": 2,
+      "smishing_tp": 734,
+      "dotted_tp": 633,
+      "dotted_lost": 105,
+      "dotted_new": 4,
+      "forward_ms_p50_p95": [
+        1.6137245,
+        6.176527100000003
+      ]
+    },
+    {
+      "name": "kd4",
+      "seed": 3141,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 665,
+        "fp": 8,
+        "precision": 0.98811,
+        "recall": 0.91221,
+        "fpr": 0.00171,
+        "f1": 0.94864,
+        "ap": 0.99411
+      },
+      "english_tp": 43,
+      "notification_fp": 17,
+      "auth_fp": 2,
+      "smishing_tp": 745,
+      "dotted_tp": 696,
+      "dotted_lost": 72,
+      "dotted_new": 23
+    },
+    {
+      "name": "kd4",
+      "seed": 5772,
+      "public": {
+        "normal": 4674,
+        "positive": 729,
+        "tp": 670,
+        "fp": 7,
+        "precision": 0.98966,
+        "recall": 0.91907,
+        "fpr": 0.0015,
+        "f1": 0.95306,
+        "ap": 0.99334
+      },
+      "english_tp": 47,
+      "notification_fp": 11,
+      "auth_fp": 2,
+      "smishing_tp": 780,
+      "dotted_tp": 676,
+      "dotted_lost": 109,
+      "dotted_new": 5
+    }
+  ]
+}
