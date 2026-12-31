@@ -4,17 +4,19 @@ import argparse
 import json
 import sys
 from getpass import getpass
+from hashlib import sha256
 
 import torch
 
 from base.model import compact, normalize
 from base.predict import classify
 
+from .branch import Branch, SharedDecision, graph, quantize, score, session
 from .common import SEEDS
 from .distill import load_student
 from .plm import Matrix, tokenizer, verify
 from .plm_adapt import load_local
-from .retain import MODELS, inference
+from .retain import MODELS, PRIVATE, combine, inference
 
 
 def decide(scores, cut):
@@ -25,8 +27,34 @@ def decide(scores, cut):
     )
 
 
+def runtime_scores(pair, seed, runtime, matrix):
+    from .branch_eval import POLICY, inputs
+
+    report = json.loads((PRIVATE / "branch.json").read_text())
+    if report["policy"] != POLICY:
+        raise ValueError("Run branch_eval with current settings")
+    row = next(r for r in report["runs"] if r["seed"] == seed)
+    if (
+        row["adapter"]
+        != sha256((PRIVATE / f"q12_{seed}_r8.pt").read_bytes()).hexdigest()
+    ):
+        raise ValueError("Runtime thresholds belong to a different adapter")
+    old, extra = row[runtime]["cuts"]
+    model = graph(Branch(pair))
+    engine = session(quantize(model) if runtime == "ort_int8" else model)
+    scores = score(engine, inputs(matrix))
+    return combine(scores[:, 0], old, scores[:, 1], extra)
+
+
 @torch.inference_mode()
-def predict(name, seed, raw, method="base"):
+def predict(name, seed, raw, method="base", runtime="auto"):
+    supported = name == "q12" and method == "lora_retain"
+    if runtime == "auto":
+        runtime = "shared" if supported else "torch"
+    if runtime != "torch" and not supported:
+        raise ValueError(
+            "Shared and ONNX paths require --model q12 --method lora_retain"
+        )
     if name not in (*MODELS, "q12") and method != "base":
         raise ValueError("Choose teacher, hard4, kd4 or q12 for personalization")
     if name in ("control", "kd"):
@@ -39,11 +67,13 @@ def predict(name, seed, raw, method="base"):
     model, cut = (
         load_local(seed) if name == "personal" else inference(name, seed, method)
     )
-    scores = (
-        Matrix([text, folded] if international else [text], tokenizer(), "cpu")
-        .score(model)
-        .tolist()
-    )
+    matrix = Matrix([text, folded] if international else [text], tokenizer(), "cpu")
+    if runtime in ("ort_fp32", "ort_int8"):
+        scores = runtime_scores(model, seed, runtime, matrix).tolist()
+    else:
+        if runtime == "shared":
+            model = SharedDecision(model)
+        scores = matrix.score(model).tolist()
     field = "margin" if method.endswith("_retain") else "logit"
     return {
         "action": decide(scores, cut),
@@ -65,7 +95,12 @@ if __name__ == "__main__":
         choices=["base", "head", "lora", "head_retain", "lora_retain"],
         default="base",
     )
+    cli.add_argument(
+        "--runtime",
+        choices=["auto", "torch", "shared", "ort_fp32", "ort_int8"],
+        default="auto",
+    )
     args = cli.parse_args()
     torch.set_num_threads(1)
     body = getpass("문자 > ") if sys.stdin.isatty() else sys.stdin.read()
-    print(json.dumps(predict(args.model, args.seed, body, args.method)))
+    print(json.dumps(predict(args.model, args.seed, body, args.method, args.runtime)))
