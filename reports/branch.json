@@ -1,0 +1,294 @@
+{
+  "policy": "q12-split8-dynamic-u8s8-v2",
+  "normal": 68,
+  "external": 807,
+  "test": 5403,
+  "validation": 5513,
+  "runs": [
+    {
+      "seed": 2718,
+      "integer_ops": 81,
+      "shared_margin_max_error": 0.0,
+      "shared": {
+        "alert_fp": 1,
+        "auth_fp": 0,
+        "public_tp": 706,
+        "public_fp": 5,
+        "external_tp": 703,
+        "validation": {
+          "tp": 743,
+          "fp": 6,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0
+      },
+      "ort_fp32_fixed": {
+        "alert_fp": 1,
+        "auth_fp": 0,
+        "public_tp": 706,
+        "public_fp": 5,
+        "external_tp": 703,
+        "validation": {
+          "tp": 743,
+          "fp": 6,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0
+      },
+      "ort_fp32": {
+        "alert_fp": 1,
+        "auth_fp": 0,
+        "public_tp": 706,
+        "public_fp": 5,
+        "external_tp": 703,
+        "validation": {
+          "tp": 743,
+          "fp": 6,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0,
+        "cuts": [
+          1.8136534690856934,
+          0.0
+        ],
+        "max_error": 1.850724220275879e-05
+      },
+      "ort_int8_fixed": {
+        "alert_fp": 1,
+        "auth_fp": 0,
+        "public_tp": 705,
+        "public_fp": 6,
+        "external_tp": 716,
+        "validation": {
+          "tp": 748,
+          "fp": 6,
+          "alert_fp": 3,
+          "auth_fp": 2
+        },
+        "flips": 19,
+        "external_new": 13,
+        "external_lost": 0
+      },
+      "ort_int8": {
+        "alert_fp": 0,
+        "auth_fp": 0,
+        "public_tp": 701,
+        "public_fp": 5,
+        "external_tp": 691,
+        "validation": {
+          "tp": 738,
+          "fp": 5,
+          "alert_fp": 1,
+          "auth_fp": 0
+        },
+        "flips": 22,
+        "external_new": 1,
+        "external_lost": 13,
+        "cuts": [
+          1.9433435201644897,
+          0.9197735786437988
+        ],
+        "max_error": 2.5787415504455566
+      }
+    },
+    {
+      "seed": 3141,
+      "integer_ops": 81,
+      "shared_margin_max_error": 0.0,
+      "shared": {
+        "alert_fp": 3,
+        "auth_fp": 0,
+        "public_tp": 691,
+        "public_fp": 3,
+        "external_tp": 681,
+        "validation": {
+          "tp": 733,
+          "fp": 2,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0
+      },
+      "ort_fp32_fixed": {
+        "alert_fp": 3,
+        "auth_fp": 0,
+        "public_tp": 691,
+        "public_fp": 3,
+        "external_tp": 681,
+        "validation": {
+          "tp": 733,
+          "fp": 2,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0
+      },
+      "ort_fp32": {
+        "alert_fp": 3,
+        "auth_fp": 0,
+        "public_tp": 691,
+        "public_fp": 3,
+        "external_tp": 681,
+        "validation": {
+          "tp": 733,
+          "fp": 2,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0,
+        "cuts": [
+          2.0230712890625,
+          0.0034416113048791885
+        ],
+        "max_error": 3.075599670410156e-05
+      },
+      "ort_int8_fixed": {
+        "alert_fp": 4,
+        "auth_fp": 0,
+        "public_tp": 695,
+        "public_fp": 4,
+        "external_tp": 695,
+        "validation": {
+          "tp": 736,
+          "fp": 2,
+          "alert_fp": 2,
+          "auth_fp": 2
+        },
+        "flips": 20,
+        "external_new": 14,
+        "external_lost": 0
+      },
+      "ort_int8": {
+        "alert_fp": 3,
+        "auth_fp": 0,
+        "public_tp": 690,
+        "public_fp": 4,
+        "external_tp": 683,
+        "validation": {
+          "tp": 730,
+          "fp": 3,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 18,
+        "external_new": 7,
+        "external_lost": 5,
+        "cuts": [
+          1.7439186573028564,
+          0.4765380024909973
+        ],
+        "max_error": 4.169704914093018
+      }
+    },
+    {
+      "seed": 5772,
+      "integer_ops": 81,
+      "shared_margin_max_error": 0.0,
+      "shared": {
+        "alert_fp": 4,
+        "auth_fp": 1,
+        "public_tp": 696,
+        "public_fp": 3,
+        "external_tp": 671,
+        "validation": {
+          "tp": 723,
+          "fp": 5,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0
+      },
+      "ort_fp32_fixed": {
+        "alert_fp": 4,
+        "auth_fp": 1,
+        "public_tp": 696,
+        "public_fp": 3,
+        "external_tp": 671,
+        "validation": {
+          "tp": 723,
+          "fp": 5,
+          "alert_fp": 1,
+          "auth_fp": 1
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0
+      },
+      "ort_fp32": {
+        "alert_fp": 4,
+        "auth_fp": 1,
+        "public_tp": 696,
+        "public_fp": 3,
+        "external_tp": 671,
+        "validation": {
+          "tp": 723,
+          "fp": 5,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 0,
+        "external_new": 0,
+        "external_lost": 0,
+        "cuts": [
+          2.3958537578582764,
+          0.06993133574724197
+        ],
+        "max_error": 2.205371856689453e-05
+      },
+      "ort_int8_fixed": {
+        "alert_fp": 4,
+        "auth_fp": 1,
+        "public_tp": 699,
+        "public_fp": 3,
+        "external_tp": 679,
+        "validation": {
+          "tp": 727,
+          "fp": 4,
+          "alert_fp": 2,
+          "auth_fp": 2
+        },
+        "flips": 13,
+        "external_new": 9,
+        "external_lost": 1
+      },
+      "ort_int8": {
+        "alert_fp": 4,
+        "auth_fp": 1,
+        "public_tp": 690,
+        "public_fp": 3,
+        "external_tp": 659,
+        "validation": {
+          "tp": 715,
+          "fp": 4,
+          "alert_fp": 0,
+          "auth_fp": 0
+        },
+        "flips": 20,
+        "external_new": 1,
+        "external_lost": 13,
+        "cuts": [
+          2.864609479904175,
+          0.9371129274368286
+        ],
+        "max_error": 2.433444023132324
+      }
+    }
+  ]
+}
