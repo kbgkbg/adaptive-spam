@@ -1,0 +1,183 @@
+{
+  "format": "INT8 per matrix row, FP32 inference",
+  "runs": [
+    {
+      "seed": 2718,
+      "bytes": 14518703,
+      "validation": {
+        "normal": 4673,
+        "positive": 770,
+        "tp": 734,
+        "fp": 6,
+        "precision": 0.99189,
+        "recall": 0.95325,
+        "fpr": 0.00128,
+        "f1": 0.97219,
+        "ap": 0.9966,
+        "cut": 1.8136545419692993,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "original_cut": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 703,
+          "fp": 5,
+          "precision": 0.99294,
+          "recall": 0.96433,
+          "fpr": 0.00107,
+          "f1": 0.97843,
+          "ap": 0.99825
+        },
+        "english_tp": 52,
+        "notification_fp": 1,
+        "auth_fp": 0,
+        "smishing_tp": 855,
+        "dotted_tp": 896,
+        "dotted_lost": 14,
+        "dotted_new": 55
+      },
+      "recalibrated": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 703,
+          "fp": 5,
+          "precision": 0.99294,
+          "recall": 0.96433,
+          "fpr": 0.00107,
+          "f1": 0.97843,
+          "ap": 0.99825
+        },
+        "english_tp": 52,
+        "notification_fp": 1,
+        "auth_fp": 0,
+        "smishing_tp": 852,
+        "dotted_tp": 892,
+        "dotted_lost": 13,
+        "dotted_new": 53
+      },
+      "forward_ms_p50_p95": [
+        5.1254555,
+        18.662192450000003
+      ]
+    },
+    {
+      "seed": 3141,
+      "bytes": 14518703,
+      "validation": {
+        "normal": 4673,
+        "positive": 770,
+        "tp": 722,
+        "fp": 2,
+        "precision": 0.99724,
+        "recall": 0.93766,
+        "fpr": 0.00043,
+        "f1": 0.96653,
+        "ap": 0.99724,
+        "cut": 2.0230748653411865,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "original_cut": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 687,
+          "fp": 3,
+          "precision": 0.99565,
+          "recall": 0.94239,
+          "fpr": 0.00064,
+          "f1": 0.96829,
+          "ap": 0.99812
+        },
+        "english_tp": 48,
+        "notification_fp": 4,
+        "auth_fp": 0,
+        "smishing_tp": 833,
+        "dotted_tp": 843,
+        "dotted_lost": 27,
+        "dotted_new": 37
+      },
+      "recalibrated": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 685,
+          "fp": 3,
+          "precision": 0.99564,
+          "recall": 0.93964,
+          "fpr": 0.00064,
+          "f1": 0.96683,
+          "ap": 0.99812
+        },
+        "english_tp": 47,
+        "notification_fp": 2,
+        "auth_fp": 0,
+        "smishing_tp": 818,
+        "dotted_tp": 828,
+        "dotted_lost": 28,
+        "dotted_new": 38
+      }
+    },
+    {
+      "seed": 5772,
+      "bytes": 14518703,
+      "validation": {
+        "normal": 4673,
+        "positive": 770,
+        "tp": 719,
+        "fp": 5,
+        "precision": 0.99309,
+        "recall": 0.93377,
+        "fpr": 0.00107,
+        "f1": 0.96252,
+        "ap": 0.99649,
+        "cut": 2.3958537578582764,
+        "alert_fp": 0,
+        "auth_fp": 0
+      },
+      "original_cut": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 692,
+          "fp": 3,
+          "precision": 0.99568,
+          "recall": 0.94925,
+          "fpr": 0.00064,
+          "f1": 0.97191,
+          "ap": 0.99771
+        },
+        "english_tp": 48,
+        "notification_fp": 5,
+        "auth_fp": 1,
+        "smishing_tp": 835,
+        "dotted_tp": 780,
+        "dotted_lost": 55,
+        "dotted_new": 0
+      },
+      "recalibrated": {
+        "public": {
+          "normal": 4674,
+          "positive": 729,
+          "tp": 692,
+          "fp": 3,
+          "precision": 0.99568,
+          "recall": 0.94925,
+          "fpr": 0.00064,
+          "f1": 0.97191,
+          "ap": 0.99771
+        },
+        "english_tp": 48,
+        "notification_fp": 5,
+        "auth_fp": 1,
+        "smishing_tp": 834,
+        "dotted_tp": 778,
+        "dotted_lost": 57,
+        "dotted_new": 1
+      }
+    }
+  ]
+}
