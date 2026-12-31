@@ -102,7 +102,7 @@ def graph(branch):
     return model
 
 
-def quantize(model):
+def quantize(model, *, keep_fp32=()):
     import onnx
     from onnx import TensorProto, helper, numpy_helper
 
@@ -111,6 +111,8 @@ def quantize(model):
     g = result.graph
     weights = {w.name: w for w in g.initializer}
     packed = {}
+    keep = set(keep_fp32)
+    skipped = set()
     activations = {}
     nodes = []
 
@@ -122,6 +124,10 @@ def quantize(model):
     for i, node in enumerate(g.node):
         if node.op_type != "MatMul" or node.input[1] not in weights:
             nodes.append(node)
+            continue
+        if node.name in keep:
+            nodes.append(node)
+            skipped.add(node.name)
             continue
         x, w = node.input
         tag = f"qmm{i}"
@@ -146,6 +152,8 @@ def quantize(model):
         add("Cast", [tag + "_product"], [tag + "_fp"], to=TensorProto.FLOAT)
         add("Mul", [xs, ws], [tag + "_combined"])
         add("Mul", [tag + "_fp", tag + "_combined"], list(node.output))
+    if keep != skipped:
+        raise ValueError("Unmatched FP32 projection")
     if not packed:
         raise ValueError("No constant matrix products")
     del g.node[:]
