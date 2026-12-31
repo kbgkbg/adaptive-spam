@@ -45,8 +45,8 @@ class CNN(nn.Module):
 
 
 class Projection(nn.Linear):
-    def __init__(self, dim):
-        super().__init__(dim, dim)
+    def __init__(self, dim, out_dim=None):
+        super().__init__(dim, dim if out_dim is None else out_dim)
         self.adapter = None
 
     def attach(self, rank):
