@@ -131,10 +131,9 @@ class Matrix:
         return out
 
 
-def fit(seed, full, fold, y, val, cal, guard):
-    torch.manual_seed(seed)
+def train_encoder(seed, model, full, fold, y, val, cal, guard, soft=None):
+    """Shared schedule, augmentation and validation for all encoder depths."""
     rng = np.random.default_rng(seed)
-    model = Teacher().cuda()
     opt = torch.optim.AdamW(
         [
             {"params": model.encoder.parameters(), "lr": 3e-5},
@@ -170,9 +169,17 @@ def fit(seed, full, fold, y, val, cal, guard):
             target = y[torch.as_tensor(ix, device="cuda")]
             opt.zero_grad(set_to_none=True)
             with torch.autocast("cuda", dtype=torch.bfloat16):
-                loss = F.binary_cross_entropy_with_logits(
-                    model(x), target, pos_weight=weight
-                )
+                model_logits = model(x)
+                if soft is None:
+                    loss = F.binary_cross_entropy_with_logits(
+                        model_logits, target, pos_weight=weight
+                    )
+            if soft is not None:
+                from .distill import objective
+
+                targets, alpha = soft
+                teacher = targets[views[ix].astype(np.int64), ix]
+                loss = objective(model_logits.float(), target, weight, teacher, alpha)
             loss.backward()
             if i == 0 and not all(
                 p.grad is not None and p.grad.is_cuda for p in model.parameters()
@@ -191,11 +198,20 @@ def fit(seed, full, fold, y, val, cal, guard):
         print(seed, epoch + 1, result, flush=True)
     _, state, chosen = best
     model.load_state_dict(state)
+    return history, chosen, round(time.perf_counter() - start, 2)
+
+
+def fit(seed, full, fold, y, val, cal, guard):
+    torch.manual_seed(seed)
+    model = Teacher().cuda()
+    history, chosen, seconds = train_encoder(
+        seed, model, full, fold, y, val, cal, guard
+    )
     cut = chosen["cut"]
     file = PATH / f"teacher_{seed}.pt"
     torch.save(
         {
-            "state": {k: v.cpu() for k, v in state.items()},
+            "state": {k: v.cpu() for k, v in model.state_dict().items()},
             "seed": seed,
             "cut": cut,
             "revision": REV,
@@ -213,7 +229,7 @@ def fit(seed, full, fold, y, val, cal, guard):
         "best": chosen,
         "parameters": sum(p.numel() for p in model.parameters()),
         "bytes": file.stat().st_size,
-        "seconds": round(time.perf_counter() - start, 2),
+        "seconds": seconds,
     }
 
 
