@@ -1,0 +1,77 @@
+{
+  "policy": "q12-branch-mixed-v1",
+  "keep": [
+    1,
+    10,
+    11,
+    12
+  ],
+  "normal": 68,
+  "test": 5403,
+  "external": 807,
+  "runs": [
+    {
+      "alert_fp": 0,
+      "auth_fp": 0,
+      "public_tp": 703,
+      "public_fp": 4,
+      "external_tp": 687,
+      "flips": 21,
+      "external_new": 0,
+      "external_lost": 16,
+      "seed": 2718,
+      "cuts": [
+        2.258314371109009,
+        0.3153606057167053
+      ],
+      "validation": {
+        "tp": 740,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      }
+    },
+    {
+      "alert_fp": 3,
+      "auth_fp": 0,
+      "public_tp": 693,
+      "public_fp": 3,
+      "external_tp": 681,
+      "flips": 10,
+      "external_new": 3,
+      "external_lost": 3,
+      "seed": 3141,
+      "cuts": [
+        1.9689393043518066,
+        0.0
+      ],
+      "validation": {
+        "tp": 734,
+        "fp": 2,
+        "alert_fp": 0,
+        "auth_fp": 0
+      }
+    },
+    {
+      "alert_fp": 4,
+      "auth_fp": 1,
+      "public_tp": 693,
+      "public_fp": 3,
+      "external_tp": 671,
+      "flips": 5,
+      "external_new": 1,
+      "external_lost": 1,
+      "seed": 5772,
+      "cuts": [
+        2.3978078365325928,
+        0.04820805788040161
+      ],
+      "validation": {
+        "tp": 724,
+        "fp": 6,
+        "alert_fp": 0,
+        "auth_fp": 0
+      }
+    }
+  ]
+}
