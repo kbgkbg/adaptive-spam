@@ -30,18 +30,34 @@ def decide(scores, cut):
 def runtime_scores(pair, seed, runtime, matrix):
     from .branch_eval import POLICY, inputs
 
-    report = json.loads((PRIVATE / "branch.json").read_text())
-    if report["policy"] != POLICY:
-        raise ValueError("Run branch_eval with current settings")
+    if runtime == "ort_mixed":
+        from .mixed import mixed_graph
+        from .mixed_select import POLICY as mixed_policy
+        from .mixed_select import locked
+
+        keep = locked()
+        report = json.loads((PRIVATE / "mixed.json").read_text())
+        if report["policy"] != mixed_policy or report["keep"] != keep:
+            raise ValueError("Run mixed_eval with the current layer selection")
+    else:
+        report = json.loads((PRIVATE / "branch.json").read_text())
+        if report["policy"] != POLICY:
+            raise ValueError("Run branch_eval with current settings")
     row = next(r for r in report["runs"] if r["seed"] == seed)
     if (
         row["adapter"]
         != sha256((PRIVATE / f"q12_{seed}_r8.pt").read_bytes()).hexdigest()
     ):
         raise ValueError("Runtime thresholds belong to a different adapter")
-    old, extra = row[runtime]["cuts"]
     model = graph(Branch(pair))
-    engine = session(quantize(model) if runtime == "ort_int8" else model)
+    if runtime == "ort_mixed":
+        old, extra = row["cuts"]
+        model = mixed_graph(model, keep)
+    else:
+        old, extra = row[runtime]["cuts"]
+        if runtime == "ort_int8":
+            model = quantize(model)
+    engine = session(model)
     scores = score(engine, inputs(matrix))
     return combine(scores[:, 0], old, scores[:, 1], extra)
 
@@ -68,7 +84,7 @@ def predict(name, seed, raw, method="base", runtime="auto"):
         load_local(seed) if name == "personal" else inference(name, seed, method)
     )
     matrix = Matrix([text, folded] if international else [text], tokenizer(), "cpu")
-    if runtime in ("ort_fp32", "ort_int8"):
+    if runtime in ("ort_fp32", "ort_int8", "ort_mixed"):
         scores = runtime_scores(model, seed, runtime, matrix).tolist()
     else:
         if runtime == "shared":
@@ -97,7 +113,7 @@ if __name__ == "__main__":
     )
     cli.add_argument(
         "--runtime",
-        choices=["auto", "torch", "shared", "ort_fp32", "ort_int8"],
+        choices=["auto", "torch", "shared", "ort_fp32", "ort_int8", "ort_mixed"],
         default="auto",
     )
     args = cli.parse_args()
