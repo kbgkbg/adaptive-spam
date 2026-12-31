@@ -32,6 +32,7 @@ class Recipe:
     lr: float
     head: bool
     feedback: float
+    hard: bool = False
 
 
 def group_split(rows, count, rng):
@@ -85,7 +86,17 @@ def split_public():
         for label in (0, 1)
         for t in rng.sample([r.text for r in parts["train"] if r.label == label], 16)
     ]
-    return feedback, replay, parts["validation"], cal, select, test, parts["test"]
+    return (
+        feedback,
+        replay,
+        parts["validation"],
+        cal,
+        select,
+        test,
+        parts["test"],
+        parts["train"],
+        train,
+    )
 
 
 def base_hash(seed):
@@ -163,6 +174,13 @@ def grids():
             yield Recipe(rank, lr, head, w)
 
 
+def config_dict(cfg):
+    params = asdict(cfg)
+    if not cfg.hard:
+        params.pop("hard")
+    return params
+
+
 def pick(runs, family):
     # Keep the public recall loss within two percentage points for EVERY base.
     floor = {
@@ -198,7 +216,7 @@ def pick(runs, family):
             (
                 key,
                 {
-                    "config": asdict(cfg),
+                    "config": config_dict(cfg),
                     "steps": steps,
                     "dev_recall": mean(r["dev_tp"] / r["dev_n"] for r in rows),
                 },
@@ -213,7 +231,7 @@ def run():
     torch.set_num_threads(2)
     print(torch.cuda.get_device_name(), flush=True)
     LAB.mkdir(exist_ok=True)
-    feedback, replay, val, cal, dev, _, _ = split_public()
+    feedback, replay, val, cal, dev, *_ = split_public()
     print(
         "feedback, replay, val, calibration, dev",
         *(len(x) for x in (feedback, replay, val, cal, dev)),
@@ -238,7 +256,7 @@ def run():
                 runs.append(
                     {
                         "family": "lora" if cfg.rank else "head",
-                        "config": asdict(cfg),
+                        "config": config_dict(cfg),
                         "steps": step,
                         "seed": seed,
                         **result,
