@@ -131,8 +131,12 @@ class Matrix:
         return out
 
 
-def train_encoder(seed, model, full, fold, y, val, cal, guard, soft=None):
+def train_encoder(
+    seed, model, full, fold, y, val, cal, guard, soft=None, *, row_weights=None
+):
     """Shared schedule, augmentation and validation for all encoder depths."""
+    if row_weights is not None and (soft is not None or row_weights.shape != y.shape):
+        raise ValueError("Row weights require aligned hard labels")
     rng = np.random.default_rng(seed)
     opt = torch.optim.AdamW(
         [
@@ -172,7 +176,12 @@ def train_encoder(seed, model, full, fold, y, val, cal, guard, soft=None):
                 model_logits = model(x)
                 if soft is None:
                     loss = F.binary_cross_entropy_with_logits(
-                        model_logits, target, pos_weight=weight
+                        model_logits,
+                        target,
+                        pos_weight=weight,
+                        weight=None
+                        if row_weights is None
+                        else row_weights[torch.as_tensor(ix, device=y.device)],
                     )
             if soft is not None:
                 from .distill import objective
