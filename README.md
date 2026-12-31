@@ -406,6 +406,22 @@ flowchart LR
 
 [연산 그래프와 공개 대조군](reports/branch.md) · [실행 경로별 평가](lab/branch_eval.py) · [CPU 실행 연산과 측정값](reports/branch_bench.json)
 
+### 혼합 정밀도로 개인화 효과를 유지할 수 있을까?
+
+**동적 INT8에서 검토를 권한 개인 검증 사례 3회 중 2회를 혼합 정밀도에서 스팸 후보로 분류했습니다.** 공개 검증 자료에서 층별 점수 오차를 측정하고, FP32 판정과의 차이가 적으면서 정수 행렬곱을 40개 이상 유지하는 구성을 선택했습니다. 인코더 1·10·11·12층을 FP32로 남기고 기존 양자화 대상 81개 중 51개에 정수 행렬곱을 적용했습니다. 설정을 고정한 뒤 기존 개인 어댑터를 다시 평가했습니다.
+
+| 개인 LoRA를 결합한 ONNX 경로 | CPU 중앙값 | p95 | 개인 검증 평균 탐지 /10 | 외부 스미싱 재현율 /807 | 정상 알림 오탐 /204 |
+|---|---:|---:|---:|---:|---:|
+| FP32 | 4.84ms | 21.88ms | 9.67건 | 83.02% | 5회 |
+| 혼합 정밀도 | 3.60ms | 15.26ms | 9.33건 | 81.83% | 5회 |
+| 동적 INT8 | 2.87ms | 11.82ms | 8.67건 | 83.27% | 7회 |
+
+이번에는 **개인 어댑터**를 적용하고 공개 시험 문자로 CPU 속도를 직접 측정했습니다. 시드 2718, 한 코어, 배치 1에서 매회 100건 예열 후 300건씩 세 번 측정한 순전파 시간입니다. 탐지와 오탐은 같은 평가 자료를 세 시드로 반복 판정한 결과입니다. 개인 문자로 추가 학습하거나 설정을 조정하지 않았습니다.
+
+혼합 정밀도는 FP32보다 중앙값이 25.6% 줄었지만, 세 시드에서 외부 스미싱을 4회 더 잡고 33회 놓쳤습니다. 개인 검증에서는 FP32가 잡은 한 건이 검토 권고로 바뀌었습니다. 개인 정상 문자가 없고 같은 검증 10건을 반복 사용했으므로 기본 경로는 유지하고 혼합 정밀도는 `--runtime ort_mixed`로 제공합니다.
+
+[층별 오차와 공개 대조군 비교](reports/mixed.md) · [실험 재현](#검증과-추가-실험)
+
 ### V5와 V6 · Core ML 변환과 아이폰 앱
 
 V2.1과 튜닝한 CNN을 ONNX와 Core ML로 변환했습니다. [V2.1](reports/export_v21.json)의 FP16 Core ML 패키지 내용물은 410,526바이트, [튜닝한 CNN](reports/export_optuna.json)은 857,573바이트입니다. 합성 입력 15건에서 PyTorch와 ONNX Runtime의 로짓 및 특징 벡터 최대 절대 오차는 두 모델 모두 0.000003 미만이었습니다. Linux에서는 Core ML 패키지의 구조만 확인했습니다. 변환 도구가 PyTorch 2.8 조합에 대해 미검증 경고를 냈습니다.
@@ -527,6 +543,28 @@ python -m lab.plm_predict --model q12 --method lora_retain --runtime ort_int8
 ```
 
 `q12`와 `lora_retain` 조합에서 `--runtime`을 생략하면 앞 8층을 공유합니다. `--runtime torch`로 기존 순차 실행과 비교할 수 있습니다. ONNX 경로에서는 입력할 때마다 명령을 새로 실행하면 그래프와 세션 생성 시간도 듭니다. 측정한 순전파 시간은 이미 세션이 준비된 경우에 해당합니다.
+
+</details>
+
+<details>
+<summary>혼합 정밀도 후보 선택과 단건 추론</summary>
+
+앞 절의 공개 ONNX 실험을 마친 환경에서 실행합니다. 첫 명령은 공개 검증 자료에서 층별 오차를 측정합니다. 두 번째는 검증 자료와 선택용 스미싱으로 FP32 유지 층을 정합니다. 다음 두 명령은 선택에서 분리한 자료로 판정 변화를 확인하고 CPU 한 코어에서 세 경로를 비교합니다.
+
+```bash
+python -m lab.mixed
+python -m lab.mixed_select
+python -m lab.mixed_eval
+python -m lab.mixed_bench
+```
+
+개인 LoRA와 앞 절의 개인 ONNX 평가 기록이 있는 환경에서만 아래 명령을 추가합니다. `mixed_eval`은 공개 자료로 혼합 정밀도용 임계값을 다시 정하고 기존 개인 검증군을 평가합니다. `mixed_bench --personal`은 기존 개인 어댑터로 공개 문자를 추론합니다. 개인 어댑터와 임계값은 로컬에서만 사용합니다.
+
+```bash
+python -m lab.mixed_eval --confirmed-spam private/missed.json
+python -m lab.mixed_bench --personal
+python -m lab.plm_predict --model q12 --method lora_retain --runtime ort_mixed
+```
 
 </details>
 
