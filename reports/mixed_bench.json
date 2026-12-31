@@ -1,0 +1,72 @@
+{
+  "seed": 2718,
+  "keep": [
+    1,
+    10,
+    11,
+    12
+  ],
+  "policy": "q12-branch-mixed-v1",
+  "warmup": 100,
+  "samples_per_round": 300,
+  "operators": {
+    "Shape": 16,
+    "Gather": 22,
+    "Unsqueeze": 19,
+    "Slice": 2,
+    "Concat": 17,
+    "Reshape": 64,
+    "Equal": 2,
+    "Where": 1,
+    "Expand": 1,
+    "Add": 87,
+    "LayerNormalization": 33,
+    "DynamicQuantizeMatMul": 25,
+    "MatMul": 61,
+    "Transpose": 63,
+    "FusedMatMul": 16,
+    "Cast": 2,
+    "Mul": 1,
+    "Softmax": 16,
+    "BiasGelu": 8,
+    "DynamicQuantizeLinear": 8,
+    "MatMulIntegerToFloat": 26,
+    "Gelu": 8,
+    "Gemm": 2
+  },
+  "runs": {
+    "fp32": {
+      "p50_p95_ms": [
+        4.933066999999999,
+        21.818431999999994
+      ],
+      "round_medians_ms": [
+        4.9477305000000005,
+        4.944648,
+        4.8870485
+      ]
+    },
+    "mixed": {
+      "p50_p95_ms": [
+        3.5449245,
+        15.38814769999999
+      ],
+      "round_medians_ms": [
+        3.578207,
+        3.48993,
+        3.578229
+      ]
+    },
+    "int8": {
+      "p50_p95_ms": [
+        2.859848,
+        11.735199199999997
+      ],
+      "round_medians_ms": [
+        2.8431865,
+        2.8010485000000003,
+        2.917065
+      ]
+    }
+  }
+}
