@@ -1,6 +1,8 @@
 """V4: paired offline simulation. No handset data, no updates to base checkpoints."""
 
 import copy
+import functools
+import operator
 import random
 import time
 
@@ -14,7 +16,7 @@ from base.eval_v21 import challenge
 from base.model import normalize
 from base.notifications import prepare
 
-from .common import OUT, SEEDS, dump, encode
+from .common import OUT, ROOT, SEEDS, dump, encode
 from .models import Projection, build
 
 COUNTS = (5, 10, 30, 50, 100)
@@ -45,14 +47,14 @@ def attach(model, rank):
 
 def evaluate(y, pred, auth):
     pos = y.bool()
-    return dict(
-        tp=int((pred & pos).sum()),
-        positive=int(pos.sum()),
-        normal=int((~pos).sum()),
-        fp=int((pred & ~pos).sum()),
-        auth=int(auth.sum()),
-        auth_fp=int((pred & auth).sum()),
-    )
+    return {
+        "tp": int((pred & pos).sum()),
+        "positive": int(pos.sum()),
+        "normal": int((~pos).sum()),
+        "fp": int((pred & ~pos).sum()),
+        "auth": int(auth.sum()),
+        "auth_fp": int((pred & auth).sum()),
+    }
 
 
 def neighbors(ref, target, y, base, cut):
@@ -118,7 +120,7 @@ def simulate(seed, positive, normal, replay):
                 for k, v in adapted.named_parameters()
                 if v.requires_grad
             }
-            torch.save(dict(base=core, rank=rank, weights=delta), file)
+            torch.save({"base": core, "rank": rank, "weights": delta}, file)
             restored = copy.deepcopy(model)
             attach(restored, rank)
             saved = torch.load(file, weights_only=True, map_location="cpu")
@@ -142,7 +144,9 @@ def simulate(seed, positive, normal, replay):
 def main():
     torch.set_num_threads(2)
     parts, train, cal, normal, cards = prepare()
-    previous = sum(parts.values(), []) + augment(parts["train"])
+    previous = functools.reduce(operator.iadd, parts.values(), []) + augment(
+        parts["train"]
+    )
     previous.extend(
         Sample("external", normalize(t)[0], 0) for _, t in train + cal + normal + cards
     )
@@ -159,6 +163,7 @@ def main():
         results += simulate(seed, positive, normal, replay)
         print(seed, results[-1], flush=True)
     dump(OUT / "personal.json", results)
+    dump(ROOT / "reports" / "personal.json", results)
 
 
 if __name__ == "__main__":

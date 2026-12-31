@@ -1,12 +1,15 @@
 """Optimizer controls for V1 embedding weights and CNN learning-rate confounds."""
 
-import time
 import random
+import time
+
 import torch
-from base.model import BaseModel, encode, compact
+
+from base.model import BaseModel, compact, encode
 from base.train import gpu_batch, predict
-from .sweep import Runner, RUNS, BATCH, EPOCHS
-from .common import data, SEEDS, measure, dump
+
+from .common import SEEDS, data, dump, measure
+from .sweep import BATCH, EPOCHS, RUNS, Runner
 
 
 def train_v1(examples, validation, y, val, cal, seed, mixed):
@@ -19,7 +22,7 @@ def train_v1(examples, validation, y, val, cal, seed, mixed):
     if mixed:
         opts.append(torch.optim.Adagrad(net.embedding.parameters(), lr=0.18))
     else:
-        opts[0].add_param_group(dict(params=list(net.embedding.parameters())))
+        opts[0].add_param_group({"params": list(net.embedding.parameters())})
     loss_fn = torch.nn.BCEWithLogitsLoss(
         pos_weight=((len(y) - y.sum()) / y.sum()).sqrt()
     )
@@ -41,14 +44,14 @@ def train_v1(examples, validation, y, val, cal, seed, mixed):
         history.append(dict(epoch=i + 1, **measure(val, cal, scores)))
     name = "v1_mixed" if mixed else "v1_adamw"
     best = max(history, key=lambda a: (a["recall"], a["ap"], -a["fp"]))
-    result = dict(
-        name=name,
-        seed=seed,
-        config={"mixed": mixed},
-        seconds=time.perf_counter() - t,
-        best=best,
-        epochs=history,
-    )
+    result = {
+        "name": name,
+        "seed": seed,
+        "config": {"mixed": mixed},
+        "seconds": time.perf_counter() - t,
+        "best": best,
+        "epochs": history,
+    }
     dump(RUNS / f"{name}_{seed}.json", result)
     print(name, seed, best["recall"], flush=True)
 
@@ -58,7 +61,7 @@ def main():
     runner = Runner()
     for seed in SEEDS:
         for opt in ["sgd", "adagrad"]:
-            runner.run(opt + "_fixed", dict(opt=opt, lr=0.002), seed)
+            runner.run(opt + "_fixed", {"opt": opt, "lr": 0.002}, seed)
     train, val, cal = data()
     examples = [(encode(r.text), encode(compact(r.text))) for r in train]
     validation = [encode(r.text) for r in val] + [encode(t) for _, t in cal]

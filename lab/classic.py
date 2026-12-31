@@ -95,12 +95,12 @@ def main():
                 if name == "nb"
                 else clf.decision_function(v)
             )
-            result = dict(
-                name=name,
-                seed=seed,
-                seconds=time.perf_counter() - start,
-                best=measure(val, cal, scores.tolist()),
-            )
+            result = {
+                "name": name,
+                "seed": seed,
+                "seconds": time.perf_counter() - start,
+                "best": measure(val, cal, scores.tolist()),
+            }
             print(result, flush=True)
             results.append(result)
         for name, a, b in [
@@ -113,12 +113,12 @@ def main():
             if "cuda:" not in model.get_booster().save_config():
                 raise RuntimeError("Expected GPU XGBoost")
             scores = model.predict(b, output_margin=True)
-            result = dict(
-                name=name,
-                seed=seed,
-                seconds=time.perf_counter() - start,
-                best=measure(val, cal, scores.tolist()),
-            )
+            result = {
+                "name": name,
+                "seed": seed,
+                "seconds": time.perf_counter() - start,
+                "best": measure(val, cal, scores.tolist()),
+            }
             print(result, flush=True)
             results.append(result)
         dump(OUT / "classic.json", results)

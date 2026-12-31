@@ -71,11 +71,11 @@ def main():
     print(len(runs), len(client.search_runs([exp.experiment_id])), len(groups))
     dump(
         ROOT / "reports" / "study.json",
-        dict(
-            summary=summary,
-            optuna=json.loads((OUT / "optuna.json").read_text()),
-            runs=[{k: v for k, v in r.items() if k != "epochs"} for r in runs],
-        ),
+        {
+            "summary": summary,
+            "optuna": json.loads((OUT / "optuna.json").read_text()),
+            "runs": [{k: v for k, v in r.items() if k != "epochs"} for r in runs],
+        },
     )
 
 

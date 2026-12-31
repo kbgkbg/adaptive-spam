@@ -25,20 +25,20 @@ RUNS.mkdir(exist_ok=True)
 def variants():
     yield "reference", {}
     for name, lr in [("sgd", 0.05), ("adam", 0.002), ("adagrad", 0.02)]:
-        yield name, dict(opt=name, lr=lr)
+        yield name, {"opt": name, "lr": lr}
     for name in ("step", "cosine", "warmcos", "plateau"):
-        yield name, dict(schedule=name)
-    for key, values in dict(
-        loss=["bce", "focal", "oversample", "hard"],
-        dim=[32, 64, 128],
-        kernels=[[3], [5], [7]],
-        dropout=[0.0, 0.1, 0.5],
-        activation=["relu"],
-        pool=["max", "mean"],
-    ).items():
+        yield name, {"schedule": name}
+    for key, values in {
+        "loss": ["bce", "focal", "oversample", "hard"],
+        "dim": [32, 64, 128],
+        "kernels": [[3], [5], [7]],
+        "dropout": [0.0, 0.1, 0.5],
+        "activation": ["relu"],
+        "pool": ["max", "mean"],
+    }.items():
         for v in values:
             yield f"{key}-{v[0] if isinstance(v, list) else v}", {key: v}
-    yield "tiny", dict(model="tiny", lr=0.001, schedule="warmcos")
+    yield "tiny", {"model": "tiny", "lr": 0.001, "schedule": "warmcos"}
 
 
 def criterion(z, y, kind, weight):
@@ -194,22 +194,22 @@ class Runner:
                 else:
                     sched.step()
         _, state, chosen = best
-        result = dict(
-            name=name,
-            seed=seed,
-            config=cfg,
-            epochs=history,
-            best=chosen,
-            seconds=round(time.perf_counter() - start, 3),
-            parameters=sum(p.numel() for p in model.parameters()),
-        )
+        result = {
+            "name": name,
+            "seed": seed,
+            "config": cfg,
+            "epochs": history,
+            "best": chosen,
+            "seconds": round(time.perf_counter() - start, 3),
+            "parameters": sum(p.numel() for p in model.parameters()),
+        }
         torch.save(
-            dict(
-                state={k: v.cpu() for k, v in state.items()},
-                alphabet=self.abc,
-                config=cfg,
-                threshold=chosen["cut"],
-            ),
+            {
+                "state": {k: v.cpu() for k, v in state.items()},
+                "alphabet": self.abc,
+                "config": cfg,
+                "threshold": chosen["cut"],
+            },
             RUNS / (stem.name + ".pt"),
         )
         dump(path, result)
@@ -226,15 +226,15 @@ def main():
             runner.run(name, cfg, seed)
 
     def objective(trial):
-        cfg = dict(
-            lr=trial.suggest_float("lr", 0.0005, 0.005, log=True),
-            dim=trial.suggest_categorical("dim", [32, 48, 64, 128]),
-            dropout=trial.suggest_categorical("dropout", [0.0, 0.1, 0.25, 0.5]),
-            schedule=trial.suggest_categorical(
+        cfg = {
+            "lr": trial.suggest_float("lr", 0.0005, 0.005, log=True),
+            "dim": trial.suggest_categorical("dim", [32, 48, 64, 128]),
+            "dropout": trial.suggest_categorical("dropout", [0.0, 0.1, 0.25, 0.5]),
+            "schedule": trial.suggest_categorical(
                 "schedule", ["constant", "cosine", "warmcos", "step"]
             ),
-            pool=trial.suggest_categorical("pool", ["both", "max", "mean"]),
-        )
+            "pool": trial.suggest_categorical("pool", ["both", "max", "mean"]),
+        }
         r = runner.run("search" + str(trial.number), cfg, SEEDS[0])
         return r["best"]["recall"]
 
@@ -248,13 +248,14 @@ def main():
         runner.run("search" + str(best.number), best.params, seed)
     dump(
         OUT / "optuna.json",
-        dict(
-            best=best.number,
-            config=best.params,
-            trials=[
-                dict(n=t.number, score=t.value, params=t.params) for t in study.trials
+        {
+            "best": best.number,
+            "config": best.params,
+            "trials": [
+                {"n": t.number, "score": t.value, "params": t.params}
+                for t in study.trials
             ],
-        ),
+        },
     )
 
 

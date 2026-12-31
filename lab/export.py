@@ -1,14 +1,16 @@
 """Portable fixed-shape CNN export. No training texts or weights committed."""
 
 import argparse
+import functools
 import json
+import operator
 
 import numpy as np
 import torch
 from torch import nn
 
-from base.fetch import ROOT
 from base.cnn import CharacterCNN
+from base.fetch import ROOT
 from base.model import normalize
 from base.predict import load_model
 from base.probes import EXAMPLES
@@ -41,7 +43,7 @@ class Portable(nn.Module):
 
 def inputs(ck):
     ids = {c: i for i, c in enumerate(ck["alphabet"], 4)}
-    examples = sum(EXAMPLES.values(), []) + [
+    examples = functools.reduce(operator.iadd, EXAMPLES.values(), []) + [
         "가",
         "[국제발신] 앱 인증 ００００００",
         "🕊️",
@@ -105,7 +107,7 @@ def main():
                 raise ValueError(diff)
             diffs.append(max(diff))
             fixtures.append(
-                dict(text=text, ids=x[x != 0].tolist(), logit=truth[0].item())
+                {"text": text, "ids": x[x != 0].tolist(), "logit": truth[0].item()}
             )
     traced = torch.jit.trace(net, example)
     spec = ct.convert(
@@ -126,22 +128,23 @@ def main():
     assert [v.name for v in verified.description.output] == ["logit", "features"]
     dump(
         assets / "Metadata.json",
-        dict(
-            alphabet=[ord(c) for c in ck["alphabet"]],
-            threshold=ck["threshold"],
-            checkpoint=name,
-            fixtures=fixtures,
-        ),
+        {
+            "alphabet": [ord(c) for c in ck["alphabet"]],
+            "threshold": ck["threshold"],
+            "checkpoint": name,
+            "fixtures": fixtures,
+        },
     )
-    report = dict(
-        checkpoint=name,
-        onnx_bytes=file.stat().st_size,
-        coreml_bytes=sum(f.stat().st_size for f in path.rglob("*") if f.is_file()),
-        cases=len(diffs),
-        onnx_max_absolute_error=max(diffs),
-        coreml_runtime_verified=False,
-    )
+    report = {
+        "checkpoint": name,
+        "onnx_bytes": file.stat().st_size,
+        "coreml_bytes": sum(f.stat().st_size for f in path.rglob("*") if f.is_file()),
+        "cases": len(diffs),
+        "onnx_max_absolute_error": max(diffs),
+        "coreml_runtime_verified": False,
+    }
     dump(OUT / f"export_{args.checkpoint}.json", report)
+    dump(ROOT / "reports" / f"export_{args.checkpoint}.json", report)
     print(report)
 
 

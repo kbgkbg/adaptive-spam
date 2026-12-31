@@ -1,8 +1,8 @@
 """Regenerate the validation and feedback tables from aggregate results."""
 
-from pathlib import Path
-import statistics as st
 import json
+import statistics as st
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "reports"
 

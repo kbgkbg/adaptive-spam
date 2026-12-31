@@ -1,6 +1,8 @@
 """Fixed-seed regression checks on previously examined public test sets."""
 
+import functools
 import json
+import operator
 import time
 
 import numpy as np
@@ -20,18 +22,18 @@ from .personal import load, tokens
 
 def report(test, normal, scores, cut):
     end = len(test) + len(normal)
-    return dict(
-        public=metrics(test, scores[: len(test)], cut),
-        notification_fp=int(sum(s > cut for s in scores[len(test) : end])),
-        auth_fp=int(
+    return {
+        "public": metrics(test, scores[: len(test)], cut),
+        "notification_fp": int(sum(s > cut for s in scores[len(test) : end])),
+        "auth_fp": int(
             sum(
                 k == "auth" and s > cut
                 for (k, _), s in zip(normal, scores[len(test) : end])
             )
         ),
-        smishing_tp=int(sum(s > cut for s in scores[end:])),
-        cut=cut,
-    )
+        "smishing_tp": int(sum(s > cut for s in scores[end:])),
+        "cut": cut,
+    }
 
 
 def profile(model, x):
@@ -56,7 +58,9 @@ def profile(model, x):
 def main():
     torch.set_num_threads(1)
     parts, train, cal, normal, cards = prepare()
-    previous = sum(parts.values(), []) + augment(parts["train"])
+    previous = functools.reduce(operator.iadd, parts.values(), []) + augment(
+        parts["train"]
+    )
     previous.extend(
         Sample("external", normalize(t)[0], 0) for _, t in train + cal + normal + cards
     )

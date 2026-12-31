@@ -1,13 +1,14 @@
 """Use a local study checkpoint or a simulated feedback adapter. No input logging."""
 
 import argparse
-from getpass import getpass
 import json
 import sys
+from getpass import getpass
 
 import torch
 
 from base.model import compact, normalize
+
 from .common import OUT, SEEDS
 from .personal import attach, load, tokens
 
@@ -50,7 +51,7 @@ def classify(model, ck, body):
         if scores[0] > cut
         else ("review" if international and scores[1] > cut else "allow")
     )
-    return dict(action=decision, logit=round(scores[0], 4), cut=round(cut, 4))
+    return {"action": decision, "logit": round(scores[0], 4), "cut": round(cut, 4)}
 
 
 if __name__ == "__main__":

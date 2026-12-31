@@ -1,12 +1,13 @@
 import json
 import unittest
+
 import torch
 
 from base.fetch import ROOT
 from lab.common import OUT
 from lab.models import CNN, Tiny
 from lab.personal import attach, neighbors
-from lab.predict import restore, classify
+from lab.predict import classify, restore
 
 
 class LabTests(unittest.TestCase):
@@ -83,8 +84,8 @@ class LabTests(unittest.TestCase):
 
     def test_swift_syntax(self):
         try:
-            from tree_sitter import Parser, Language
             import tree_sitter_swift
+            from tree_sitter import Language, Parser
         except ImportError:
             self.skipTest("Optional Swift parser missing")
         parser = Parser(Language(tree_sitter_swift.language()))
