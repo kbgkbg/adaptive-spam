@@ -1,0 +1,206 @@
+{
+  "policy": {
+    "models": [
+      "q12"
+    ],
+    "seeds": [
+      2718,
+      3141,
+      5772
+    ],
+    "ranks": [
+      0,
+      8
+    ],
+    "positives": 31,
+    "lr": 0.0005,
+    "steps": 12,
+    "feedback": 0.85,
+    "rule": "no-new-validation-fp-v1"
+  },
+  "external": 807,
+  "alerts": 68,
+  "auth": 13,
+  "runs": [
+    {
+      "name": "q12",
+      "seed": 2718,
+      "method": "base",
+      "alert_fp": 0,
+      "auth_fp": 0,
+      "public_tp": 703,
+      "public_fp": 5,
+      "external_tp": 682,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 2718,
+      "method": "head",
+      "alert_fp": 0,
+      "auth_fp": 0,
+      "public_tp": 703,
+      "public_fp": 5,
+      "external_tp": 678,
+      "external_lost": 4,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 2718,
+      "method": "head_retain",
+      "alert_fp": 0,
+      "auth_fp": 0,
+      "public_tp": 703,
+      "public_fp": 5,
+      "external_tp": 682,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 2718,
+      "method": "lora",
+      "alert_fp": 1,
+      "auth_fp": 0,
+      "public_tp": 704,
+      "public_fp": 3,
+      "external_tp": 700,
+      "external_lost": 3,
+      "external_new": 21
+    },
+    {
+      "name": "q12",
+      "seed": 2718,
+      "method": "lora_retain",
+      "alert_fp": 1,
+      "auth_fp": 0,
+      "public_tp": 706,
+      "public_fp": 5,
+      "external_tp": 703,
+      "external_lost": 0,
+      "external_new": 21
+    },
+    {
+      "name": "q12",
+      "seed": 3141,
+      "method": "base",
+      "alert_fp": 1,
+      "auth_fp": 0,
+      "public_tp": 685,
+      "public_fp": 3,
+      "external_tp": 659,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 3141,
+      "method": "head",
+      "alert_fp": 1,
+      "auth_fp": 0,
+      "public_tp": 686,
+      "public_fp": 3,
+      "external_tp": 659,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 3141,
+      "method": "head_retain",
+      "alert_fp": 1,
+      "auth_fp": 0,
+      "public_tp": 685,
+      "public_fp": 3,
+      "external_tp": 659,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 3141,
+      "method": "lora",
+      "alert_fp": 3,
+      "auth_fp": 0,
+      "public_tp": 691,
+      "public_fp": 3,
+      "external_tp": 680,
+      "external_lost": 1,
+      "external_new": 22
+    },
+    {
+      "name": "q12",
+      "seed": 3141,
+      "method": "lora_retain",
+      "alert_fp": 3,
+      "auth_fp": 0,
+      "public_tp": 691,
+      "public_fp": 3,
+      "external_tp": 681,
+      "external_lost": 0,
+      "external_new": 22
+    },
+    {
+      "name": "q12",
+      "seed": 5772,
+      "method": "base",
+      "alert_fp": 4,
+      "auth_fp": 1,
+      "public_tp": 692,
+      "public_fp": 3,
+      "external_tp": 669,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 5772,
+      "method": "head",
+      "alert_fp": 4,
+      "auth_fp": 1,
+      "public_tp": 691,
+      "public_fp": 3,
+      "external_tp": 669,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 5772,
+      "method": "head_retain",
+      "alert_fp": 4,
+      "auth_fp": 1,
+      "public_tp": 692,
+      "public_fp": 3,
+      "external_tp": 669,
+      "external_lost": 0,
+      "external_new": 0
+    },
+    {
+      "name": "q12",
+      "seed": 5772,
+      "method": "lora",
+      "alert_fp": 4,
+      "auth_fp": 1,
+      "public_tp": 692,
+      "public_fp": 3,
+      "external_tp": 662,
+      "external_lost": 9,
+      "external_new": 2
+    },
+    {
+      "name": "q12",
+      "seed": 5772,
+      "method": "lora_retain",
+      "alert_fp": 4,
+      "auth_fp": 1,
+      "public_tp": 696,
+      "public_fp": 3,
+      "external_tp": 671,
+      "external_lost": 0,
+      "external_new": 2
+    }
+  ]
+}
