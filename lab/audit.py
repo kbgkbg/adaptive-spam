@@ -66,7 +66,7 @@ def distribution(rows):
     return {src: [c[src, 0], c[src, 1]] for src in sorted({r.source for r in rows})}
 
 
-def run(fetch):
+def corpus(fetch=False):
     files = verify_inputs(fetch)
     verify()
     feedback, _, val, cal, dev, ext, test, training, alerts = split_public()
@@ -86,6 +86,11 @@ def run(fetch):
     reference = [
         Sample("reference", normalize(t)[0], int(k == "smishing")) for k, t in ext
     ]
+    return raw, audit, fit, val, cal, test, fresh, reference, ext
+
+
+def run(fetch):
+    raw, audit, fit, _, _, test, fresh, reference, ext = corpus(fetch)
     rows = fresh + reference
     source = [r.source for r in rows]
     y = torch.tensor([bool(r.label) for r in rows])
