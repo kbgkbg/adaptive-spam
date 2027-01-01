@@ -110,6 +110,49 @@ def distort(rows):
     return texts
 
 
+def fit_arm(arm, seed, changed, full, fold, y, val, cal, guard, row_weights=None):
+    file = RUNS / f"{arm}_{seed}.pt"
+    print(arm, seed, changed, flush=True)
+    torch.manual_seed(seed)
+    model = Teacher().cuda()
+    hist, best, _ = train_encoder(
+        seed,
+        model,
+        full,
+        fold,
+        y,
+        val,
+        cal,
+        guard,
+        row_weights=row_weights,
+    )
+    ck = {
+        "revision": REV,
+        "maxlen": MAXLEN,
+        "arm": arm,
+        "seed": seed,
+        "cut": best["cut"],
+        "state": model.state_dict(),
+    }
+    tmp = file.with_suffix(".tmp")
+    torch.save(ck, tmp)
+    tmp.replace(file)
+    loaded, cut = load(arm, seed)
+    metrics = measure(val, cal, guard.score(loaded).tolist())
+    if (
+        metrics != {k: v for k, v in best.items() if k not in ("epoch", "loss")}
+        or metrics["cut"] != cut
+    ):
+        raise RuntimeError("Reload failed validation")
+    return {
+        "arm": arm,
+        "seed": seed,
+        "changed": changed,
+        "selected": best["epoch"],
+        "epochs": hist,
+    }
+
+
 def train():
     verify()
     torch.set_num_threads(3)
@@ -135,48 +178,19 @@ def train():
                 if ("N" in arm) != normal or ("D" in arm) != noise:
                     continue
                 for seed in SEEDS:
-                    file = RUNS / f"{arm}_{seed}.pt"
-                    print(arm, seed, changed, flush=True)
-                    torch.manual_seed(seed)
-                    model = Teacher().cuda()
-                    hist, best, _ = train_encoder(
-                        seed,
-                        model,
-                        full,
-                        fold,
-                        y,
-                        val,
-                        cal,
-                        guard,
-                        row_weights=w if "B" in arm else None,
-                    )
-                    ck = {
-                        "revision": REV,
-                        "maxlen": MAXLEN,
-                        "arm": arm,
-                        "seed": seed,
-                        "cut": best["cut"],
-                        "state": model.state_dict(),
-                    }
-                    tmp = file.with_suffix(".tmp")
-                    torch.save(ck, tmp)
-                    tmp.replace(file)
-                    loaded, cut = load(arm, seed)
-                    metrics = measure(val, cal, guard.score(loaded).tolist())
-                    if (
-                        metrics
-                        != {k: v for k, v in best.items() if k not in ("epoch", "loss")}
-                        or metrics["cut"] != cut
-                    ):
-                        raise RuntimeError("Reload failed validation")
                     info["runs"].append(
-                        {
-                            "arm": arm,
-                            "seed": seed,
-                            "changed": changed,
-                            "selected": best["epoch"],
-                            "epochs": hist,
-                        }
+                        fit_arm(
+                            arm,
+                            seed,
+                            changed,
+                            full,
+                            fold,
+                            y,
+                            val,
+                            cal,
+                            guard,
+                            w if "B" in arm else None,
+                        )
                     )
                     dump(RUNS / "progress.json", info)
     dump(ROOT / "reports/factor_training.json", info)
