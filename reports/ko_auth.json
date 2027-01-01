@@ -1,0 +1,133 @@
+{
+  "input": {
+    "guide": 11,
+    "posted": 4,
+    "template": 7,
+    "feedback": 8,
+    "reference": 5
+  },
+  "evaluated": {
+    "guide": 9,
+    "posted": 4,
+    "template": 7,
+    "feedback": 8,
+    "reference": 5
+  },
+  "models": {
+    "base": {
+      "2718": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "3141": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "5772": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      }
+    },
+    "rate10": {
+      "2718": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "3141": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "5772": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      }
+    },
+    "auth_bce": {
+      "2718": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "3141": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "5772": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      }
+    },
+    "auth_supcon": {
+      "2718": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "3141": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "5772": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      }
+    },
+    "auth_joint": {
+      "2718": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "3141": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      },
+      "5772": {
+        "guide": 0,
+        "posted": 0,
+        "template": 0,
+        "feedback": 0,
+        "reference": 0
+      }
+    }
+  }
+}

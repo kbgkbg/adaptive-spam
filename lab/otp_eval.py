@@ -94,7 +94,7 @@ def gates(models, arm):
     }
 
 
-def evaluate():
+def evaluate(arms=ARMS, output=OUT):
     torch.set_num_threads(3)
     cohort = corpus()
     _, groups, y, views, matrix, _ = prepare(cohort)
@@ -125,7 +125,7 @@ def evaluate():
     controls = {}
     paired_stats = {}
     baseline = {}
-    for arm in ("base", "rate10", *ARMS):
+    for arm in ("base", "rate10", *arms):
         models[arm] = {}
         preds = []
         for seed in SEEDS:
@@ -144,7 +144,7 @@ def evaluate():
                 metrics[name] = paired(labels[idx], ref[idx], pred[idx])
             models[arm][str(seed)] = metrics
             preds.append(pred)
-        if arm in ARMS:
+        if arm in arms:
             delta = (
                 torch.stack(preds).int()
                 - torch.stack([controls[s] for s in SEEDS]).int()
@@ -162,14 +162,14 @@ def evaluate():
                 )
             }
         print("evaluated", arm, flush=True)
-        dump(RUNS / "otp_evaluation.json", models)
+        dump(RUNS / f"{output.stem}_evaluation.json", models)
     dump(
-        OUT,
+        output,
         {
             "denominators": denom,
             "challenge": selection,
             "changes_vs_rate10": paired_stats,
-            "checks": {a: gates(models, a) for a in ARMS},
+            "checks": {a: gates(models, a) for a in arms},
             "models": models,
         },
     )

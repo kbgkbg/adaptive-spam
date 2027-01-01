@@ -1,0 +1,3157 @@
+{
+  "denominators": {
+    "test": {
+      "tp": 729,
+      "fp": 4674
+    },
+    "new": {
+      "tp": 3531,
+      "fp": 890
+    },
+    "reference": {
+      "tp": 807,
+      "fp": 68
+    },
+    "imc_English": {
+      "tp": 512,
+      "fp": 0
+    },
+    "imc_French": {
+      "tp": 512,
+      "fp": 0
+    },
+    "imc_German": {
+      "tp": 469,
+      "fp": 0
+    },
+    "imc_Japanese": {
+      "tp": 131,
+      "fp": 0
+    },
+    "imc_Korean": {
+      "tp": 27,
+      "fp": 0
+    },
+    "imc_Spanish": {
+      "tp": 512,
+      "fp": 0
+    },
+    "imc_other": {
+      "tp": 512,
+      "fp": 0
+    },
+    "kr_synthetic": {
+      "tp": 28,
+      "fp": 32
+    },
+    "ncsu": {
+      "tp": 512,
+      "fp": 0
+    },
+    "otp_success": {
+      "tp": 0,
+      "fp": 184
+    },
+    "otp_synthetic": {
+      "tp": 0,
+      "fp": 512
+    },
+    "payment_synthetic": {
+      "tp": 0,
+      "fp": 43
+    },
+    "shield_mishra": {
+      "tp": 18,
+      "fp": 33
+    },
+    "smishx": {
+      "tp": 298,
+      "fp": 86
+    },
+    "ref_auth": {
+      "tp": 0,
+      "fp": 13
+    },
+    "ref_bank": {
+      "tp": 0,
+      "fp": 3
+    },
+    "ref_booking": {
+      "tp": 0,
+      "fp": 2
+    },
+    "ref_delivery": {
+      "tp": 0,
+      "fp": 40
+    },
+    "ref_payment": {
+      "tp": 0,
+      "fp": 10
+    },
+    "space": {
+      "tp": 807,
+      "fp": 68
+    },
+    "space_auth": {
+      "tp": 0,
+      "fp": 13
+    },
+    "dot": {
+      "tp": 807,
+      "fp": 68
+    },
+    "dot_auth": {
+      "tp": 0,
+      "fp": 13
+    },
+    "emoji": {
+      "tp": 807,
+      "fp": 68
+    },
+    "emoji_auth": {
+      "tp": 0,
+      "fp": 13
+    },
+    "star": {
+      "tp": 807,
+      "fp": 68
+    },
+    "star_auth": {
+      "tp": 0,
+      "fp": 13
+    },
+    "ko_fixtures": {
+      "tp": 0,
+      "fp": 24
+    },
+    "otp_phishing": {
+      "tp": 105,
+      "fp": 0
+    }
+  },
+  "challenge": {
+    "conflict_keys": 0,
+    "sources": {
+      "ko_fixtures": {
+        "eligible": 24,
+        "unique": 24,
+        "families": 24,
+        "neg": 24
+      },
+      "otp_phishing": {
+        "eligible": 259,
+        "unique": 133,
+        "families": 105,
+        "pos": 105
+      }
+    },
+    "cap": 512
+  },
+  "changes_vs_rate10": {
+    "auth_bce": {
+      "otp_success": {
+        "delta_pp": -1.449,
+        "low": -3.804,
+        "high": 0.725
+      },
+      "otp_synthetic": {
+        "delta_pp": -1.302,
+        "low": -2.799,
+        "high": 0.326
+      },
+      "ref_auth": {
+        "delta_pp": 2.564,
+        "low": 0.0,
+        "high": 7.692
+      },
+      "ko_fixtures": {
+        "delta_pp": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "otp_phishing": {
+        "delta_pp": -5.079,
+        "low": -8.254,
+        "high": -1.905
+      }
+    },
+    "auth_supcon": {
+      "otp_success": {
+        "delta_pp": -6.884,
+        "low": -9.964,
+        "high": -3.986
+      },
+      "otp_synthetic": {
+        "delta_pp": -9.18,
+        "low": -11.198,
+        "high": -7.292
+      },
+      "ref_auth": {
+        "delta_pp": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "ko_fixtures": {
+        "delta_pp": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "otp_phishing": {
+        "delta_pp": -11.429,
+        "low": -15.873,
+        "high": -7.302
+      }
+    },
+    "auth_joint": {
+      "otp_success": {
+        "delta_pp": -6.159,
+        "low": -8.877,
+        "high": -3.442
+      },
+      "otp_synthetic": {
+        "delta_pp": -8.659,
+        "low": -10.352,
+        "high": -6.901
+      },
+      "ref_auth": {
+        "delta_pp": 2.564,
+        "low": 0.0,
+        "high": 7.692
+      },
+      "ko_fixtures": {
+        "delta_pp": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "otp_phishing": {
+        "delta_pp": -10.476,
+        "low": -14.603,
+        "high": -6.667
+      }
+    }
+  },
+  "checks": {
+    "auth_bce": {
+      "otp_fp": true,
+      "otp_success_fp": true,
+      "alert_fp": true,
+      "auth_fp": false,
+      "reference_tp": false,
+      "new_tp": false,
+      "otp_phishing_tp": false,
+      "new_fp_vs_base": false
+    },
+    "auth_supcon": {
+      "otp_fp": true,
+      "otp_success_fp": true,
+      "alert_fp": true,
+      "auth_fp": true,
+      "reference_tp": false,
+      "new_tp": false,
+      "otp_phishing_tp": false,
+      "new_fp_vs_base": true
+    },
+    "auth_joint": {
+      "otp_fp": true,
+      "otp_success_fp": true,
+      "alert_fp": true,
+      "auth_fp": false,
+      "reference_tp": false,
+      "new_tp": false,
+      "otp_phishing_tp": false,
+      "new_fp_vs_base": true
+    }
+  },
+  "models": {
+    "base": {
+      "2718": {
+        "test": {
+          "tp": 702,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 5,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 2710,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 347,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "reference": {
+          "tp": 685,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 326,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_French": {
+          "tp": 352,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_German": {
+          "tp": 297,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Japanese": {
+          "tp": 116,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Korean": {
+          "tp": 11,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 399,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_other": {
+          "tp": 376,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "kr_synthetic": {
+          "tp": 26,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 31,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 504,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "otp_success": {
+          "fp": 74,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_synthetic": {
+          "fp": 158,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "payment_synthetic": {
+          "fp": 38,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "shield_mishra": {
+          "tp": 16,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "smishx": {
+          "tp": 287,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 42,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 661,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 631,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 802,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 59,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji_auth": {
+          "fp": 8,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 692,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 55,
+          "tp_added": 0,
+          "tp_lost": 0
+        }
+      },
+      "3141": {
+        "test": {
+          "tp": 687,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 3074,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 353,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "reference": {
+          "tp": 670,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 410,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_French": {
+          "tp": 395,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_German": {
+          "tp": 424,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Japanese": {
+          "tp": 109,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Korean": {
+          "tp": 11,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 444,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_other": {
+          "tp": 441,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "kr_synthetic": {
+          "tp": 27,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 30,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 500,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "otp_success": {
+          "fp": 75,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_synthetic": {
+          "fp": 160,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "payment_synthetic": {
+          "fp": 41,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "shield_mishra": {
+          "tp": 18,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 5,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "smishx": {
+          "tp": 295,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 42,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 644,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 561,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 747,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 38,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji_auth": {
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 675,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 57,
+          "tp_added": 0,
+          "tp_lost": 0
+        }
+      },
+      "5772": {
+        "test": {
+          "tp": 693,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 2251,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 222,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "reference": {
+          "tp": 671,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 297,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_French": {
+          "tp": 290,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_German": {
+          "tp": 185,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Japanese": {
+          "tp": 75,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Korean": {
+          "tp": 13,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 321,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_other": {
+          "tp": 264,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "kr_synthetic": {
+          "tp": 27,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 30,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 497,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "otp_success": {
+          "fp": 53,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_synthetic": {
+          "fp": 65,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "payment_synthetic": {
+          "fp": 34,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "shield_mishra": {
+          "tp": 16,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "smishx": {
+          "tp": 266,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 37,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 627,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 600,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 714,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 34,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji_auth": {
+          "fp": 6,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 666,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 40,
+          "tp_added": 0,
+          "tp_lost": 0
+        }
+      }
+    },
+    "rate10": {
+      "2718": {
+        "test": {
+          "tp": 711,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 7,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 2707,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 335,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "reference": {
+          "tp": 732,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 338,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_French": {
+          "tp": 363,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_German": {
+          "tp": 298,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Japanese": {
+          "tp": 79,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Korean": {
+          "tp": 12,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 401,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_other": {
+          "tp": 375,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "kr_synthetic": {
+          "tp": 28,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 32,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 507,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "otp_success": {
+          "fp": 81,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_synthetic": {
+          "fp": 137,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "payment_synthetic": {
+          "fp": 40,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "shield_mishra": {
+          "tp": 16,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "smishx": {
+          "tp": 290,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 42,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 729,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 9,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 701,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 765,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 26,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji_auth": {
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 735,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 59,
+          "tp_added": 0,
+          "tp_lost": 0
+        }
+      },
+      "3141": {
+        "test": {
+          "tp": 694,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 2941,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 465,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "reference": {
+          "tp": 683,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 401,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_French": {
+          "tp": 385,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_German": {
+          "tp": 384,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Japanese": {
+          "tp": 68,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Korean": {
+          "tp": 10,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 437,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_other": {
+          "tp": 412,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "kr_synthetic": {
+          "tp": 27,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 28,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 504,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "otp_success": {
+          "fp": 85,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_synthetic": {
+          "fp": 262,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "payment_synthetic": {
+          "fp": 42,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "shield_mishra": {
+          "tp": 18,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 5,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "smishx": {
+          "tp": 295,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 43,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 622,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 5,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 576,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 764,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 36,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji_auth": {
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 686,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 63,
+          "tp_added": 0,
+          "tp_lost": 0
+        }
+      },
+      "5772": {
+        "test": {
+          "tp": 688,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 2418,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 216,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "reference": {
+          "tp": 656,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 329,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_French": {
+          "tp": 316,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_German": {
+          "tp": 238,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Japanese": {
+          "tp": 42,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Korean": {
+          "tp": 11,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 353,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_other": {
+          "tp": 307,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "kr_synthetic": {
+          "tp": 27,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 28,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 502,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "otp_success": {
+          "fp": 52,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_synthetic": {
+          "fp": 67,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "payment_synthetic": {
+          "fp": 27,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "shield_mishra": {
+          "tp": 18,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "smishx": {
+          "tp": 275,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 40,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 622,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 617,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 685,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 17,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji_auth": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 657,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 39,
+          "tp_added": 0,
+          "tp_lost": 0
+        }
+      }
+    },
+    "auth_bce": {
+      "2718": {
+        "test": {
+          "tp": 680,
+          "tp_added": 0,
+          "tp_lost": 31,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 5
+        },
+        "new": {
+          "tp": 2027,
+          "tp_added": 1,
+          "tp_lost": 681,
+          "fp": 224,
+          "fp_added": 7,
+          "fp_lost": 118
+        },
+        "reference": {
+          "tp": 682,
+          "tp_added": 1,
+          "tp_lost": 51,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "imc_English": {
+          "tp": 242,
+          "tp_added": 1,
+          "tp_lost": 97
+        },
+        "imc_French": {
+          "tp": 247,
+          "tp_added": 0,
+          "tp_lost": 116
+        },
+        "imc_German": {
+          "tp": 207,
+          "tp_added": 0,
+          "tp_lost": 91
+        },
+        "imc_Japanese": {
+          "tp": 28,
+          "tp_added": 0,
+          "tp_lost": 51
+        },
+        "imc_Korean": {
+          "tp": 9,
+          "tp_added": 0,
+          "tp_lost": 3
+        },
+        "imc_Spanish": {
+          "tp": 266,
+          "tp_added": 0,
+          "tp_lost": 135
+        },
+        "imc_other": {
+          "tp": 254,
+          "tp_added": 0,
+          "tp_lost": 121
+        },
+        "kr_synthetic": {
+          "tp": 27,
+          "tp_added": 0,
+          "tp_lost": 1,
+          "fp": 26,
+          "fp_added": 0,
+          "fp_lost": 6
+        },
+        "ncsu": {
+          "tp": 497,
+          "tp_added": 0,
+          "tp_lost": 10
+        },
+        "otp_success": {
+          "fp": 62,
+          "fp_added": 2,
+          "fp_lost": 21
+        },
+        "otp_synthetic": {
+          "fp": 62,
+          "fp_added": 5,
+          "fp_lost": 80
+        },
+        "payment_synthetic": {
+          "fp": 35,
+          "fp_added": 0,
+          "fp_lost": 5
+        },
+        "shield_mishra": {
+          "tp": 10,
+          "tp_added": 0,
+          "tp_lost": 6,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 240,
+          "tp_added": 0,
+          "tp_lost": 50,
+          "fp": 37,
+          "fp_added": 0,
+          "fp_lost": 5
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "space": {
+          "tp": 643,
+          "tp_added": 0,
+          "tp_lost": 86,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 7
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot": {
+          "tp": 612,
+          "tp_added": 1,
+          "tp_lost": 90,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 723,
+          "tp_added": 2,
+          "tp_lost": 44,
+          "fp": 25,
+          "fp_added": 5,
+          "fp_lost": 6
+        },
+        "emoji_auth": {
+          "fp": 3,
+          "fp_added": 1,
+          "fp_lost": 2
+        },
+        "star": {
+          "tp": 690,
+          "tp_added": 1,
+          "tp_lost": 46,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 47,
+          "tp_added": 1,
+          "tp_lost": 13
+        }
+      },
+      "3141": {
+        "test": {
+          "tp": 701,
+          "tp_added": 7,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 1,
+          "fp_lost": 1
+        },
+        "new": {
+          "tp": 3017,
+          "tp_added": 111,
+          "tp_lost": 35,
+          "fp": 519,
+          "fp_added": 69,
+          "fp_lost": 15
+        },
+        "reference": {
+          "tp": 675,
+          "tp_added": 16,
+          "tp_lost": 24,
+          "fp": 3,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 424,
+          "tp_added": 25,
+          "tp_lost": 2
+        },
+        "imc_French": {
+          "tp": 393,
+          "tp_added": 12,
+          "tp_lost": 4
+        },
+        "imc_German": {
+          "tp": 426,
+          "tp_added": 43,
+          "tp_lost": 1
+        },
+        "imc_Japanese": {
+          "tp": 50,
+          "tp_added": 0,
+          "tp_lost": 18
+        },
+        "imc_Korean": {
+          "tp": 10,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 440,
+          "tp_added": 9,
+          "tp_lost": 6
+        },
+        "imc_other": {
+          "tp": 429,
+          "tp_added": 20,
+          "tp_lost": 3
+        },
+        "kr_synthetic": {
+          "tp": 27,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 30,
+          "fp_added": 2,
+          "fp_lost": 0
+        },
+        "ncsu": {
+          "tp": 505,
+          "tp_added": 2,
+          "tp_lost": 1
+        },
+        "otp_success": {
+          "fp": 93,
+          "fp_added": 9,
+          "fp_lost": 1
+        },
+        "otp_synthetic": {
+          "fp": 307,
+          "fp_added": 57,
+          "fp_lost": 12
+        },
+        "payment_synthetic": {
+          "fp": 41,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "shield_mishra": {
+          "tp": 18,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 295,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 44,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "ref_auth": {
+          "fp": 1,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 638,
+          "tp_added": 28,
+          "tp_lost": 12,
+          "fp": 2,
+          "fp_added": 1,
+          "fp_lost": 4
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 577,
+          "tp_added": 28,
+          "tp_lost": 27,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 733,
+          "tp_added": 4,
+          "tp_lost": 35,
+          "fp": 20,
+          "fp_added": 0,
+          "fp_lost": 16
+        },
+        "emoji_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "star": {
+          "tp": 690,
+          "tp_added": 18,
+          "tp_lost": 14,
+          "fp": 2,
+          "fp_added": 1,
+          "fp_lost": 2
+        },
+        "star_auth": {
+          "fp": 1,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 66,
+          "tp_added": 5,
+          "tp_lost": 2
+        }
+      },
+      "5772": {
+        "test": {
+          "tp": 682,
+          "tp_added": 6,
+          "tp_lost": 12,
+          "fp": 3,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 1865,
+          "tp_added": 8,
+          "tp_lost": 561,
+          "fp": 225,
+          "fp_added": 31,
+          "fp_lost": 22
+        },
+        "reference": {
+          "tp": 646,
+          "tp_added": 4,
+          "tp_lost": 14,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 267,
+          "tp_added": 4,
+          "tp_lost": 66
+        },
+        "imc_French": {
+          "tp": 214,
+          "tp_added": 1,
+          "tp_lost": 103
+        },
+        "imc_German": {
+          "tp": 131,
+          "tp_added": 1,
+          "tp_lost": 108
+        },
+        "imc_Japanese": {
+          "tp": 35,
+          "tp_added": 0,
+          "tp_lost": 7
+        },
+        "imc_Korean": {
+          "tp": 9,
+          "tp_added": 0,
+          "tp_lost": 2
+        },
+        "imc_Spanish": {
+          "tp": 237,
+          "tp_added": 0,
+          "tp_lost": 116
+        },
+        "imc_other": {
+          "tp": 199,
+          "tp_added": 1,
+          "tp_lost": 109
+        },
+        "kr_synthetic": {
+          "tp": 22,
+          "tp_added": 0,
+          "tp_lost": 5,
+          "fp": 26,
+          "fp_added": 1,
+          "fp_lost": 3
+        },
+        "ncsu": {
+          "tp": 494,
+          "tp_added": 1,
+          "tp_lost": 9
+        },
+        "otp_success": {
+          "fp": 55,
+          "fp_added": 7,
+          "fp_lost": 4
+        },
+        "otp_synthetic": {
+          "fp": 77,
+          "fp_added": 20,
+          "fp_lost": 10
+        },
+        "payment_synthetic": {
+          "fp": 29,
+          "fp_added": 3,
+          "fp_lost": 1
+        },
+        "shield_mishra": {
+          "tp": 15,
+          "tp_added": 0,
+          "tp_lost": 3,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 242,
+          "tp_added": 0,
+          "tp_lost": 33,
+          "fp": 37,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 600,
+          "tp_added": 7,
+          "tp_lost": 29,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 580,
+          "tp_added": 4,
+          "tp_lost": 41,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 672,
+          "tp_added": 9,
+          "tp_lost": 22,
+          "fp": 12,
+          "fp_added": 0,
+          "fp_lost": 5
+        },
+        "emoji_auth": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 645,
+          "tp_added": 9,
+          "tp_lost": 21,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 32,
+          "tp_added": 1,
+          "tp_lost": 8
+        }
+      }
+    },
+    "auth_supcon": {
+      "2718": {
+        "test": {
+          "tp": 667,
+          "tp_added": 0,
+          "tp_lost": 44,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 6
+        },
+        "new": {
+          "tp": 1828,
+          "tp_added": 0,
+          "tp_lost": 879,
+          "fp": 172,
+          "fp_added": 2,
+          "fp_lost": 165
+        },
+        "reference": {
+          "tp": 621,
+          "tp_added": 0,
+          "tp_lost": 111,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "imc_English": {
+          "tp": 207,
+          "tp_added": 0,
+          "tp_lost": 131
+        },
+        "imc_French": {
+          "tp": 220,
+          "tp_added": 0,
+          "tp_lost": 143
+        },
+        "imc_German": {
+          "tp": 179,
+          "tp_added": 0,
+          "tp_lost": 119
+        },
+        "imc_Japanese": {
+          "tp": 24,
+          "tp_added": 0,
+          "tp_lost": 55
+        },
+        "imc_Korean": {
+          "tp": 6,
+          "tp_added": 0,
+          "tp_lost": 6
+        },
+        "imc_Spanish": {
+          "tp": 242,
+          "tp_added": 0,
+          "tp_lost": 159
+        },
+        "imc_other": {
+          "tp": 209,
+          "tp_added": 0,
+          "tp_lost": 166
+        },
+        "kr_synthetic": {
+          "tp": 23,
+          "tp_added": 0,
+          "tp_lost": 5,
+          "fp": 24,
+          "fp_added": 0,
+          "fp_lost": 8
+        },
+        "ncsu": {
+          "tp": 493,
+          "tp_added": 0,
+          "tp_lost": 14
+        },
+        "otp_success": {
+          "fp": 48,
+          "fp_added": 1,
+          "fp_lost": 34
+        },
+        "otp_synthetic": {
+          "fp": 38,
+          "fp_added": 1,
+          "fp_lost": 100
+        },
+        "payment_synthetic": {
+          "fp": 33,
+          "fp_added": 0,
+          "fp_lost": 7
+        },
+        "shield_mishra": {
+          "tp": 9,
+          "tp_added": 0,
+          "tp_lost": 7,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 216,
+          "tp_added": 0,
+          "tp_lost": 74,
+          "fp": 27,
+          "fp_added": 0,
+          "fp_lost": 15
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "space": {
+          "tp": 611,
+          "tp_added": 0,
+          "tp_lost": 118,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 8
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot": {
+          "tp": 575,
+          "tp_added": 0,
+          "tp_lost": 126,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 660,
+          "tp_added": 0,
+          "tp_lost": 105,
+          "fp": 5,
+          "fp_added": 0,
+          "fp_lost": 21
+        },
+        "emoji_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 4
+        },
+        "star": {
+          "tp": 625,
+          "tp_added": 0,
+          "tp_lost": 110,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 34,
+          "tp_added": 1,
+          "tp_lost": 26
+        }
+      },
+      "3141": {
+        "test": {
+          "tp": 701,
+          "tp_added": 7,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "new": {
+          "tp": 2946,
+          "tp_added": 75,
+          "tp_lost": 70,
+          "fp": 458,
+          "fp_added": 41,
+          "fp_lost": 48
+        },
+        "reference": {
+          "tp": 679,
+          "tp_added": 20,
+          "tp_lost": 24,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "imc_English": {
+          "tp": 413,
+          "tp_added": 17,
+          "tp_lost": 5
+        },
+        "imc_French": {
+          "tp": 376,
+          "tp_added": 7,
+          "tp_lost": 16
+        },
+        "imc_German": {
+          "tp": 406,
+          "tp_added": 27,
+          "tp_lost": 5
+        },
+        "imc_Japanese": {
+          "tp": 50,
+          "tp_added": 0,
+          "tp_lost": 18
+        },
+        "imc_Korean": {
+          "tp": 10,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 434,
+          "tp_added": 7,
+          "tp_lost": 10
+        },
+        "imc_other": {
+          "tp": 419,
+          "tp_added": 16,
+          "tp_lost": 9
+        },
+        "kr_synthetic": {
+          "tp": 24,
+          "tp_added": 0,
+          "tp_lost": 3,
+          "fp": 29,
+          "fp_added": 2,
+          "fp_lost": 1
+        },
+        "ncsu": {
+          "tp": 501,
+          "tp_added": 1,
+          "tp_lost": 4
+        },
+        "otp_success": {
+          "fp": 87,
+          "fp_added": 7,
+          "fp_lost": 5
+        },
+        "otp_synthetic": {
+          "fp": 255,
+          "fp_added": 31,
+          "fp_lost": 38
+        },
+        "payment_synthetic": {
+          "fp": 40,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "shield_mishra": {
+          "tp": 18,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 295,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 43,
+          "fp_added": 1,
+          "fp_lost": 1
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 633,
+          "tp_added": 28,
+          "tp_lost": 17,
+          "fp": 2,
+          "fp_added": 1,
+          "fp_lost": 4
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 579,
+          "tp_added": 29,
+          "tp_lost": 26,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 755,
+          "tp_added": 9,
+          "tp_lost": 18,
+          "fp": 27,
+          "fp_added": 1,
+          "fp_lost": 10
+        },
+        "emoji_auth": {
+          "fp": 1,
+          "fp_added": 1,
+          "fp_lost": 3
+        },
+        "star": {
+          "tp": 679,
+          "tp_added": 17,
+          "tp_lost": 24,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 60,
+          "tp_added": 2,
+          "tp_lost": 5
+        }
+      },
+      "5772": {
+        "test": {
+          "tp": 661,
+          "tp_added": 0,
+          "tp_lost": 27,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 1549,
+          "tp_added": 4,
+          "tp_lost": 873,
+          "fp": 147,
+          "fp_added": 8,
+          "fp_lost": 77
+        },
+        "reference": {
+          "tp": 615,
+          "tp_added": 0,
+          "tp_lost": 41,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 218,
+          "tp_added": 3,
+          "tp_lost": 114
+        },
+        "imc_French": {
+          "tp": 158,
+          "tp_added": 0,
+          "tp_lost": 158
+        },
+        "imc_German": {
+          "tp": 93,
+          "tp_added": 0,
+          "tp_lost": 145
+        },
+        "imc_Japanese": {
+          "tp": 26,
+          "tp_added": 0,
+          "tp_lost": 16
+        },
+        "imc_Korean": {
+          "tp": 5,
+          "tp_added": 0,
+          "tp_lost": 6
+        },
+        "imc_Spanish": {
+          "tp": 192,
+          "tp_added": 0,
+          "tp_lost": 161
+        },
+        "imc_other": {
+          "tp": 148,
+          "tp_added": 0,
+          "tp_lost": 159
+        },
+        "kr_synthetic": {
+          "tp": 7,
+          "tp_added": 0,
+          "tp_lost": 20,
+          "fp": 13,
+          "fp_added": 0,
+          "fp_lost": 15
+        },
+        "ncsu": {
+          "tp": 489,
+          "tp_added": 1,
+          "tp_lost": 14
+        },
+        "otp_success": {
+          "fp": 45,
+          "fp_added": 4,
+          "fp_lost": 11
+        },
+        "otp_synthetic": {
+          "fp": 32,
+          "fp_added": 2,
+          "fp_lost": 37
+        },
+        "payment_synthetic": {
+          "fp": 26,
+          "fp_added": 2,
+          "fp_lost": 3
+        },
+        "shield_mishra": {
+          "tp": 12,
+          "tp_added": 0,
+          "tp_lost": 6,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 201,
+          "tp_added": 0,
+          "tp_lost": 74,
+          "fp": 30,
+          "fp_added": 0,
+          "fp_lost": 10
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 551,
+          "tp_added": 3,
+          "tp_lost": 74,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 523,
+          "tp_added": 0,
+          "tp_lost": 94,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 632,
+          "tp_added": 6,
+          "tp_lost": 59,
+          "fp": 5,
+          "fp_added": 0,
+          "fp_lost": 12
+        },
+        "emoji_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "star": {
+          "tp": 612,
+          "tp_added": 1,
+          "tp_lost": 46,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 31,
+          "tp_added": 1,
+          "tp_lost": 9
+        }
+      }
+    },
+    "auth_joint": {
+      "2718": {
+        "test": {
+          "tp": 666,
+          "tp_added": 0,
+          "tp_lost": 45,
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 5
+        },
+        "new": {
+          "tp": 1800,
+          "tp_added": 0,
+          "tp_lost": 907,
+          "fp": 147,
+          "fp_added": 2,
+          "fp_lost": 190
+        },
+        "reference": {
+          "tp": 619,
+          "tp_added": 0,
+          "tp_lost": 113,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "imc_English": {
+          "tp": 206,
+          "tp_added": 0,
+          "tp_lost": 132
+        },
+        "imc_French": {
+          "tp": 218,
+          "tp_added": 0,
+          "tp_lost": 145
+        },
+        "imc_German": {
+          "tp": 168,
+          "tp_added": 0,
+          "tp_lost": 130
+        },
+        "imc_Japanese": {
+          "tp": 26,
+          "tp_added": 0,
+          "tp_lost": 53
+        },
+        "imc_Korean": {
+          "tp": 6,
+          "tp_added": 0,
+          "tp_lost": 6
+        },
+        "imc_Spanish": {
+          "tp": 237,
+          "tp_added": 0,
+          "tp_lost": 164
+        },
+        "imc_other": {
+          "tp": 206,
+          "tp_added": 0,
+          "tp_lost": 169
+        },
+        "kr_synthetic": {
+          "tp": 19,
+          "tp_added": 0,
+          "tp_lost": 9,
+          "fp": 19,
+          "fp_added": 0,
+          "fp_lost": 13
+        },
+        "ncsu": {
+          "tp": 495,
+          "tp_added": 0,
+          "tp_lost": 12
+        },
+        "otp_success": {
+          "fp": 39,
+          "fp_added": 1,
+          "fp_lost": 43
+        },
+        "otp_synthetic": {
+          "fp": 27,
+          "fp_added": 1,
+          "fp_lost": 111
+        },
+        "payment_synthetic": {
+          "fp": 33,
+          "fp_added": 0,
+          "fp_lost": 7
+        },
+        "shield_mishra": {
+          "tp": 9,
+          "tp_added": 0,
+          "tp_lost": 7,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "smishx": {
+          "tp": 210,
+          "tp_added": 0,
+          "tp_lost": 80,
+          "fp": 28,
+          "fp_added": 0,
+          "fp_lost": 14
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "space": {
+          "tp": 605,
+          "tp_added": 0,
+          "tp_lost": 124,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 9
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot": {
+          "tp": 585,
+          "tp_added": 0,
+          "tp_lost": 116,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 665,
+          "tp_added": 0,
+          "tp_lost": 100,
+          "fp": 8,
+          "fp_added": 0,
+          "fp_lost": 18
+        },
+        "emoji_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 4
+        },
+        "star": {
+          "tp": 625,
+          "tp_added": 1,
+          "tp_lost": 111,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 33,
+          "tp_added": 1,
+          "tp_lost": 27
+        }
+      },
+      "3141": {
+        "test": {
+          "tp": 699,
+          "tp_added": 5,
+          "tp_lost": 0,
+          "fp": 3,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "new": {
+          "tp": 2910,
+          "tp_added": 67,
+          "tp_lost": 98,
+          "fp": 430,
+          "fp_added": 27,
+          "fp_lost": 62
+        },
+        "reference": {
+          "tp": 640,
+          "tp_added": 13,
+          "tp_lost": 56,
+          "fp": 2,
+          "fp_added": 1,
+          "fp_lost": 1
+        },
+        "imc_English": {
+          "tp": 407,
+          "tp_added": 16,
+          "tp_lost": 10
+        },
+        "imc_French": {
+          "tp": 370,
+          "tp_added": 5,
+          "tp_lost": 20
+        },
+        "imc_German": {
+          "tp": 400,
+          "tp_added": 25,
+          "tp_lost": 9
+        },
+        "imc_Japanese": {
+          "tp": 47,
+          "tp_added": 0,
+          "tp_lost": 21
+        },
+        "imc_Korean": {
+          "tp": 10,
+          "tp_added": 0,
+          "tp_lost": 0
+        },
+        "imc_Spanish": {
+          "tp": 423,
+          "tp_added": 4,
+          "tp_lost": 18
+        },
+        "imc_other": {
+          "tp": 414,
+          "tp_added": 15,
+          "tp_lost": 13
+        },
+        "kr_synthetic": {
+          "tp": 25,
+          "tp_added": 0,
+          "tp_lost": 2,
+          "fp": 28,
+          "fp_added": 1,
+          "fp_lost": 1
+        },
+        "ncsu": {
+          "tp": 503,
+          "tp_added": 2,
+          "tp_lost": 3
+        },
+        "otp_success": {
+          "fp": 82,
+          "fp_added": 5,
+          "fp_lost": 8
+        },
+        "otp_synthetic": {
+          "fp": 233,
+          "fp_added": 20,
+          "fp_lost": 49
+        },
+        "payment_synthetic": {
+          "fp": 40,
+          "fp_added": 0,
+          "fp_lost": 2
+        },
+        "shield_mishra": {
+          "tp": 18,
+          "tp_added": 0,
+          "tp_lost": 0,
+          "fp": 4,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 293,
+          "tp_added": 0,
+          "tp_lost": 2,
+          "fp": 43,
+          "fp_added": 1,
+          "fp_lost": 1
+        },
+        "ref_auth": {
+          "fp": 1,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 597,
+          "tp_added": 14,
+          "tp_lost": 39,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 4
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 553,
+          "tp_added": 19,
+          "tp_lost": 42,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 729,
+          "tp_added": 5,
+          "tp_lost": 40,
+          "fp": 22,
+          "fp_added": 0,
+          "fp_lost": 14
+        },
+        "emoji_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "star": {
+          "tp": 650,
+          "tp_added": 11,
+          "tp_lost": 47,
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 3
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 57,
+          "tp_added": 1,
+          "tp_lost": 7
+        }
+      },
+      "5772": {
+        "test": {
+          "tp": 695,
+          "tp_added": 11,
+          "tp_lost": 4,
+          "fp": 3,
+          "fp_added": 1,
+          "fp_lost": 0
+        },
+        "new": {
+          "tp": 1929,
+          "tp_added": 17,
+          "tp_lost": 506,
+          "fp": 228,
+          "fp_added": 34,
+          "fp_lost": 22
+        },
+        "reference": {
+          "tp": 659,
+          "tp_added": 14,
+          "tp_lost": 11,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "imc_English": {
+          "tp": 280,
+          "tp_added": 8,
+          "tp_lost": 57
+        },
+        "imc_French": {
+          "tp": 226,
+          "tp_added": 2,
+          "tp_lost": 92
+        },
+        "imc_German": {
+          "tp": 140,
+          "tp_added": 1,
+          "tp_lost": 99
+        },
+        "imc_Japanese": {
+          "tp": 36,
+          "tp_added": 0,
+          "tp_lost": 6
+        },
+        "imc_Korean": {
+          "tp": 10,
+          "tp_added": 1,
+          "tp_lost": 2
+        },
+        "imc_Spanish": {
+          "tp": 255,
+          "tp_added": 0,
+          "tp_lost": 98
+        },
+        "imc_other": {
+          "tp": 216,
+          "tp_added": 2,
+          "tp_lost": 93
+        },
+        "kr_synthetic": {
+          "tp": 20,
+          "tp_added": 0,
+          "tp_lost": 7,
+          "fp": 26,
+          "fp_added": 1,
+          "fp_lost": 3
+        },
+        "ncsu": {
+          "tp": 496,
+          "tp_added": 2,
+          "tp_lost": 8
+        },
+        "otp_success": {
+          "fp": 63,
+          "fp_added": 13,
+          "fp_lost": 2
+        },
+        "otp_synthetic": {
+          "fp": 73,
+          "fp_added": 16,
+          "fp_lost": 10
+        },
+        "payment_synthetic": {
+          "fp": 30,
+          "fp_added": 4,
+          "fp_lost": 1
+        },
+        "shield_mishra": {
+          "tp": 15,
+          "tp_added": 0,
+          "tp_lost": 3,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 1
+        },
+        "smishx": {
+          "tp": 235,
+          "tp_added": 1,
+          "tp_lost": 41,
+          "fp": 35,
+          "fp_added": 0,
+          "fp_lost": 5
+        },
+        "ref_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_bank": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_booking": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_delivery": {
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ref_payment": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space": {
+          "tp": 618,
+          "tp_added": 15,
+          "tp_lost": 19,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "space_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot": {
+          "tp": 600,
+          "tp_added": 9,
+          "tp_lost": 26,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "dot_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "emoji": {
+          "tp": 685,
+          "tp_added": 17,
+          "tp_lost": 17,
+          "fp": 15,
+          "fp_added": 1,
+          "fp_lost": 3
+        },
+        "emoji_auth": {
+          "fp": 2,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star": {
+          "tp": 659,
+          "tp_added": 16,
+          "tp_lost": 14,
+          "fp": 1,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "star_auth": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "ko_fixtures": {
+          "fp": 0,
+          "fp_added": 0,
+          "fp_lost": 0
+        },
+        "otp_phishing": {
+          "tp": 38,
+          "tp_added": 3,
+          "tp_lost": 4
+        }
+      }
+    }
+  }
+}
