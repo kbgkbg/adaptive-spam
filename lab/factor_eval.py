@@ -35,8 +35,10 @@ def check_alerts(tests):
         raise ValueError("Synthetic training alerts overlap a held-out family")
 
 
-def prepare():
-    raw, selection, _, val, cal, test, fresh, ref, ext = corpus()
+def prepare(cohort=None):
+    raw, selection, _, val, cal, test, fresh, ref, ext = (
+        corpus() if cohort is None else cohort
+    )
     previous = json.loads((ROOT / "reports/audit.json").read_text())
     if selection != previous["selection"] or raw != previous["raw"]:
         raise ValueError("Audit cohort changed")
