@@ -110,7 +110,20 @@ def distort(rows):
     return texts
 
 
-def fit_arm(arm, seed, changed, full, fold, y, val, cal, guard, row_weights=None):
+def fit_arm(
+    arm,
+    seed,
+    changed,
+    full,
+    fold,
+    y,
+    val,
+    cal,
+    guard,
+    row_weights=None,
+    *,
+    auxiliary=None,
+):
     file = RUNS / f"{arm}_{seed}.pt"
     print(arm, seed, changed, flush=True)
     torch.manual_seed(seed)
@@ -125,6 +138,7 @@ def fit_arm(arm, seed, changed, full, fold, y, val, cal, guard, row_weights=None
         cal,
         guard,
         row_weights=row_weights,
+        auxiliary=auxiliary,
     )
     ck = {
         "revision": REV,

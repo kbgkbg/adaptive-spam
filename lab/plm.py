@@ -132,7 +132,18 @@ class Matrix:
 
 
 def train_encoder(
-    seed, model, full, fold, y, val, cal, guard, soft=None, *, row_weights=None
+    seed,
+    model,
+    full,
+    fold,
+    y,
+    val,
+    cal,
+    guard,
+    soft=None,
+    *,
+    row_weights=None,
+    auxiliary=None,
 ):
     """Shared schedule, augmentation and validation for all encoder depths."""
     if row_weights is not None and (soft is not None or row_weights.shape != y.shape):
@@ -189,6 +200,8 @@ def train_encoder(
                 targets, alpha = soft
                 teacher = targets[views[ix].astype(np.int64), ix]
                 loss = objective(model_logits.float(), target, weight, teacher, alpha)
+            if auxiliary is not None and i % 8 == 0:
+                loss = loss + auxiliary(model)
             loss.backward()
             if i == 0 and not all(
                 p.grad is not None and p.grad.is_cuda for p in model.parameters()
