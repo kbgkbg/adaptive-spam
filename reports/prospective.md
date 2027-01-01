@@ -62,6 +62,7 @@ python -m lab.followup
 ```bash
 python -m lab.prospective smoke
 python -m lab.prospective prepare --history private/missed.json
+python -m lab.dated prepare
 python -m lab.prospective check
 ```
 
@@ -99,3 +100,20 @@ python -m lab.prospective finalize --history private/missed.json
 로컬 `private/prospective/`에만 관찰 자료와 결과를 남긴다. `results.md`는 요약표, `results.json`은 상세 집계다. 두 결과 파일에 원문과 행별 점수는 포함하지 않는다. `window.json`에는 정규화한 문구가 남으므로 외부에 공유하지 않는다.
 
 [모델 비교](../lab/followup.py) · [로컬 수집 및 평가](../lab/prospective.py) · [검증 코드](../tests/test_followup.py)
+
+## 날짜별 개인화 확장
+
+위의 고정 모델 평가를 먼저 완료한다. 이와 별개로 [날짜별 실험](../lab/dated.py)은 첫 등록 전 `lab.dated prepare`로 연구 코드와 기존 관찰 계획의 해시를 고정한다. 기존 87건, 체크포인트, 개인 어댑터와 관찰 파일은 변경하지 않는다. **실제 새 수신 기간은 미평가 상태다.** 공개 예시 6건에 임의의 날짜를 붙인 3일 모의 실행으로 코드 경로를 점검했다.
+
+- [동일 신고 비교](paired_adapt.md)의 CNN k-NN·분류기와 KoELECTRA 분류기·LoRA를 사용한다. 과거 신고 31건을 이용한 고정 방식, 동일한 양의 공개 스미싱으로 갱신한 대조군, 과거 신고로 시작해 다음 날부터 새 오류를 반영하는 방식을 비교한다.
+- 같은 날짜의 판정을 전부 기록한 후에만 확인된 정답을 갱신에 반영한다. 날짜 안에서 수신 시각을 추정하지 않는다. 기본 모델의 미탐과 정상 오탐만 새 피드백으로 삼는다. 기준 모델이 달라지면 피드백의 수도 달라질 수 있다.
+- k-NN은 이전 벡터와 당일 오류 벡터를 합친다. 분류기·LoRA는 기존 옵티마이저 상태에서 당일 오류와 공개 보조 자료로 4스텝 갱신한다. 이후 평가할 문자가 없는 마지막 날에는 학습하지 않는다. 보정에는 기존 공개 검증 자료만 쓴다.
+- 독립적인 평가 대상은 이후 수신 문구다. 같은 수신 기록에서 새 문구군 첫 사례, 기존과 비슷한 문구, 정상 알림 종류와 국제발신을 구분한다. 각 방법의 단독·결합별로 기본 대비 추가 탐지, 누락, 새 오탐과 검토 건수를 센다. `personal_vs_public`은 개인 신고의 효과, `daily_vs_personal`은 추가 갱신의 효과다. 표본이 없는 경우 분모 0과 비율 null을 남긴다.
+- 같은 사용자의 소규모 관찰이다. 인증에 새 오탐이 생기거나 전체 오탐·검토가 증가하면 채택을 보류한다. 기본 판정을 유지하는 결합과 단독의 손실을 별도로 확인한다. 기본 모델과 공개·개인 분류기 대조군에 대한 일관된 이득이 없으면 LoRA를 채택하지 않는다.
+
+아래 첫 명령은 공개 자료만 쓴다. 두 번째 명령은 고정 평가 종료 후에만 실행할 수 있으며 확인된 후속 문자를 학습에 사용한다. 실험은 GPU의 메모리에서 진행되고 개인 가중치를 덮어쓰지 않는다. 로컬 `private/prospective/dated-results.json`에만 집계를 저장한다.
+
+```bash
+python -m lab.dated smoke
+python -m lab.dated finalize --history private/missed.json
+```
