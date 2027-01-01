@@ -35,7 +35,7 @@ def check_alerts(tests):
         raise ValueError("Synthetic training alerts overlap a held-out family")
 
 
-def prepare(cohort=None):
+def prepare_inputs(cohort=None):
     raw, selection, _, val, cal, test, fresh, ref, ext = (
         corpus() if cohort is None else cohort
     )
@@ -68,6 +68,11 @@ def prepare(cohort=None):
         views[key] = torch.arange(len(texts), len(texts) + len(edits))
         texts.extend(e[key] for e in edits)
         changed[key] = sum(e[key] != e["clean"] for e in edits)
+    return previous, groups, y, views, texts, changed
+
+
+def prepare(cohort=None):
+    previous, groups, y, views, texts, changed = prepare_inputs(cohort)
     scores = Matrix(texts, tokenizer())
     return previous, groups, y, views, scores, changed
 

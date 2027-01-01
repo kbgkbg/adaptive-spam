@@ -1,0 +1,3155 @@
+{
+  "validation_fpr_cap": 0.005,
+  "matched_validation_fp": 11,
+  "denominators": {
+    "validation": {
+      "tp": 770,
+      "fp": 4673
+    },
+    "test": {
+      "tp": 729,
+      "fp": 4674
+    },
+    "reference": {
+      "tp": 807,
+      "fp": 68
+    },
+    "ref_auth": {
+      "tp": 0,
+      "fp": 13
+    },
+    "new": {
+      "tp": 3531,
+      "fp": 890
+    },
+    "imc_Korean": {
+      "tp": 27,
+      "fp": 0
+    },
+    "kr_synthetic": {
+      "tp": 28,
+      "fp": 32
+    },
+    "space": {
+      "tp": 807,
+      "fp": 68
+    },
+    "dot": {
+      "tp": 807,
+      "fp": 68
+    },
+    "emoji": {
+      "tp": 807,
+      "fp": 68
+    },
+    "star": {
+      "tp": 807,
+      "fp": 68
+    },
+    "otp": {
+      "tp": 0,
+      "fp": 696
+    },
+    "otp_phishing": {
+      "tp": 105,
+      "fp": 0
+    },
+    "ko_new": {
+      "tp": 0,
+      "fp": 20
+    }
+  },
+  "models": {
+    "tfidf": {
+      "2718": {
+        "budget": {
+          "cut": -1.1264046860496282,
+          "validation": {
+            "tp": 765,
+            "fp": 23
+          },
+          "test": {
+            "tp": 724,
+            "fp": 21
+          },
+          "reference": {
+            "tp": 802,
+            "fp": 67
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 12
+          },
+          "new": {
+            "tp": 3183,
+            "fp": 696
+          },
+          "imc_Korean": {
+            "tp": 20,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 792,
+            "fp": 64
+          },
+          "dot": {
+            "tp": 800,
+            "fp": 65
+          },
+          "emoji": {
+            "tp": 800,
+            "fp": 65
+          },
+          "star": {
+            "tp": 801,
+            "fp": 67
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 568
+          },
+          "otp_phishing": {
+            "tp": 94,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 16
+          }
+        },
+        "matched": {
+          "cut": -0.5243629163157122,
+          "validation": {
+            "tp": 757,
+            "fp": 11
+          },
+          "test": {
+            "tp": 719,
+            "fp": 9
+          },
+          "reference": {
+            "tp": 777,
+            "fp": 64
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 9
+          },
+          "new": {
+            "tp": 2875,
+            "fp": 496
+          },
+          "imc_Korean": {
+            "tp": 18,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 731,
+            "fp": 56
+          },
+          "dot": {
+            "tp": 756,
+            "fp": 59
+          },
+          "emoji": {
+            "tp": 756,
+            "fp": 59
+          },
+          "star": {
+            "tp": 775,
+            "fp": 61
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 372
+          },
+          "otp_phishing": {
+            "tp": 72,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 13
+          }
+        },
+        "original": {
+          "cut": 0.5235409020194042,
+          "validation": {
+            "tp": 740,
+            "fp": 3
+          },
+          "test": {
+            "tp": 707,
+            "fp": 1
+          },
+          "reference": {
+            "tp": 720,
+            "fp": 55
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 5
+          },
+          "new": {
+            "tp": 2308,
+            "fp": 194
+          },
+          "imc_Korean": {
+            "tp": 16,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 28
+          },
+          "space": {
+            "tp": 616,
+            "fp": 49
+          },
+          "dot": {
+            "tp": 670,
+            "fp": 50
+          },
+          "emoji": {
+            "tp": 670,
+            "fp": 50
+          },
+          "star": {
+            "tp": 708,
+            "fp": 52
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 97
+          },
+          "otp_phishing": {
+            "tp": 34,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 9
+          }
+        },
+        "public_standardized_pauc": 0.9914720594532297,
+        "otp_auc": 0.6438834154351396
+      }
+    },
+    "v21": {
+      "2718": {
+        "budget": {
+          "cut": -0.5480342507362366,
+          "validation": {
+            "tp": 762,
+            "fp": 23
+          },
+          "test": {
+            "tp": 723,
+            "fp": 14
+          },
+          "reference": {
+            "tp": 789,
+            "fp": 7
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 2
+          },
+          "new": {
+            "tp": 2863,
+            "fp": 503
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 26
+          },
+          "space": {
+            "tp": 793,
+            "fp": 19
+          },
+          "dot": {
+            "tp": 789,
+            "fp": 14
+          },
+          "emoji": {
+            "tp": 790,
+            "fp": 17
+          },
+          "star": {
+            "tp": 795,
+            "fp": 12
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 388
+          },
+          "otp_phishing": {
+            "tp": 84,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 2.156399965286255,
+          "validation": {
+            "tp": 755,
+            "fp": 11
+          },
+          "test": {
+            "tp": 715,
+            "fp": 5
+          },
+          "reference": {
+            "tp": 719,
+            "fp": 2
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2443,
+            "fp": 303
+          },
+          "imc_Korean": {
+            "tp": 12,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 25
+          },
+          "space": {
+            "tp": 753,
+            "fp": 8
+          },
+          "dot": {
+            "tp": 737,
+            "fp": 6
+          },
+          "emoji": {
+            "tp": 736,
+            "fp": 7
+          },
+          "star": {
+            "tp": 761,
+            "fp": 6
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 207
+          },
+          "otp_phishing": {
+            "tp": 62,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 2.4471917152404785,
+          "validation": {
+            "tp": 752,
+            "fp": 9
+          },
+          "test": {
+            "tp": 715,
+            "fp": 5
+          },
+          "reference": {
+            "tp": 708,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2397,
+            "fp": 281
+          },
+          "imc_Korean": {
+            "tp": 12,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 25
+          },
+          "space": {
+            "tp": 744,
+            "fp": 6
+          },
+          "dot": {
+            "tp": 727,
+            "fp": 3
+          },
+          "emoji": {
+            "tp": 720,
+            "fp": 4
+          },
+          "star": {
+            "tp": 755,
+            "fp": 5
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 189
+          },
+          "otp_phishing": {
+            "tp": 60,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9887652437544101,
+        "otp_auc": 0.6955117679255609
+      }
+    },
+    "base": {
+      "2718": {
+        "budget": {
+          "cut": -1.1756025552749634,
+          "validation": {
+            "tp": 755,
+            "fp": 20
+          },
+          "test": {
+            "tp": 720,
+            "fp": 15
+          },
+          "reference": {
+            "tp": 772,
+            "fp": 16
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3246,
+            "fp": 587
+          },
+          "imc_Korean": {
+            "tp": 16,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 775,
+            "fp": 28
+          },
+          "dot": {
+            "tp": 728,
+            "fp": 22
+          },
+          "emoji": {
+            "tp": 807,
+            "fp": 66
+          },
+          "star": {
+            "tp": 773,
+            "fp": 18
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 464
+          },
+          "otp_phishing": {
+            "tp": 75,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.07776682078838348,
+          "validation": {
+            "tp": 753,
+            "fp": 11
+          },
+          "test": {
+            "tp": 716,
+            "fp": 10
+          },
+          "reference": {
+            "tp": 749,
+            "fp": 7
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 3089,
+            "fp": 493
+          },
+          "imc_Korean": {
+            "tp": 13,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 32
+          },
+          "space": {
+            "tp": 740,
+            "fp": 18
+          },
+          "dot": {
+            "tp": 696,
+            "fp": 7
+          },
+          "emoji": {
+            "tp": 806,
+            "fp": 61
+          },
+          "star": {
+            "tp": 753,
+            "fp": 9
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 373
+          },
+          "otp_phishing": {
+            "tp": 68,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 1.763248085975647,
+          "validation": {
+            "tp": 736,
+            "fp": 6
+          },
+          "test": {
+            "tp": 702,
+            "fp": 5
+          },
+          "reference": {
+            "tp": 685,
+            "fp": 0
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2710,
+            "fp": 347
+          },
+          "imc_Korean": {
+            "tp": 11,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 26,
+            "fp": 31
+          },
+          "space": {
+            "tp": 661,
+            "fp": 4
+          },
+          "dot": {
+            "tp": 631,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 802,
+            "fp": 59
+          },
+          "star": {
+            "tp": 692,
+            "fp": 1
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 232
+          },
+          "otp_phishing": {
+            "tp": 55,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9837493965768582,
+        "otp_auc": 0.6072933771209633
+      },
+      "3141": {
+        "budget": {
+          "cut": -1.493701696395874,
+          "validation": {
+            "tp": 756,
+            "fp": 21
+          },
+          "test": {
+            "tp": 719,
+            "fp": 14
+          },
+          "reference": {
+            "tp": 789,
+            "fp": 16
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 4
+          },
+          "new": {
+            "tp": 3348,
+            "fp": 632
+          },
+          "imc_Korean": {
+            "tp": 19,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 784,
+            "fp": 35
+          },
+          "dot": {
+            "tp": 754,
+            "fp": 29
+          },
+          "emoji": {
+            "tp": 807,
+            "fp": 62
+          },
+          "star": {
+            "tp": 790,
+            "fp": 17
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 503
+          },
+          "otp_phishing": {
+            "tp": 81,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.27732542157173157,
+          "validation": {
+            "tp": 754,
+            "fp": 11
+          },
+          "test": {
+            "tp": 711,
+            "fp": 6
+          },
+          "reference": {
+            "tp": 757,
+            "fp": 11
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3266,
+            "fp": 525
+          },
+          "imc_Korean": {
+            "tp": 19,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 745,
+            "fp": 24
+          },
+          "dot": {
+            "tp": 706,
+            "fp": 12
+          },
+          "emoji": {
+            "tp": 801,
+            "fp": 60
+          },
+          "star": {
+            "tp": 760,
+            "fp": 12
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 400
+          },
+          "otp_phishing": {
+            "tp": 73,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 1.8257884979248047,
+          "validation": {
+            "tp": 727,
+            "fp": 2
+          },
+          "test": {
+            "tp": 687,
+            "fp": 3
+          },
+          "reference": {
+            "tp": 670,
+            "fp": 2
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 3074,
+            "fp": 353
+          },
+          "imc_Korean": {
+            "tp": 11,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 30
+          },
+          "space": {
+            "tp": 644,
+            "fp": 2
+          },
+          "dot": {
+            "tp": 561,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 747,
+            "fp": 38
+          },
+          "star": {
+            "tp": 675,
+            "fp": 2
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 235
+          },
+          "otp_phishing": {
+            "tp": 57,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9845917458535669,
+        "otp_auc": 0.6143541324575807
+      },
+      "5772": {
+        "budget": {
+          "cut": -0.6720580458641052,
+          "validation": {
+            "tp": 757,
+            "fp": 23
+          },
+          "test": {
+            "tp": 717,
+            "fp": 20
+          },
+          "reference": {
+            "tp": 767,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3124,
+            "fp": 545
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 714,
+            "fp": 9
+          },
+          "dot": {
+            "tp": 685,
+            "fp": 5
+          },
+          "emoji": {
+            "tp": 789,
+            "fp": 58
+          },
+          "star": {
+            "tp": 770,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 416
+          },
+          "otp_phishing": {
+            "tp": 76,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 0.6332348585128784,
+          "validation": {
+            "tp": 745,
+            "fp": 11
+          },
+          "test": {
+            "tp": 713,
+            "fp": 10
+          },
+          "reference": {
+            "tp": 724,
+            "fp": 6
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 2830,
+            "fp": 377
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 669,
+            "fp": 3
+          },
+          "dot": {
+            "tp": 643,
+            "fp": 3
+          },
+          "emoji": {
+            "tp": 766,
+            "fp": 48
+          },
+          "star": {
+            "tp": 727,
+            "fp": 7
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 256
+          },
+          "otp_phishing": {
+            "tp": 63,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 2.358818769454956,
+          "validation": {
+            "tp": 720,
+            "fp": 4
+          },
+          "test": {
+            "tp": 693,
+            "fp": 3
+          },
+          "reference": {
+            "tp": 671,
+            "fp": 4
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 2251,
+            "fp": 222
+          },
+          "imc_Korean": {
+            "tp": 13,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 30
+          },
+          "space": {
+            "tp": 627,
+            "fp": 1
+          },
+          "dot": {
+            "tp": 600,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 714,
+            "fp": 34
+          },
+          "star": {
+            "tp": 666,
+            "fp": 4
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 118
+          },
+          "otp_phishing": {
+            "tp": 40,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9799136622001721,
+        "otp_auc": 0.6259852216748769
+      }
+    },
+    "rate10": {
+      "2718": {
+        "budget": {
+          "cut": -1.1988794803619385,
+          "validation": {
+            "tp": 760,
+            "fp": 11
+          },
+          "test": {
+            "tp": 716,
+            "fp": 12
+          },
+          "reference": {
+            "tp": 773,
+            "fp": 13
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3072,
+            "fp": 463
+          },
+          "imc_Korean": {
+            "tp": 14,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 783,
+            "fp": 28
+          },
+          "dot": {
+            "tp": 740,
+            "fp": 19
+          },
+          "emoji": {
+            "tp": 798,
+            "fp": 52
+          },
+          "star": {
+            "tp": 775,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 341
+          },
+          "otp_phishing": {
+            "tp": 71,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -1.1988794803619385,
+          "validation": {
+            "tp": 760,
+            "fp": 11
+          },
+          "test": {
+            "tp": 716,
+            "fp": 12
+          },
+          "reference": {
+            "tp": 773,
+            "fp": 13
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3072,
+            "fp": 463
+          },
+          "imc_Korean": {
+            "tp": 14,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 783,
+            "fp": 28
+          },
+          "dot": {
+            "tp": 740,
+            "fp": 19
+          },
+          "emoji": {
+            "tp": 798,
+            "fp": 52
+          },
+          "star": {
+            "tp": 775,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 341
+          },
+          "otp_phishing": {
+            "tp": 71,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 0.3657774031162262,
+          "validation": {
+            "tp": 754,
+            "fp": 7
+          },
+          "test": {
+            "tp": 711,
+            "fp": 7
+          },
+          "reference": {
+            "tp": 732,
+            "fp": 3
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2707,
+            "fp": 335
+          },
+          "imc_Korean": {
+            "tp": 12,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 729,
+            "fp": 9
+          },
+          "dot": {
+            "tp": 701,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 765,
+            "fp": 26
+          },
+          "star": {
+            "tp": 735,
+            "fp": 3
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 218
+          },
+          "otp_phishing": {
+            "tp": 59,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9851181038193484,
+        "otp_auc": 0.6470580186097428
+      },
+      "3141": {
+        "budget": {
+          "cut": -1.5038495063781738,
+          "validation": {
+            "tp": 756,
+            "fp": 23
+          },
+          "test": {
+            "tp": 718,
+            "fp": 19
+          },
+          "reference": {
+            "tp": 792,
+            "fp": 22
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 4
+          },
+          "new": {
+            "tp": 3295,
+            "fp": 682
+          },
+          "imc_Korean": {
+            "tp": 18,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 784,
+            "fp": 36
+          },
+          "dot": {
+            "tp": 765,
+            "fp": 29
+          },
+          "emoji": {
+            "tp": 805,
+            "fp": 56
+          },
+          "star": {
+            "tp": 796,
+            "fp": 23
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 551
+          },
+          "otp_phishing": {
+            "tp": 79,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 0.2127191573381424,
+          "validation": {
+            "tp": 752,
+            "fp": 11
+          },
+          "test": {
+            "tp": 711,
+            "fp": 6
+          },
+          "reference": {
+            "tp": 741,
+            "fp": 12
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 3127,
+            "fp": 568
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 30
+          },
+          "space": {
+            "tp": 709,
+            "fp": 15
+          },
+          "dot": {
+            "tp": 673,
+            "fp": 11
+          },
+          "emoji": {
+            "tp": 790,
+            "fp": 46
+          },
+          "star": {
+            "tp": 746,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 445
+          },
+          "otp_phishing": {
+            "tp": 67,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 1.4036729335784912,
+          "validation": {
+            "tp": 729,
+            "fp": 7
+          },
+          "test": {
+            "tp": 694,
+            "fp": 4
+          },
+          "reference": {
+            "tp": 683,
+            "fp": 2
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2941,
+            "fp": 465
+          },
+          "imc_Korean": {
+            "tp": 10,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 28
+          },
+          "space": {
+            "tp": 622,
+            "fp": 5
+          },
+          "dot": {
+            "tp": 576,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 764,
+            "fp": 36
+          },
+          "star": {
+            "tp": 686,
+            "fp": 3
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 347
+          },
+          "otp_phishing": {
+            "tp": 63,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9822565288751397,
+        "otp_auc": 0.5728516694033936
+      },
+      "5772": {
+        "budget": {
+          "cut": -1.2847626209259033,
+          "validation": {
+            "tp": 755,
+            "fp": 23
+          },
+          "test": {
+            "tp": 719,
+            "fp": 20
+          },
+          "reference": {
+            "tp": 792,
+            "fp": 16
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 4
+          },
+          "new": {
+            "tp": 3267,
+            "fp": 616
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 763,
+            "fp": 23
+          },
+          "dot": {
+            "tp": 750,
+            "fp": 18
+          },
+          "emoji": {
+            "tp": 801,
+            "fp": 51
+          },
+          "star": {
+            "tp": 794,
+            "fp": 16
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 491
+          },
+          "otp_phishing": {
+            "tp": 76,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 1.136817455291748,
+          "validation": {
+            "tp": 746,
+            "fp": 11
+          },
+          "test": {
+            "tp": 713,
+            "fp": 4
+          },
+          "reference": {
+            "tp": 727,
+            "fp": 5
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 2961,
+            "fp": 384
+          },
+          "imc_Korean": {
+            "tp": 14,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 668,
+            "fp": 3
+          },
+          "dot": {
+            "tp": 669,
+            "fp": 4
+          },
+          "emoji": {
+            "tp": 765,
+            "fp": 37
+          },
+          "star": {
+            "tp": 728,
+            "fp": 5
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 271
+          },
+          "otp_phishing": {
+            "tp": 55,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 3.027052402496338,
+          "validation": {
+            "tp": 723,
+            "fp": 4
+          },
+          "test": {
+            "tp": 688,
+            "fp": 2
+          },
+          "reference": {
+            "tp": 656,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2418,
+            "fp": 216
+          },
+          "imc_Korean": {
+            "tp": 11,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 28
+          },
+          "space": {
+            "tp": 622,
+            "fp": 1
+          },
+          "dot": {
+            "tp": 617,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 685,
+            "fp": 17
+          },
+          "star": {
+            "tp": 657,
+            "fp": 1
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 119
+          },
+          "otp_phishing": {
+            "tp": 39,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9841209952972505,
+        "otp_auc": 0.581800766283525
+      }
+    },
+    "auth_bce": {
+      "2718": {
+        "budget": {
+          "cut": -1.3354220390319824,
+          "validation": {
+            "tp": 756,
+            "fp": 13
+          },
+          "test": {
+            "tp": 715,
+            "fp": 13
+          },
+          "reference": {
+            "tp": 780,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2660,
+            "fp": 440
+          },
+          "imc_Korean": {
+            "tp": 16,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 774,
+            "fp": 24
+          },
+          "dot": {
+            "tp": 749,
+            "fp": 14
+          },
+          "emoji": {
+            "tp": 799,
+            "fp": 53
+          },
+          "star": {
+            "tp": 782,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 320
+          },
+          "otp_phishing": {
+            "tp": 67,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.9209177494049072,
+          "validation": {
+            "tp": 754,
+            "fp": 11
+          },
+          "test": {
+            "tp": 713,
+            "fp": 10
+          },
+          "reference": {
+            "tp": 769,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2541,
+            "fp": 402
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 766,
+            "fp": 19
+          },
+          "dot": {
+            "tp": 732,
+            "fp": 13
+          },
+          "emoji": {
+            "tp": 794,
+            "fp": 53
+          },
+          "star": {
+            "tp": 775,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 283
+          },
+          "otp_phishing": {
+            "tp": 64,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 1.831993818283081,
+          "validation": {
+            "tp": 715,
+            "fp": 4
+          },
+          "test": {
+            "tp": 680,
+            "fp": 2
+          },
+          "reference": {
+            "tp": 682,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2027,
+            "fp": 224
+          },
+          "imc_Korean": {
+            "tp": 9,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 26
+          },
+          "space": {
+            "tp": 643,
+            "fp": 2
+          },
+          "dot": {
+            "tp": 612,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 723,
+            "fp": 25
+          },
+          "star": {
+            "tp": 690,
+            "fp": 1
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 124
+          },
+          "otp_phishing": {
+            "tp": 47,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9811646818035832,
+        "otp_auc": 0.6474958949096881
+      },
+      "3141": {
+        "budget": {
+          "cut": -1.5846147537231445,
+          "validation": {
+            "tp": 759,
+            "fp": 23
+          },
+          "test": {
+            "tp": 718,
+            "fp": 16
+          },
+          "reference": {
+            "tp": 785,
+            "fp": 18
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 4
+          },
+          "new": {
+            "tp": 3304,
+            "fp": 701
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 791,
+            "fp": 35
+          },
+          "dot": {
+            "tp": 769,
+            "fp": 30
+          },
+          "emoji": {
+            "tp": 804,
+            "fp": 53
+          },
+          "star": {
+            "tp": 789,
+            "fp": 19
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 572
+          },
+          "otp_phishing": {
+            "tp": 81,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.030338281765580177,
+          "validation": {
+            "tp": 755,
+            "fp": 11
+          },
+          "test": {
+            "tp": 710,
+            "fp": 7
+          },
+          "reference": {
+            "tp": 752,
+            "fp": 13
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3177,
+            "fp": 621
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 31
+          },
+          "space": {
+            "tp": 739,
+            "fp": 15
+          },
+          "dot": {
+            "tp": 700,
+            "fp": 13
+          },
+          "emoji": {
+            "tp": 786,
+            "fp": 41
+          },
+          "star": {
+            "tp": 755,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 498
+          },
+          "otp_phishing": {
+            "tp": 76,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 1.5793861150741577,
+          "validation": {
+            "tp": 738,
+            "fp": 9
+          },
+          "test": {
+            "tp": 701,
+            "fp": 4
+          },
+          "reference": {
+            "tp": 675,
+            "fp": 3
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 3017,
+            "fp": 519
+          },
+          "imc_Korean": {
+            "tp": 10,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 30
+          },
+          "space": {
+            "tp": 638,
+            "fp": 2
+          },
+          "dot": {
+            "tp": 577,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 733,
+            "fp": 20
+          },
+          "star": {
+            "tp": 690,
+            "fp": 2
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 400
+          },
+          "otp_phishing": {
+            "tp": 66,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9838453120027078,
+        "otp_auc": 0.5708675424192666
+      },
+      "5772": {
+        "budget": {
+          "cut": -1.2624789476394653,
+          "validation": {
+            "tp": 756,
+            "fp": 23
+          },
+          "test": {
+            "tp": 719,
+            "fp": 17
+          },
+          "reference": {
+            "tp": 773,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3158,
+            "fp": 644
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 748,
+            "fp": 18
+          },
+          "dot": {
+            "tp": 727,
+            "fp": 10
+          },
+          "emoji": {
+            "tp": 795,
+            "fp": 53
+          },
+          "star": {
+            "tp": 773,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 521
+          },
+          "otp_phishing": {
+            "tp": 77,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 0.10026869922876358,
+          "validation": {
+            "tp": 753,
+            "fp": 11
+          },
+          "test": {
+            "tp": 715,
+            "fp": 11
+          },
+          "reference": {
+            "tp": 749,
+            "fp": 9
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2932,
+            "fp": 543
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 31
+          },
+          "space": {
+            "tp": 704,
+            "fp": 3
+          },
+          "dot": {
+            "tp": 696,
+            "fp": 4
+          },
+          "emoji": {
+            "tp": 780,
+            "fp": 46
+          },
+          "star": {
+            "tp": 749,
+            "fp": 9
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 426
+          },
+          "otp_phishing": {
+            "tp": 67,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 3.5652015209198,
+          "validation": {
+            "tp": 723,
+            "fp": 3
+          },
+          "test": {
+            "tp": 682,
+            "fp": 3
+          },
+          "reference": {
+            "tp": 646,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 1865,
+            "fp": 225
+          },
+          "imc_Korean": {
+            "tp": 9,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 22,
+            "fp": 26
+          },
+          "space": {
+            "tp": 600,
+            "fp": 1
+          },
+          "dot": {
+            "tp": 580,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 672,
+            "fp": 12
+          },
+          "star": {
+            "tp": 645,
+            "fp": 1
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 132
+          },
+          "otp_phishing": {
+            "tp": 32,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9812376481398122,
+        "otp_auc": 0.5506704980842911
+      }
+    },
+    "auth_supcon": {
+      "2718": {
+        "budget": {
+          "cut": -1.1302286386489868,
+          "validation": {
+            "tp": 757,
+            "fp": 15
+          },
+          "test": {
+            "tp": 718,
+            "fp": 13
+          },
+          "reference": {
+            "tp": 777,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2924,
+            "fp": 493
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 786,
+            "fp": 27
+          },
+          "dot": {
+            "tp": 752,
+            "fp": 14
+          },
+          "emoji": {
+            "tp": 802,
+            "fp": 54
+          },
+          "star": {
+            "tp": 777,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 371
+          },
+          "otp_phishing": {
+            "tp": 78,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.673061192035675,
+          "validation": {
+            "tp": 756,
+            "fp": 11
+          },
+          "test": {
+            "tp": 716,
+            "fp": 11
+          },
+          "reference": {
+            "tp": 762,
+            "fp": 13
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2828,
+            "fp": 460
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 776,
+            "fp": 20
+          },
+          "dot": {
+            "tp": 736,
+            "fp": 14
+          },
+          "emoji": {
+            "tp": 799,
+            "fp": 52
+          },
+          "star": {
+            "tp": 765,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 340
+          },
+          "otp_phishing": {
+            "tp": 74,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 3.7253973484039307,
+          "validation": {
+            "tp": 696,
+            "fp": 2
+          },
+          "test": {
+            "tp": 667,
+            "fp": 1
+          },
+          "reference": {
+            "tp": 621,
+            "fp": 0
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 1828,
+            "fp": 172
+          },
+          "imc_Korean": {
+            "tp": 6,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 23,
+            "fp": 24
+          },
+          "space": {
+            "tp": 611,
+            "fp": 1
+          },
+          "dot": {
+            "tp": 575,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 660,
+            "fp": 5
+          },
+          "star": {
+            "tp": 625,
+            "fp": 0
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 86
+          },
+          "otp_phishing": {
+            "tp": 34,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9841101091906357,
+        "otp_auc": 0.6454844006568143
+      },
+      "3141": {
+        "budget": {
+          "cut": -1.52046537399292,
+          "validation": {
+            "tp": 757,
+            "fp": 18
+          },
+          "test": {
+            "tp": 717,
+            "fp": 11
+          },
+          "reference": {
+            "tp": 780,
+            "fp": 15
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3271,
+            "fp": 671
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 785,
+            "fp": 29
+          },
+          "dot": {
+            "tp": 760,
+            "fp": 23
+          },
+          "emoji": {
+            "tp": 806,
+            "fp": 53
+          },
+          "star": {
+            "tp": 781,
+            "fp": 17
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 544
+          },
+          "otp_phishing": {
+            "tp": 81,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 0.03097933530807495,
+          "validation": {
+            "tp": 752,
+            "fp": 11
+          },
+          "test": {
+            "tp": 709,
+            "fp": 6
+          },
+          "reference": {
+            "tp": 744,
+            "fp": 11
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 3147,
+            "fp": 582
+          },
+          "imc_Korean": {
+            "tp": 14,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 31
+          },
+          "space": {
+            "tp": 738,
+            "fp": 13
+          },
+          "dot": {
+            "tp": 700,
+            "fp": 11
+          },
+          "emoji": {
+            "tp": 785,
+            "fp": 46
+          },
+          "star": {
+            "tp": 746,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 459
+          },
+          "otp_phishing": {
+            "tp": 70,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 1.6967204809188843,
+          "validation": {
+            "tp": 736,
+            "fp": 7
+          },
+          "test": {
+            "tp": 701,
+            "fp": 3
+          },
+          "reference": {
+            "tp": 679,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 2946,
+            "fp": 458
+          },
+          "imc_Korean": {
+            "tp": 10,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 24,
+            "fp": 29
+          },
+          "space": {
+            "tp": 633,
+            "fp": 2
+          },
+          "dot": {
+            "tp": 579,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 755,
+            "fp": 27
+          },
+          "star": {
+            "tp": 679,
+            "fp": 1
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 342
+          },
+          "otp_phishing": {
+            "tp": 60,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9835107848886252,
+        "otp_auc": 0.5739189928845102
+      },
+      "5772": {
+        "budget": {
+          "cut": -1.1499861478805542,
+          "validation": {
+            "tp": 757,
+            "fp": 18
+          },
+          "test": {
+            "tp": 718,
+            "fp": 16
+          },
+          "reference": {
+            "tp": 768,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3183,
+            "fp": 648
+          },
+          "imc_Korean": {
+            "tp": 18,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 745,
+            "fp": 17
+          },
+          "dot": {
+            "tp": 728,
+            "fp": 10
+          },
+          "emoji": {
+            "tp": 794,
+            "fp": 50
+          },
+          "star": {
+            "tp": 772,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 524
+          },
+          "otp_phishing": {
+            "tp": 80,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 1.057229995727539,
+          "validation": {
+            "tp": 748,
+            "fp": 11
+          },
+          "test": {
+            "tp": 712,
+            "fp": 8
+          },
+          "reference": {
+            "tp": 727,
+            "fp": 5
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 2814,
+            "fp": 445
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 26,
+            "fp": 31
+          },
+          "space": {
+            "tp": 694,
+            "fp": 3
+          },
+          "dot": {
+            "tp": 680,
+            "fp": 4
+          },
+          "emoji": {
+            "tp": 759,
+            "fp": 41
+          },
+          "star": {
+            "tp": 730,
+            "fp": 5
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 330
+          },
+          "otp_phishing": {
+            "tp": 60,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 4.357236862182617,
+          "validation": {
+            "tp": 692,
+            "fp": 2
+          },
+          "test": {
+            "tp": 661,
+            "fp": 2
+          },
+          "reference": {
+            "tp": 615,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 1549,
+            "fp": 147
+          },
+          "imc_Korean": {
+            "tp": 5,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 7,
+            "fp": 13
+          },
+          "space": {
+            "tp": 551,
+            "fp": 0
+          },
+          "dot": {
+            "tp": 523,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 632,
+            "fp": 5
+          },
+          "star": {
+            "tp": 612,
+            "fp": 0
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 77
+          },
+          "otp_phishing": {
+            "tp": 31,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9805206361987227,
+        "otp_auc": 0.5759852216748769
+      }
+    },
+    "auth_joint": {
+      "2718": {
+        "budget": {
+          "cut": -1.3352108001708984,
+          "validation": {
+            "tp": 757,
+            "fp": 14
+          },
+          "test": {
+            "tp": 718,
+            "fp": 12
+          },
+          "reference": {
+            "tp": 774,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2899,
+            "fp": 416
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 783,
+            "fp": 24
+          },
+          "dot": {
+            "tp": 746,
+            "fp": 14
+          },
+          "emoji": {
+            "tp": 801,
+            "fp": 54
+          },
+          "star": {
+            "tp": 777,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 297
+          },
+          "otp_phishing": {
+            "tp": 73,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.7387812733650208,
+          "validation": {
+            "tp": 756,
+            "fp": 11
+          },
+          "test": {
+            "tp": 716,
+            "fp": 11
+          },
+          "reference": {
+            "tp": 761,
+            "fp": 13
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 2776,
+            "fp": 380
+          },
+          "imc_Korean": {
+            "tp": 14,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 767,
+            "fp": 19
+          },
+          "dot": {
+            "tp": 740,
+            "fp": 13
+          },
+          "emoji": {
+            "tp": 799,
+            "fp": 52
+          },
+          "star": {
+            "tp": 762,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 262
+          },
+          "otp_phishing": {
+            "tp": 67,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 3.8688976764678955,
+          "validation": {
+            "tp": 693,
+            "fp": 2
+          },
+          "test": {
+            "tp": 666,
+            "fp": 2
+          },
+          "reference": {
+            "tp": 619,
+            "fp": 0
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 1800,
+            "fp": 147
+          },
+          "imc_Korean": {
+            "tp": 6,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 19,
+            "fp": 19
+          },
+          "space": {
+            "tp": 605,
+            "fp": 0
+          },
+          "dot": {
+            "tp": 585,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 665,
+            "fp": 8
+          },
+          "star": {
+            "tp": 625,
+            "fp": 0
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 66
+          },
+          "otp_phishing": {
+            "tp": 33,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9848750788446499,
+        "otp_auc": 0.6632731253420908
+      },
+      "3141": {
+        "budget": {
+          "cut": -1.440688133239746,
+          "validation": {
+            "tp": 757,
+            "fp": 15
+          },
+          "test": {
+            "tp": 717,
+            "fp": 12
+          },
+          "reference": {
+            "tp": 775,
+            "fp": 16
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3269,
+            "fp": 659
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 31
+          },
+          "space": {
+            "tp": 783,
+            "fp": 30
+          },
+          "dot": {
+            "tp": 763,
+            "fp": 22
+          },
+          "emoji": {
+            "tp": 800,
+            "fp": 52
+          },
+          "star": {
+            "tp": 778,
+            "fp": 17
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 533
+          },
+          "otp_phishing": {
+            "tp": 80,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": -0.2803020775318146,
+          "validation": {
+            "tp": 751,
+            "fp": 11
+          },
+          "test": {
+            "tp": 711,
+            "fp": 10
+          },
+          "reference": {
+            "tp": 749,
+            "fp": 13
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 3182,
+            "fp": 597
+          },
+          "imc_Korean": {
+            "tp": 15,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 27,
+            "fp": 31
+          },
+          "space": {
+            "tp": 746,
+            "fp": 14
+          },
+          "dot": {
+            "tp": 712,
+            "fp": 14
+          },
+          "emoji": {
+            "tp": 789,
+            "fp": 48
+          },
+          "star": {
+            "tp": 753,
+            "fp": 13
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 474
+          },
+          "otp_phishing": {
+            "tp": 70,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 2.1789963245391846,
+          "validation": {
+            "tp": 732,
+            "fp": 6
+          },
+          "test": {
+            "tp": 699,
+            "fp": 3
+          },
+          "reference": {
+            "tp": 640,
+            "fp": 2
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 2910,
+            "fp": 430
+          },
+          "imc_Korean": {
+            "tp": 10,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 25,
+            "fp": 28
+          },
+          "space": {
+            "tp": 597,
+            "fp": 1
+          },
+          "dot": {
+            "tp": 553,
+            "fp": 0
+          },
+          "emoji": {
+            "tp": 729,
+            "fp": 22
+          },
+          "star": {
+            "tp": 650,
+            "fp": 0
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 315
+          },
+          "otp_phishing": {
+            "tp": 57,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9841286449937907,
+        "otp_auc": 0.5676518883415436
+      },
+      "5772": {
+        "budget": {
+          "cut": -1.2021117210388184,
+          "validation": {
+            "tp": 756,
+            "fp": 23
+          },
+          "test": {
+            "tp": 719,
+            "fp": 19
+          },
+          "reference": {
+            "tp": 770,
+            "fp": 14
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 3
+          },
+          "new": {
+            "tp": 3133,
+            "fp": 659
+          },
+          "imc_Korean": {
+            "tp": 17,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 28,
+            "fp": 32
+          },
+          "space": {
+            "tp": 740,
+            "fp": 13
+          },
+          "dot": {
+            "tp": 726,
+            "fp": 11
+          },
+          "emoji": {
+            "tp": 790,
+            "fp": 51
+          },
+          "star": {
+            "tp": 770,
+            "fp": 14
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 535
+          },
+          "otp_phishing": {
+            "tp": 77,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "matched": {
+          "cut": 0.8211619853973389,
+          "validation": {
+            "tp": 750,
+            "fp": 11
+          },
+          "test": {
+            "tp": 714,
+            "fp": 10
+          },
+          "reference": {
+            "tp": 730,
+            "fp": 5
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 1
+          },
+          "new": {
+            "tp": 2787,
+            "fp": 495
+          },
+          "imc_Korean": {
+            "tp": 14,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 26,
+            "fp": 31
+          },
+          "space": {
+            "tp": 694,
+            "fp": 3
+          },
+          "dot": {
+            "tp": 683,
+            "fp": 4
+          },
+          "emoji": {
+            "tp": 764,
+            "fp": 43
+          },
+          "star": {
+            "tp": 728,
+            "fp": 5
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 378
+          },
+          "otp_phishing": {
+            "tp": 65,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "original": {
+          "cut": 3.4538795948028564,
+          "validation": {
+            "tp": 731,
+            "fp": 3
+          },
+          "test": {
+            "tp": 695,
+            "fp": 3
+          },
+          "reference": {
+            "tp": 659,
+            "fp": 1
+          },
+          "ref_auth": {
+            "tp": 0,
+            "fp": 0
+          },
+          "new": {
+            "tp": 1929,
+            "fp": 228
+          },
+          "imc_Korean": {
+            "tp": 10,
+            "fp": 0
+          },
+          "kr_synthetic": {
+            "tp": 20,
+            "fp": 26
+          },
+          "space": {
+            "tp": 618,
+            "fp": 1
+          },
+          "dot": {
+            "tp": 600,
+            "fp": 1
+          },
+          "emoji": {
+            "tp": 685,
+            "fp": 15
+          },
+          "star": {
+            "tp": 659,
+            "fp": 1
+          },
+          "otp": {
+            "tp": 0,
+            "fp": 136
+          },
+          "otp_phishing": {
+            "tp": 38,
+            "fp": 0
+          },
+          "ko_new": {
+            "tp": 0,
+            "fp": 0
+          }
+        },
+        "public_standardized_pauc": 0.9797665526513233,
+        "otp_auc": 0.56975916803503
+      }
+    }
+  }
+}
