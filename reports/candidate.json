@@ -1,0 +1,53 @@
+{
+  "checkpoint": "v2.1",
+  "cut": 2.4471917152404785,
+  "parameters": 198993,
+  "artifacts": {
+    "cnn_v21.pt": {
+      "bytes": 806844,
+      "sha256": "99004ba10c7346e87541928bf36f15764094c81eb0eaca91a123ba39fef7d0aa"
+    },
+    "v21.onnx": {
+      "bytes": 800027,
+      "sha256": "2942662d9ce3a1224331210923a086f545da3bca2f6810c23bb8e023b7cae90a"
+    }
+  },
+  "groups": {
+    "public_test": {
+      "n": 5403,
+      "views": 5403,
+      "decision_changes": 0,
+      "max_logit_error": 6.67572021484375e-06,
+      "max_feature_error": 4.5299530029296875e-06,
+      "median_ms": 0.453278,
+      "p95_ms": 0.48738319999999996
+    },
+    "reference": {
+      "n": 875,
+      "views": 918,
+      "decision_changes": 0,
+      "max_logit_error": 4.291534423828125e-06,
+      "max_feature_error": 3.5762786865234375e-06,
+      "median_ms": 0.461938,
+      "p95_ms": 0.628042899999999
+    },
+    "transactions": {
+      "n": 51,
+      "views": 51,
+      "decision_changes": 0,
+      "max_logit_error": 2.5033950805664062e-06,
+      "max_feature_error": 2.384185791015625e-06,
+      "median_ms": 0.459309,
+      "p95_ms": 0.499339
+    },
+    "ko_auth": {
+      "n": 20,
+      "views": 20,
+      "decision_changes": 0,
+      "max_logit_error": 2.86102294921875e-06,
+      "max_feature_error": 1.7881393432617188e-06,
+      "median_ms": 0.4560155,
+      "p95_ms": 0.46537655
+    }
+  }
+}
