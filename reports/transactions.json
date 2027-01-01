@@ -1,0 +1,64 @@
+{
+  "candidates": {
+    "go_payment": 8,
+    "ts_bank": 4,
+    "billing": 5,
+    "delivery": 19,
+    "payment": 33,
+    "bank": 16,
+    "account": 23,
+    "code": 4
+  },
+  "screened": {
+    "go_payment": 8,
+    "ts_bank": 4,
+    "billing": 3,
+    "delivery": 4,
+    "payment": 8,
+    "bank": 9,
+    "account": 13,
+    "code": 2
+  },
+  "false_positives": {
+    "v21": {
+      "go_payment": 0,
+      "ts_bank": 0,
+      "billing": 1,
+      "delivery": 3,
+      "payment": 2,
+      "bank": 0,
+      "account": 2,
+      "code": 0
+    },
+    "2718": {
+      "go_payment": 0,
+      "ts_bank": 0,
+      "billing": 0,
+      "delivery": 3,
+      "payment": 2,
+      "bank": 1,
+      "account": 1,
+      "code": 0
+    },
+    "3141": {
+      "go_payment": 0,
+      "ts_bank": 0,
+      "billing": 0,
+      "delivery": 3,
+      "payment": 2,
+      "bank": 1,
+      "account": 1,
+      "code": 0
+    },
+    "5772": {
+      "go_payment": 0,
+      "ts_bank": 0,
+      "billing": 1,
+      "delivery": 3,
+      "payment": 2,
+      "bank": 1,
+      "account": 2,
+      "code": 0
+    }
+  }
+}
